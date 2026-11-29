@@ -1,0 +1,732 @@
+{
+  "schema_version": "1.0",
+  "generator_version": "patent_html_pipeline_v2.6.7",
+  "build_id": "20261129_180820",
+  "company": "Meta",
+  "output_mode": "shared-site",
+  "status": "PASS",
+  "checks": [
+    {
+      "id": "patent_pool",
+      "status": "PASS",
+      "message": "公司專利池 12,646 件",
+      "metrics": {
+        "pool_size": 12646
+      }
+    },
+    {
+      "id": "company_filter",
+      "status": "PASS",
+      "message": "公司過濾後保留 12,646 件申請案",
+      "metrics": {
+        "enabled": true,
+        "company": "Meta",
+        "aliases": [
+          "Facebook, Inc.",
+          "Meta Platforms Technologies, LLC",
+          "Facebook Technologies, LLC",
+          "Meta Platforms, Inc.",
+          "FACEBOOK ISRAEL LTD.",
+          "Facebook"
+        ],
+        "raw_row_count": 18308,
+        "kept_row_count": 18300,
+        "excluded_row_count": 8,
+        "raw_application_count": 12654,
+        "kept_application_count": 12646,
+        "excluded_application_count": 8,
+        "excluded_samples": [
+          {
+            "_資料國別": "US",
+            "申請號": "US17538972",
+            "公開/公告號": "US20220179204A1",
+            "專利名稱": "SYSTEMS AND METHODS FOR GENERATING SPECTATOR IMAGES OF AN ARTIFICIAL REALITY ENVIRONMENT",
+            "申請人": "Facebook Technologies, Inc.",
+            "第一申請人": "Facebook Technologies, Inc."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US17741393",
+            "公開/公告號": "US20230185010A1",
+            "專利名稱": "SELF-LIT DISPLAY PANEL",
+            "申請人": "Meta Platforms Technolgies LLC",
+            "第一申請人": "Meta Platforms Technolgies LLC"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US18039516",
+            "公開/公告號": "US20240019635A1",
+            "專利名稱": "POLARIZATION STATE COMPENSATOR",
+            "申請人": "KENT STATE UNIVERSITY;FACEBOOK REALITY LABS",
+            "第一申請人": "KENT STATE UNIVERSITY"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US18122463",
+            "公開/公告號": "US20240114223A1",
+            "專利名稱": "DUAL OPTICAL MAGNIFICATION CAMERA",
+            "申請人": "Meta Platforms Technologes, LLC",
+            "第一申請人": "Meta Platforms Technologes, LLC"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US16557383",
+            "公開/公告號": "US10905350B2",
+            "專利名稱": "Camera-guided interpretation of neuromuscular signals",
+            "申請人": "Facebook Technologies",
+            "第一申請人": "Facebook Technologies"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US17031690",
+            "公開/公告號": "US11568660B1",
+            "專利名稱": "System and method for improving localization and object tracking",
+            "申請人": "Meta Platforms Technologies, Inc.",
+            "第一申請人": "Meta Platforms Technologies, Inc."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US17937958",
+            "公開/公告號": "US11734905B1",
+            "專利名稱": "Systems and methods for lighting subjects for artificial reality scenes",
+            "申請人": "Meta Platforms Technologies, Inc.",
+            "第一申請人": "Meta Platforms Technologies, Inc."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US18045416",
+            "公開/公告號": "US12135909B1",
+            "專利名稱": "Synchronization of disparity camera",
+            "申請人": "Meta Platforms Technologies, Inc.",
+            "第一申請人": "Meta Platforms Technologies, Inc."
+          }
+        ],
+        "entity_resolution": {
+          "enabled": true,
+          "company": "Meta",
+          "target_names": [
+            "Meta",
+            "Meta Platforms, Inc.",
+            "Facebook, Inc."
+          ],
+          "anchor": "Facebook, Inc.",
+          "anchor_application_count": 5532,
+          "confirmed_entity_count": 6,
+          "candidate_entity_count": 7,
+          "excluded_target_entity_count": 1,
+          "group_only_application_count": 0,
+          "candidate_application_count": 8,
+          "unresolved_target_text_application_count": 5,
+          "manual_aliases": [
+            "Meta Platforms, Inc.",
+            "Facebook, Inc."
+          ],
+          "manual_excludes": [],
+          "confirmed_entities": [
+            {
+              "name": "Facebook, Inc.",
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 5532,
+              "year_min": 2002,
+              "year_max": 2022,
+              "relative_to_anchor_pct": 100.0,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 100.0,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "Meta Platforms Technologies, LLC",
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 86.0,
+              "application_count": 3785,
+              "year_min": 2014,
+              "year_max": 2026,
+              "relative_to_anchor_pct": 68.42,
+              "inventor_overlap_pct": 5.65,
+              "ipc_jaccard_pct": 44.83,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=2%_of_anchor",
+                "inventor_overlap>=2%",
+                "ipc_overlap>=20%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Facebook Technologies, LLC",
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 91.0,
+              "application_count": 2849,
+              "year_min": 2012,
+              "year_max": 2022,
+              "relative_to_anchor_pct": 51.5,
+              "inventor_overlap_pct": 9.22,
+              "ipc_jaccard_pct": 41.83,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=2%_of_anchor",
+                "inventor_overlap>=8%",
+                "ipc_overlap>=20%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Meta Platforms, Inc.",
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1264,
+              "year_min": 2013,
+              "year_max": 2026,
+              "relative_to_anchor_pct": 22.849,
+              "inventor_overlap_pct": 41.7,
+              "ipc_jaccard_pct": 42.31,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "FACEBOOK ISRAEL LTD.",
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2016,
+              "year_max": 2016,
+              "relative_to_anchor_pct": 0.018,
+              "inventor_overlap_pct": 66.67,
+              "ipc_jaccard_pct": 2.22,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Facebook",
+              "entity_type": "unknown",
+              "status": "CONFIRMED",
+              "score": 85.0,
+              "application_count": 1,
+              "year_min": 2012,
+              "year_max": 2012,
+              "relative_to_anchor_pct": 0.018,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.74,
+              "reasons": [
+                "name_match=1.00",
+                "entity_type_unknown",
+                "exact_core_name",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            }
+          ],
+          "candidate_entities": [
+            {
+              "name": "Meta Platforms Technologies, Inc.",
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 71.0,
+              "application_count": 3,
+              "year_min": 2020,
+              "year_max": 2022,
+              "relative_to_anchor_pct": 0.054,
+              "inventor_overlap_pct": 12.5,
+              "ipc_jaccard_pct": 2.96,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=8%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Meta Platforms Technolgies LLC",
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 71.0,
+              "application_count": 2,
+              "year_min": 2022,
+              "year_max": 2022,
+              "relative_to_anchor_pct": 0.036,
+              "inventor_overlap_pct": 8.33,
+              "ipc_jaccard_pct": 2.22,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=8%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "FACEBOOK REALITY LABS",
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2021,
+              "year_max": 2021,
+              "relative_to_anchor_pct": 0.018,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.74,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Facebook Technolgies, LLC",
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2017,
+              "year_max": 2017,
+              "relative_to_anchor_pct": 0.018,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 2.96,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Facebook Technologies",
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2019,
+              "year_max": 2019,
+              "relative_to_anchor_pct": 0.018,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 3.7,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Facebook Technologies, Inc.",
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2021,
+              "year_max": 2021,
+              "relative_to_anchor_pct": 0.018,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 1.48,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Meta Platforms Technologes, LLC",
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2023,
+              "year_max": 2023,
+              "relative_to_anchor_pct": 0.018,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 2.22,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            }
+          ],
+          "excluded_target_entities": [
+            {
+              "name": "Facebook, lnc.",
+              "entity_type": "person",
+              "status": "EXCLUDED",
+              "score": 0.0,
+              "application_count": 1,
+              "year_min": 2017,
+              "year_max": 2017,
+              "relative_to_anchor_pct": 0.018,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 3.7,
+              "reasons": [
+                "natural_person_pattern"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "company_entity_resolution",
+      "status": "PASS",
+      "message": "企業實體辨識：CONFIRMED 6、CANDIDATE 7、目標字樣排除實體 1",
+      "metrics": {
+        "anchor": "Facebook, Inc.",
+        "anchor_application_count": 5532,
+        "confirmed_entities": [
+          {
+            "name": "Facebook, Inc.",
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 5532,
+            "year_min": 2002,
+            "year_max": 2022,
+            "relative_to_anchor_pct": 100.0,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 100.0,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "Meta Platforms Technologies, LLC",
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 86.0,
+            "application_count": 3785,
+            "year_min": 2014,
+            "year_max": 2026,
+            "relative_to_anchor_pct": 68.42,
+            "inventor_overlap_pct": 5.65,
+            "ipc_jaccard_pct": 44.83,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=2%_of_anchor",
+              "inventor_overlap>=2%",
+              "ipc_overlap>=20%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Facebook Technologies, LLC",
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 91.0,
+            "application_count": 2849,
+            "year_min": 2012,
+            "year_max": 2022,
+            "relative_to_anchor_pct": 51.5,
+            "inventor_overlap_pct": 9.22,
+            "ipc_jaccard_pct": 41.83,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=2%_of_anchor",
+              "inventor_overlap>=8%",
+              "ipc_overlap>=20%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Meta Platforms, Inc.",
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1264,
+            "year_min": 2013,
+            "year_max": 2026,
+            "relative_to_anchor_pct": 22.849,
+            "inventor_overlap_pct": 41.7,
+            "ipc_jaccard_pct": 42.31,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "FACEBOOK ISRAEL LTD.",
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2016,
+            "year_max": 2016,
+            "relative_to_anchor_pct": 0.018,
+            "inventor_overlap_pct": 66.67,
+            "ipc_jaccard_pct": 2.22,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Facebook",
+            "entity_type": "unknown",
+            "status": "CONFIRMED",
+            "score": 85.0,
+            "application_count": 1,
+            "year_min": 2012,
+            "year_max": 2012,
+            "relative_to_anchor_pct": 0.018,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.74,
+            "reasons": [
+              "name_match=1.00",
+              "entity_type_unknown",
+              "exact_core_name",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          }
+        ],
+        "candidate_entities": [
+          {
+            "name": "Meta Platforms Technologies, Inc.",
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 71.0,
+            "application_count": 3,
+            "year_min": 2020,
+            "year_max": 2022,
+            "relative_to_anchor_pct": 0.054,
+            "inventor_overlap_pct": 12.5,
+            "ipc_jaccard_pct": 2.96,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=8%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Meta Platforms Technolgies LLC",
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 71.0,
+            "application_count": 2,
+            "year_min": 2022,
+            "year_max": 2022,
+            "relative_to_anchor_pct": 0.036,
+            "inventor_overlap_pct": 8.33,
+            "ipc_jaccard_pct": 2.22,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=8%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "FACEBOOK REALITY LABS",
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2021,
+            "year_max": 2021,
+            "relative_to_anchor_pct": 0.018,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.74,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Facebook Technolgies, LLC",
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2017,
+            "year_max": 2017,
+            "relative_to_anchor_pct": 0.018,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 2.96,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Facebook Technologies",
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2019,
+            "year_max": 2019,
+            "relative_to_anchor_pct": 0.018,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 3.7,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Facebook Technologies, Inc.",
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2021,
+            "year_max": 2021,
+            "relative_to_anchor_pct": 0.018,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 1.48,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Meta Platforms Technologes, LLC",
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2023,
+            "year_max": 2023,
+            "relative_to_anchor_pct": 0.018,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 2.22,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          }
+        ],
+        "excluded_target_entities": [
+          {
+            "name": "Facebook, lnc.",
+            "entity_type": "person",
+            "status": "EXCLUDED",
+            "score": 0.0,
+            "application_count": 1,
+            "year_min": 2017,
+            "year_max": 2017,
+            "relative_to_anchor_pct": 0.018,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 3.7,
+            "reasons": [
+              "natural_person_pattern"
+            ]
+          }
+        ],
+        "candidate_application_count": 8,
+        "unresolved_target_text_application_count": 5,
+        "group_only_application_count": 0,
+        "candidate_share_pct": 0.063,
+        "manual_aliases": [
+          "Meta Platforms, Inc.",
+          "Facebook, Inc."
+        ],
+        "manual_excludes": []
+      }
+    },
+    {
+      "id": "applicant_normalization",
+      "status": "PASS",
+      "message": "正規化後法人實體 10 個（僅 organization）",
+      "metrics": {
+        "entity_count": 10,
+        "alias_group_count": 4,
+        "organization_only": true,
+        "source_entity_count": 11,
+        "organization_entity_count": 10,
+        "excluded_person_entity_count": 0,
+        "excluded_unknown_entity_count": 1,
+        "excluded_samples": [
+          {
+            "name": "THE TRUSTEES OF DARTMOUTH COLLEGE",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "The Trustees of Dartmouth College",
+            "entity_type": "unknown"
+          }
+        ]
+      }
+    },
+    {
+      "id": "priority_normalization",
+      "status": "PASS",
+      "message": "優先權來源解析率 99.74%",
+      "metrics": {
+        "item_count": 25120,
+        "unknown_item_count": 65,
+        "parse_rate_pct": 99.74,
+        "unknown_samples": [
+          "希臘 20200100208 20200423",
+          "希臘 20210100744 20211029",
+          "希臘 20210100700 20211014",
+          "IL 2009IL00316 20090319",
+          "IL 2009IL00316 20090319",
+          "IB 2000IB01995 20001213",
+          "IB 2000IB01995 20001213",
+          "IB 2000IB01995 20001213",
+          "IB 2000IB01995 20001213",
+          "IB 2000IB01995 20001213"
+        ]
+      }
+    },
+    {
+      "id": "classification_match",
+      "status": "PASS",
+      "message": "未指定分類檔；IPC Domain 僅顯示專利清單",
+      "metrics": {
+        "enabled": false
+      }
+    },
+    {
+      "id": "payload_optimization",
+      "status": "PASS",
+      "message": "compact records 12,646 筆；raw_records 已移除",
+      "metrics": {
+        "record_count": 12646,
+        "raw_records_present": false
+      }
+    },
+    {
+      "id": "shared_site_bundle",
+      "status": "PASS",
+      "message": "shared-site 公司資料已新增：data/meta/；輸出 companies.json 已同步",
+      "metrics": {
+        "slug": "meta",
+        "output_root": "C:\\AI專利情報系統_v1\\10_專案資料\\P008_專利情報庫_Meta\\09_輸出檔",
+        "registry_source": "C:\\mywebsite\\company_dashboard\\companies.json",
+        "registry_output": "C:\\AI專利情報系統_v1\\10_專案資料\\P008_專利情報庫_Meta\\09_輸出檔\\companies.json",
+        "registry_action": "added",
+        "registry_company_count": 4,
+        "summary_bytes": 465685,
+        "records_bytes": 5884579,
+        "classification_bytes": 182
+      }
+    }
+  ],
+  "shared_site": {
+    "output_root": "C:\\AI專利情報系統_v1\\10_專案資料\\P008_專利情報庫_Meta\\09_輸出檔",
+    "slug": "meta",
+    "company_url": "company.html?c=meta",
+    "data_path": "data/meta",
+    "registry_source": "C:\\mywebsite\\company_dashboard\\companies.json",
+    "registry_output": "C:\\AI專利情報系統_v1\\10_專案資料\\P008_專利情報庫_Meta\\09_輸出檔\\companies.json"
+  }
+}
