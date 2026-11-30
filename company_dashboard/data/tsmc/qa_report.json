@@ -1,0 +1,933 @@
+{
+  "schema_version": "1.0",
+  "generator_version": "patent_html_pipeline_v2.6.8.2",
+  "build_id": "20261130_214042",
+  "company": "TSMC",
+  "output_mode": "shared-site",
+  "status": "PASS",
+  "checks": [
+    {
+      "id": "patent_pool",
+      "status": "PASS",
+      "message": "公司專利池 665 件",
+      "metrics": {
+        "pool_size": 665
+      }
+    },
+    {
+      "id": "company_filter",
+      "status": "PASS",
+      "message": "公司過濾後保留 665 件申請案",
+      "metrics": {
+        "enabled": true,
+        "company": "TSMC",
+        "aliases": [
+          "大陸商台積電(中國)有限公司",
+          "TSMC NANJING COMPANY, LIMITED",
+          "TSMC Solar Ltd.",
+          "TSMC Arizona Corporation"
+        ],
+        "raw_row_count": 123070,
+        "kept_row_count": 1055,
+        "excluded_row_count": 122015,
+        "raw_application_count": 74347,
+        "kept_application_count": 665,
+        "excluded_application_count": 73682,
+        "excluded_samples": [
+          {
+            "_資料國別": "TW",
+            "申請號": "TW111123504",
+            "公開/公告號": "TW202401711A",
+            "專利名稱": "電子裝置、其電路板及電子裝置之製造方法;ELECTRIC DEVICE, ITS CIRCUIT BOARD AND METHOD OF MANUFACTURING THE ELECTRIC DEVICE",
+            "申請人": "創意電子股份有限公司;GLOBAL UNICHIP CORPORATION;台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "創意電子股份有限公司;GLOBAL UNICHIP CORPORATION"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW111140971",
+            "公開/公告號": "TW202401806A",
+            "專利名稱": "具有新型保護二極體結構之堆疊式影像感測器裝置及製造其之方法;STACKED IMAGE SENSOR DEVICES WITH NOVEL PROTECTION DIODE STRUCTURE AND METHOD OF FABRICATING THE SAME",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW111150030",
+            "公開/公告號": "TW202401057A",
+            "專利名稱": "包含微環調變器的光子系統及其使用方法;PHOTONIC SYSTEM INCLUDING MICRO RING MODULATOR AND METHOD OF USING",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112100673",
+            "公開/公告號": "TW202401867A",
+            "專利名稱": "MIM電容及其形成方法;MIM CAPACITOR AND METHOD OF FORMING THE SAME",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112100674",
+            "公開/公告號": "TW202401731A",
+            "專利名稱": "具有高導磁合金芯電感器的封裝及其製造方法;PACKAGE WITH PERMALLOY CORE INDUCTOR AND MANUFACTURING METHOD THEREOF",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112100676",
+            "公開/公告號": "TW202401531A",
+            "專利名稱": "半導體裝置及製作方法;SEMICONDUCTOR DEVICE AND METHOD OF MAKING",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112100685",
+            "公開/公告號": "TW202401584A",
+            "專利名稱": "半導體封裝及其形成方法;SEMICONDUCTOR PACKAGES AND METHODS OF FORMING THE SAME",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112100699",
+            "公開/公告號": "TW202401289A",
+            "專利名稱": "積體電路的製造方法及積體電路設計系統;METHOD FOR MAKING AN INTEGRATING CIRCUIT AND INTEGRATED CIRCUIT DESIGN SYSTEM",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112100720",
+            "公開/公告號": "TW202401744A",
+            "專利名稱": "記憶體裝置及其形成方法;MEMORY DEVICE AND METHODS OF FORMING THE SAME",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112100732",
+            "公開/公告號": "TW202401575A",
+            "專利名稱": "半導體結構及製造方法;SEMICONDUCTOR STRUCTURE AND METHOD OF MANUFACTURE",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112100733",
+            "公開/公告號": "TW202401833A",
+            "專利名稱": "電晶體、半導體裝置及半導體結構製造方法;TRANSISTOR, SEMICONDUCTOR DEVICE AND METHOD OF MANUFACTURING SEMICONDUCTOR STRUCTURE",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112100751",
+            "公開/公告號": "TW202401615A",
+            "專利名稱": "積體晶片處理工具;INTEGRATED CHIP PROCESSING TOOL",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112100753",
+            "公開/公告號": "TW202401059A",
+            "專利名稱": "光學神經網路的半導體裝置、設備及其形成方法;SEMICONDUCTOR DEVICES, APPARATUS OF OPTICAL NEURAL NETWORK AND METHODS OF FORMING THE SAME",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112100794",
+            "公開/公告號": "TW202401823A",
+            "專利名稱": "半導體裝置與其形成方法;SEMICONDUCTOR DEVICE AND METHOD OF FORMING THE SAME",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112100795",
+            "公開/公告號": "TW202401712A",
+            "專利名稱": "半導體封裝;SEMICONDUCTOR PACKAGE",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112100858",
+            "公開/公告號": "TW202401732A",
+            "專利名稱": "積體電路裝置及製造方法;INTEGRATED CIRCUIT DEVICE AND MANUFACTURING METHOD",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112100859",
+            "公開/公告號": "TW202401934A",
+            "專利名稱": "光子封裝及製造方法;PHOTONIC PACKAGE AND METHOD OF MANUFACTURE",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112100877",
+            "公開/公告號": "TW202402004A",
+            "專利名稱": "光學系統及其元件的操作方法;OPTICAL SYSTEM AND OPERATING METHOD OF OPTICAL DEVICE",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112100981",
+            "公開/公告號": "TW202401695A",
+            "專利名稱": "半導體封裝及方法;SEMICONDUCTOR PACKAGE AND METHOD",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112100982",
+            "公開/公告號": "TW202401989A",
+            "專利名稱": "類比至數位轉換器以及使量化誤差減小的方法;ANALOG-TO-DIGITAL CONVERTER AND METHOD OF REDUCING QUANTIZATION ERROR",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112101101",
+            "公開/公告號": "TW202401663A",
+            "專利名稱": "互連結構和其製造方法;INTERCONNECT STRUCTURE AND MANUFACTURING METHOD THEREOF",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112101184",
+            "公開/公告號": "TW202401597A",
+            "專利名稱": "半導體結構及其形成方法;SEMICONDUCTOR STRUCTURE AND METHOD OF FORMING THE SAME",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112101546",
+            "公開/公告號": "TW202401866A",
+            "專利名稱": "半導體結構及其形成方法;SEMICONDUCTOR STRUCTURE AND FORMING METHOD THEREOF",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112101547",
+            "公開/公告號": "TW202401832A",
+            "專利名稱": "半導體結構;SEMICONDUCTOR STRUCTURE",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112101548",
+            "公開/公告號": "TW202401659A",
+            "專利名稱": "具有隔離結構的半導體結構;SEMICONDUCTOR STRUCTURE WITH ISOLATION STRUCTURE",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112101862",
+            "公開/公告號": "TW202401660A",
+            "專利名稱": "深溝槽隔離結構及其製造方法;DEEP TRENCH ISOLATION STRUCTURE AND METHODS FOR FABRICATION THEREOF",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112101863",
+            "公開/公告號": "TW202401519A",
+            "專利名稱": "半導體裝置及其形成方法;SEMICONDUCTOR DEVICE AND METHOD FOR FORMING THE SAME",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112101910",
+            "公開/公告號": "TW202401728A",
+            "專利名稱": "半導體結構及其形成方法;SEMICONDUCTOR STRUCTURE AND METHODS FOR FORMING THE SAME",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112102012",
+            "公開/公告號": "TW202400359A",
+            "專利名稱": "半導體處理工具及操作方法;SEMICONDUCTOR PROCESSING TOOL AND METHODS OF OPERATION",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112102019",
+            "公開/公告號": "TW202401700A",
+            "專利名稱": "冷卻蓋、包括其的封裝的半導體裝置以及冷卻封裝的半導體裝置的方法;COOLING COVER, PACKAGED SEMICONDUCTOR DEVICES INCLUDING THE SAME, AND METHOD OF COOLING PACKAGED SEMICONDUCTOR DEVICES",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112102022",
+            "公開/公告號": "TW202401858A",
+            "專利名稱": "半導體裝置;SEMICONDUCTOR DEVICE",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112102434",
+            "公開/公告號": "TW202401551A",
+            "專利名稱": "晶圓邊緣修整方法與雙修整刀片工具;WAFER EDGE TRIMMING METHOD AND DUAL TRIM BLADE TOOL",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112102438",
+            "公開/公告號": "TW202401808A",
+            "專利名稱": "影像感測器結構及其形成方法;IMAGE SENSOR STRUCTURE AND METHOD OF FORMING THE SAME",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112102972",
+            "公開/公告號": "TW202401799A",
+            "專利名稱": "記憶體裝置及其形成方法;MEMORY DEVICE AND FORMING METHOD THEREOF",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112103384",
+            "公開/公告號": "TW202401745A",
+            "專利名稱": "積體電路及其形成方法;INTEGRATED CIRCUIT AND METHOD FOR FORMING THE SAME",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112103566",
+            "公開/公告號": "TW202401576A",
+            "專利名稱": "半導體裝置及其製造方法;SEMICONDUCTOR DEVICE AND METHOD OF MANUFACTURING THE SAME",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112103569",
+            "公開/公告號": "TW202401685A",
+            "專利名稱": "晶片封裝結構;CHIP PACKAGE STRUCTURE",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112103859",
+            "公開/公告號": "TW202401800A",
+            "專利名稱": "半導體裝置及其製造方法以及包括記憶體堆疊的半導體裝置的製造方法;SEMICONDUCTOR DEVICE AND METHOD FOR FORMING THE SAME AND METHOD OF FORMING A SEMICONDUCTOR DEVICE INCLUDING A MEMORY STACK",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112104679",
+            "公開/公告號": "TW202401777A",
+            "專利名稱": "記憶體結構及其形成方法;MEMORY STRUCTURE AND METHOD OF FORMING THE SAME",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112104883",
+            "公開/公告號": "TW202401158A",
+            "專利名稱": "動態控制恆溫倍縮光罩組件的倍縮光罩溫度的方法;METHOD FOR DYNAMICALLY CONTROLLING RETICLE TEMPERATURE OF THERMOSTATIC RETICLE ASSEMBLY",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112104962",
+            "公開/公告號": "TW202401159A",
+            "專利名稱": "半導體製程工具操作方法;OPERATION METHODS FOR SEMICONDUCTOR PROCESSING TOOL",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112104997",
+            "公開/公告號": "TW202401434A",
+            "專利名稱": "電力控制裝置、電路及方法;POWER CONTROL DEVICE, CIRCUIT, AND METHOD",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112105183",
+            "公開/公告號": "TW202401778A",
+            "專利名稱": "記憶體裝置及其形成方法;MEMORY DEVICE AND METHODS OF FORMING THE SAME",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112105274",
+            "公開/公告號": "TW202401834A",
+            "專利名稱": "半導體裝置及形成方法;SEMICONDUCTOR DEVICES AND METHODS OF FORMATION",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112105385",
+            "公開/公告號": "TW202401686A",
+            "專利名稱": "封裝結構及其形成方法;PACKAGE STRUCTURE AND FORMING METHOD THEREOF",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112105399",
+            "公開/公告號": "TW202401677A",
+            "專利名稱": "半導體晶粒;SEMICONDUCTOR DIE",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112105449",
+            "公開/公告號": "TW202401501A",
+            "專利名稱": "半導體裝置及其製造方法;SEMICONDUCTOR DEVICE AND METHODS OF MANUFACTURING",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112105612",
+            "公開/公告號": "TW202401577A",
+            "專利名稱": "半導體裝置及半導體製造方法;SEMICONDUCTOR DEVICE AND SEMICONDUCTOR MANUFACTURING METHOD",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112106056",
+            "公開/公告號": "TW202401835A",
+            "專利名稱": "電晶體裝置及其製造方法;TRANSISTOR DEVICE AND MANUFACTURING METHOD THEREOF",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112106589",
+            "公開/公告號": "TW202401696A",
+            "專利名稱": "半導體封裝的製造方法;METHOD OF MANUFACTURING SEMICONDUCTOR PACKAGE",
+            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+          }
+        ],
+        "entity_resolution": {
+          "enabled": true,
+          "company": "TSMC",
+          "target_names": [
+            "TSMC"
+          ],
+          "anchor": "大陸商台積電(中國)有限公司",
+          "anchor_application_count": 337,
+          "confirmed_entity_count": 4,
+          "candidate_entity_count": 6,
+          "excluded_target_entity_count": 0,
+          "group_only_application_count": 0,
+          "candidate_application_count": 142,
+          "unresolved_target_text_application_count": 150,
+          "manual_aliases": [],
+          "manual_excludes": [],
+          "confirmed_entities": [
+            {
+              "name": "大陸商台積電(中國)有限公司",
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 99.0,
+              "application_count": 337,
+              "year_min": 2018,
+              "year_max": 2026,
+              "relative_to_anchor_pct": 100.0,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 100.0,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=2%_of_anchor",
+                "inventor_overlap>=25%",
+                "ipc_overlap>=50%",
+                "year_overlap_or_adjacent",
+                "primary_anchor"
+              ]
+            },
+            {
+              "name": "TSMC NANJING COMPANY, LIMITED",
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 96.0,
+              "application_count": 261,
+              "year_min": 2019,
+              "year_max": 2026,
+              "relative_to_anchor_pct": 77.448,
+              "inventor_overlap_pct": 27.52,
+              "ipc_jaccard_pct": 30.51,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=2%_of_anchor",
+                "inventor_overlap>=25%",
+                "ipc_overlap>=20%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "TSMC Solar Ltd.",
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 78.0,
+              "application_count": 127,
+              "year_min": 2009,
+              "year_max": 2020,
+              "relative_to_anchor_pct": 37.685,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 18.97,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=2%_of_anchor",
+                "ipc_overlap>=5%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "TSMC Arizona Corporation",
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 78.0,
+              "application_count": 23,
+              "year_min": 2024,
+              "year_max": 2026,
+              "relative_to_anchor_pct": 6.825,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 16.0,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=2%_of_anchor",
+                "ipc_overlap>=5%",
+                "year_overlap_or_adjacent"
+              ]
+            }
+          ],
+          "candidate_entities": [
+            {
+              "name": "TSMC Solid State Lighting Ltd.",
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 73.0,
+              "application_count": 103,
+              "year_min": 2008,
+              "year_max": 2015,
+              "relative_to_anchor_pct": 30.564,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 6.15,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=2%_of_anchor",
+                "ipc_overlap>=5%"
+              ]
+            },
+            {
+              "name": "Taiwan Semiconductor Manufacturing Company, Ltd., (\"TSMC\")",
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 73.0,
+              "application_count": 32,
+              "year_min": 2009,
+              "year_max": 2012,
+              "relative_to_anchor_pct": 9.496,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 16.98,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=2%_of_anchor",
+                "ipc_overlap>=5%"
+              ]
+            },
+            {
+              "name": "TSMC-Acer Semiconductor Manufacturing Corp.",
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 66.0,
+              "application_count": 4,
+              "year_min": 1999,
+              "year_max": 2000,
+              "relative_to_anchor_pct": 1.187,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 4.08,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=0.5%_of_anchor"
+              ]
+            },
+            {
+              "name": "TSMC Acer Semiconductor Manufacturing Inc.",
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 66.0,
+              "application_count": 2,
+              "year_min": 1999,
+              "year_max": 1999,
+              "relative_to_anchor_pct": 0.593,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 4.08,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=0.5%_of_anchor"
+              ]
+            },
+            {
+              "name": "TSMC Sold State Lighting Ltd.",
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2014,
+              "year_max": 2014,
+              "relative_to_anchor_pct": 0.297,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.0,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=0.1%_of_anchor"
+              ]
+            },
+            {
+              "name": "TSMC-Acer Semiconductor Manufacturing Company",
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 1999,
+              "year_max": 1999,
+              "relative_to_anchor_pct": 0.297,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 2.04,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=0.1%_of_anchor"
+              ]
+            }
+          ],
+          "excluded_target_entities": []
+        }
+      }
+    },
+    {
+      "id": "company_entity_resolution",
+      "status": "PASS",
+      "message": "企業實體辨識：CONFIRMED 4、CANDIDATE 6、目標字樣排除實體 0",
+      "metrics": {
+        "anchor": "大陸商台積電(中國)有限公司",
+        "anchor_application_count": 337,
+        "confirmed_entities": [
+          {
+            "name": "大陸商台積電(中國)有限公司",
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 99.0,
+            "application_count": 337,
+            "year_min": 2018,
+            "year_max": 2026,
+            "relative_to_anchor_pct": 100.0,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 100.0,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=2%_of_anchor",
+              "inventor_overlap>=25%",
+              "ipc_overlap>=50%",
+              "year_overlap_or_adjacent",
+              "primary_anchor"
+            ]
+          },
+          {
+            "name": "TSMC NANJING COMPANY, LIMITED",
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 96.0,
+            "application_count": 261,
+            "year_min": 2019,
+            "year_max": 2026,
+            "relative_to_anchor_pct": 77.448,
+            "inventor_overlap_pct": 27.52,
+            "ipc_jaccard_pct": 30.51,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=2%_of_anchor",
+              "inventor_overlap>=25%",
+              "ipc_overlap>=20%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "TSMC Solar Ltd.",
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 78.0,
+            "application_count": 127,
+            "year_min": 2009,
+            "year_max": 2020,
+            "relative_to_anchor_pct": 37.685,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 18.97,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=2%_of_anchor",
+              "ipc_overlap>=5%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "TSMC Arizona Corporation",
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 78.0,
+            "application_count": 23,
+            "year_min": 2024,
+            "year_max": 2026,
+            "relative_to_anchor_pct": 6.825,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 16.0,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=2%_of_anchor",
+              "ipc_overlap>=5%",
+              "year_overlap_or_adjacent"
+            ]
+          }
+        ],
+        "candidate_entities": [
+          {
+            "name": "TSMC Solid State Lighting Ltd.",
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 73.0,
+            "application_count": 103,
+            "year_min": 2008,
+            "year_max": 2015,
+            "relative_to_anchor_pct": 30.564,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 6.15,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=2%_of_anchor",
+              "ipc_overlap>=5%"
+            ]
+          },
+          {
+            "name": "Taiwan Semiconductor Manufacturing Company, Ltd., (\"TSMC\")",
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 73.0,
+            "application_count": 32,
+            "year_min": 2009,
+            "year_max": 2012,
+            "relative_to_anchor_pct": 9.496,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 16.98,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=2%_of_anchor",
+              "ipc_overlap>=5%"
+            ]
+          },
+          {
+            "name": "TSMC-Acer Semiconductor Manufacturing Corp.",
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 66.0,
+            "application_count": 4,
+            "year_min": 1999,
+            "year_max": 2000,
+            "relative_to_anchor_pct": 1.187,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 4.08,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=0.5%_of_anchor"
+            ]
+          },
+          {
+            "name": "TSMC Acer Semiconductor Manufacturing Inc.",
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 66.0,
+            "application_count": 2,
+            "year_min": 1999,
+            "year_max": 1999,
+            "relative_to_anchor_pct": 0.593,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 4.08,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=0.5%_of_anchor"
+            ]
+          },
+          {
+            "name": "TSMC Sold State Lighting Ltd.",
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2014,
+            "year_max": 2014,
+            "relative_to_anchor_pct": 0.297,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.0,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=0.1%_of_anchor"
+            ]
+          },
+          {
+            "name": "TSMC-Acer Semiconductor Manufacturing Company",
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 1999,
+            "year_max": 1999,
+            "relative_to_anchor_pct": 0.297,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 2.04,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=0.1%_of_anchor"
+            ]
+          }
+        ],
+        "excluded_target_entities": [],
+        "candidate_application_count": 142,
+        "unresolved_target_text_application_count": 150,
+        "group_only_application_count": 0,
+        "candidate_share_pct": 0.191,
+        "manual_aliases": [],
+        "manual_excludes": []
+      }
+    },
+    {
+      "id": "applicant_normalization",
+      "status": "PASS",
+      "message": "正規化後法人實體 5 個（僅 organization）",
+      "metrics": {
+        "entity_count": 5,
+        "alias_group_count": 5,
+        "organization_only": true,
+        "source_entity_count": 5,
+        "organization_entity_count": 5,
+        "excluded_person_entity_count": 0,
+        "excluded_unknown_entity_count": 0,
+        "excluded_samples": [],
+        "typo_correction_count": 0,
+        "typo_correction_samples": []
+      }
+    },
+    {
+      "id": "grant_summary",
+      "status": "PASS",
+      "message": "已核准／公告申請案 402 件（占專利池 60.45%）",
+      "metrics": {
+        "grant_count": 402,
+        "grant_share_pct": 60.45,
+        "peak_application_year": 2021,
+        "peak_application_year_count": 91,
+        "top_country": "US",
+        "top_country_count": 263,
+        "counting_basis": "application",
+        "trend_basis": "application_year"
+      }
+    },
+    {
+      "id": "priority_normalization",
+      "status": "PASS",
+      "message": "優先權來源解析率 100.00%",
+      "metrics": {
+        "item_count": 704,
+        "unknown_item_count": 0,
+        "parse_rate_pct": 100.0,
+        "unknown_samples": []
+      }
+    },
+    {
+      "id": "classification_match",
+      "status": "PASS",
+      "message": "未指定分類檔；IPC Domain 僅顯示專利清單",
+      "metrics": {
+        "enabled": false
+      }
+    },
+    {
+      "id": "payload_optimization",
+      "status": "PASS",
+      "message": "compact records 665 筆；raw_records 已移除",
+      "metrics": {
+        "record_count": 665,
+        "raw_records_present": false
+      }
+    },
+    {
+      "id": "shared_site_bundle",
+      "status": "PASS",
+      "message": "shared-site 公司資料已新增：data/tsmc/；輸出 companies.json 已同步",
+      "metrics": {
+        "slug": "tsmc",
+        "output_root": "C:\\AI專利情報系統_v1\\10_專案資料\\P010_專利情報庫_TSMC\\09_輸出檔",
+        "registry_source": "C:\\mywebsite\\company_dashboard\\companies.json",
+        "registry_output": "C:\\AI專利情報系統_v1\\10_專案資料\\P010_專利情報庫_TSMC\\09_輸出檔\\companies.json",
+        "registry_action": "added",
+        "registry_company_count": 6,
+        "summary_bytes": 156902,
+        "records_bytes": 383677,
+        "classification_bytes": 184
+      }
+    }
+  ],
+  "shared_site": {
+    "output_root": "C:\\AI專利情報系統_v1\\10_專案資料\\P010_專利情報庫_TSMC\\09_輸出檔",
+    "slug": "tsmc",
+    "company_url": "company.html?c=tsmc",
+    "data_path": "data/tsmc",
+    "registry_source": "C:\\mywebsite\\company_dashboard\\companies.json",
+    "registry_output": "C:\\AI專利情報系統_v1\\10_專案資料\\P010_專利情報庫_TSMC\\09_輸出檔\\companies.json"
+  }
+}
