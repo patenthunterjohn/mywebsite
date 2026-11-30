@@ -178,10 +178,10 @@ body{
 .network-wrap{overflow:auto}
 .network-svg{width:100%;min-width:760px;height:500px;display:block;background:linear-gradient(180deg,#fbfdfc,#f5faf7);border-radius:12px;border:1px solid var(--line)}
 .network-note{font-size:12px;color:var(--muted);line-height:1.7;margin:8px 0 0}.base-table{width:100%;border-collapse:collapse;font-size:12px}.base-table th,.base-table td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.base-table th{color:var(--muted);background:#fbfcfb}.base-pagination{display:flex;gap:6px;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:14px}.page-btn{border:1px solid var(--line);background:#fff;color:#5e7066;border-radius:9px;padding:6px 9px;font-size:11px;font-weight:800;cursor:pointer}.page-btn.active{background:var(--green-dark);border-color:var(--green-dark);color:#fff}.page-btn:disabled{opacity:.35;cursor:default}
-.records-shell{background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:0 16px 16px;overflow:hidden}.record-search{display:flex;align-items:center;gap:10px;padding:14px 0}.record-search input{flex:1;border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:13px;outline:none}.record-search input:focus{border-color:#9dc8b2;box-shadow:0 0 0 3px rgba(24,134,95,.07)}.record-count{font-size:11px;color:var(--muted);white-space:nowrap}
+.records-shell{background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:0 16px 16px;overflow:hidden}.record-search{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start;gap:10px;padding:14px 0}.record-search-conditions{display:grid;gap:8px;min-width:0}.search-condition-row{display:grid;grid-template-columns:42px 150px minmax(180px,1fr) 36px;gap:8px;align-items:center;min-width:0}.search-logic{font-size:11px;font-weight:900;color:var(--green-dark);text-align:center}.search-logic.blank{visibility:hidden}.record-search select,.record-search input{min-width:0;border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:13px;outline:none;background:#fff;color:var(--text)}.record-search select:focus,.record-search input:focus{border-color:#9dc8b2;box-shadow:0 0 0 3px rgba(24,134,95,.07)}.search-condition-btn{width:36px;height:36px;border:1px solid #b8d9c8;border-radius:10px;background:var(--green-pale);color:var(--green-dark);font-size:20px;font-weight:900;line-height:1;cursor:pointer}.search-condition-btn:hover{background:var(--green-soft);border-color:#8fc3a8}.search-condition-btn.remove{background:#fff;color:#7b887f;border-color:var(--line)}.search-condition-btn.remove:hover{background:#f7f9f8;color:#405149}.record-count{font-size:11px;color:var(--muted);white-space:nowrap;padding-top:11px}.patent-link{color:inherit;text-decoration:none}.patent-link:hover{text-decoration:underline;text-underline-offset:2px}
 .flow-bridge{margin-top:28px;padding:16px 18px;border-radius:18px;background:linear-gradient(135deg,#eef8f3,#f9fcfa);border:1px solid #d5eadf;display:grid;grid-template-columns:auto 1fr;gap:13px;align-items:start}.flow-bridge .mark{width:38px;height:38px;border-radius:12px;background:var(--green-dark);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900}.flow-bridge h3{margin:0;font-size:17px}.flow-bridge p{margin:6px 0 0;color:var(--muted);font-size:12px;line-height:1.7}
 @media(max-width:1050px){.base-kpi-grid{grid-template-columns:repeat(2,1fr)}.base-metric-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:760px){.base-kpi-grid,.base-metric-grid,.base-drill{grid-template-columns:1fr}.top-actions{justify-content:flex-start}.base-modal-body{padding:14px}.base-modal-head{padding:16px}.record-search{align-items:stretch;flex-direction:column}.record-count{white-space:normal}}
+@media(max-width:760px){.base-kpi-grid,.base-metric-grid,.base-drill{grid-template-columns:1fr}.top-actions{justify-content:flex-start}.base-modal-body{padding:14px}.base-modal-head{padding:16px}.record-search{grid-template-columns:1fr}.search-condition-row{grid-template-columns:38px 122px minmax(120px,1fr) 36px}.record-count{white-space:normal;padding-top:0}}
 
 
 /* ===== v10 閱讀性與資訊層級優化 ===== */
@@ -381,11 +381,29 @@ body{
       <div>
         <div class="section-kicker"><span id="patentSectionNo">02</span> 專利查詢</div>
         <h2>回到專利明細逐件查看</h2>
-        <p>列表與上方專利件數採相同口徑：每一申請號保留一筆代表專利。可依申請號、公開／公告號、日期、專利名稱、申請人或 IPC 搜尋。</p>
+        <p>列表與上方專利件數採相同口徑：每一申請號保留一筆代表專利。可選擇欄位搜尋；增加條件後，各條件以 AND 交集篩選。公開／公告號可直接開啟 Google Patents 全文。</p>
       </div>
     </div>
     <div class="records-shell">
-      <div class="record-search"><input id="recordSearch" placeholder="搜尋申請號、公開/公告號、公開/公告日、專利名稱、申請人、IPC…"><span class="record-count" id="recordCount"></span></div>
+      <div class="record-search">
+        <div class="record-search-conditions" id="recordSearchConditions">
+          <div class="search-condition-row" data-search-row>
+            <span class="search-logic blank">AND</span>
+            <select class="record-field" aria-label="搜尋欄位">
+              <option value="all">全部欄位</option>
+              <option value="application_no">申請號</option>
+              <option value="publication_no">公開/公告號</option>
+              <option value="publication_date">公開/公告日</option>
+              <option value="title">專利名稱</option>
+              <option value="applicant">申請人</option>
+              <option value="ipc">IPC</option>
+            </select>
+            <input class="record-query" placeholder="搜尋專利…" aria-label="搜尋文字">
+            <button class="search-condition-btn" id="addRecordCondition" type="button" title="增加 AND 條件" aria-label="增加 AND 條件">＋</button>
+          </div>
+        </div>
+        <span class="record-count" id="recordCount"></span>
+      </div>
       <div style="overflow:auto"><table class="base-table" id="patentTable"></table></div>
       <div class="base-pagination" id="recordPagination"></div>
     </div>
@@ -827,7 +845,7 @@ function openMatrixPatentModal(cfg=getMatrixConfig(),row=null){
   const rows=sortByPubDateDesc(matrixCellRecords(row,selectedMatrixColKey,cfg));
   document.getElementById('matrixPatentTitle').textContent=`${row?.label||'—'} × ${selectedMatrixColKey||'—'}`;
   document.getElementById('matrixPatentSub').textContent=`目前顯示：${cfg.level}。以下列出符合此技術與功效組合的專利。`;
-  document.getElementById('matrixPatentBody').innerHTML=rows.length?`<div style="overflow:auto"><table class="patent-list-table"><thead><tr><th>公開/公告號</th><th>公開/公告日</th><th>專利名稱</th></tr></thead><tbody>${rows.slice(0,100).map(r=>`<tr><td>${esc(r['公開/公告號'])}</td><td>${esc(r['公開/公告日'])}</td><td>${esc(r['專利名稱'])}</td></tr>`).join('')}</tbody></table></div>`:`<div class="matrix-empty">目前沒有符合此組合的專利。</div>`;
+  document.getElementById('matrixPatentBody').innerHTML=rows.length?`<div style="overflow:auto"><table class="patent-list-table"><thead><tr><th>公開/公告號</th><th>公開/公告日</th><th>專利名稱</th></tr></thead><tbody>${rows.slice(0,100).map(r=>`<tr><td>${patentLink(r['公開/公告號'])}</td><td>${esc(r['公開/公告日'])}</td><td>${esc(r['專利名稱'])}</td></tr>`).join('')}</tbody></table></div>`:`<div class="matrix-empty">目前沒有符合此組合的專利。</div>`;
   document.getElementById('matrixPatentOverlay').classList.add('open');
 }
 document.querySelectorAll('[data-tech-level]').forEach(btn=>btn.onclick=()=>{
@@ -1031,7 +1049,7 @@ function openBaseNode(id){
   if(!visual.children.length)visual.innerHTML='<div class="empty">目前沒有可顯示的圖表資料。</div>';
   const tab=document.getElementById('baseRecordsTab'),title=document.getElementById('baseRecordsTitle');tab.textContent=n.recordsLabel||'相關專利';title.textContent=n.recordsLabel||'相關專利';
   if(n.rules){document.getElementById('baseRecordsTable').innerHTML='<thead><tr><th>項目</th><th>說明</th></tr></thead><tbody>'+n.rules.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join('')+'</tbody>'}
-  else{const rs=n.records||[];document.getElementById('baseRecordsTable').innerHTML='<thead><tr><th>申請號</th><th>申請日</th><th>公開/公告號</th><th>專利名稱</th><th>第一申請人</th><th>IPC</th></tr></thead><tbody>'+rs.slice(0,50).map(r=>`<tr><td>${esc(r['申請號'])}</td><td>${esc(r['申請日'])}</td><td>${esc(r['公開/公告號'])}</td><td>${esc(r['專利名稱'])}</td><td>${esc(r['第一申請人'])}</td><td>${esc(r['IPC'])}</td></tr>`).join('')+'</tbody>'}
+  else{const rs=n.records||[];document.getElementById('baseRecordsTable').innerHTML='<thead><tr><th>申請號</th><th>申請日</th><th>公開/公告號</th><th>專利名稱</th><th>第一申請人</th><th>IPC</th></tr></thead><tbody>'+rs.slice(0,50).map(r=>`<tr><td>${esc(r['申請號'])}</td><td>${esc(r['申請日'])}</td><td>${patentLink(r['公開/公告號'])}</td><td>${esc(r['專利名稱'])}</td><td>${esc(r['第一申請人'])}</td><td>${esc(r['IPC'])}</td></tr>`).join('')+'</tbody>'}
   switchBaseTab('summary');document.getElementById('baseNodeOverlay').classList.add('open');
 }
 function switchBaseTab(name){document.querySelectorAll('.base-tab').forEach(b=>b.classList.toggle('active',b.dataset.baseTab===name));['summary','visual','records'].forEach(x=>document.getElementById('basePanel'+x[0].toUpperCase()+x.slice(1)).classList.toggle('active',x===name))}
@@ -1066,7 +1084,7 @@ function switchDomainTab(name){
 }
 function renderDomainPatentList(){
   const start=(domainPatentPage-1)*DOMAIN_PATENT_PAGE,rs=domainPatentRows.slice(start,start+DOMAIN_PATENT_PAGE);
-  document.getElementById('domainPatentTable').innerHTML='<thead><tr><th>公開/公告號</th><th>公開/公告日</th><th>專利名稱</th></tr></thead><tbody>'+rs.map(r=>`<tr><td>${esc(r['公開/公告號'])}</td><td>${esc(r['公開/公告日'])}</td><td>${esc(r['專利名稱'])}</td></tr>`).join('')+'</tbody>';
+  document.getElementById('domainPatentTable').innerHTML='<thead><tr><th>公開/公告號</th><th>公開/公告日</th><th>專利名稱</th></tr></thead><tbody>'+rs.map(r=>`<tr><td>${patentLink(r['公開/公告號'])}</td><td>${esc(r['公開/公告日'])}</td><td>${esc(r['專利名稱'])}</td></tr>`).join('')+'</tbody>';
   renderPager('domainPatentPagination',domainPatentRows.length,DOMAIN_PATENT_PAGE,domainPatentPage,p=>{domainPatentPage=p;renderDomainPatentList()});
 }
 function treeValue(row,...keys){for(const k of keys){if(row&&String(row[k]||'').trim())return String(row[k]).trim()}return ''}
@@ -1165,14 +1183,59 @@ function recordHasNormalizedEntity(r,field,value,fallbackFields=[]){
 function filterBaseRecords(meta){const rs=B.rows;switch(meta.kind){case'country':return rs.filter(r=>r['_資料國別']===meta.value);case'year':return rs.filter(r=>appYear(r)===Number(meta.value));case'year_range':return rs.filter(r=>{const y=appYear(r);return y>=meta.start&&y<=meta.end});case'inventor':return rs.filter(r=>recordHasNormalizedEntity(r,'_發明人正規化',meta.value,['發明人']));case'applicant':return rs.filter(r=>recordHasNormalizedEntity(r,'_申請法人正規化',meta.value,['申請人','第一申請人']));case'citation_eq':return rs.filter(r=>Number(r['_引用專利數'])===Number(meta.value));case'citation_gte':return rs.filter(r=>Number(r['_引用專利數'])>=Number(meta.value));case'citation_has_data':return rs.filter(r=>Boolean(r['_引用欄有資料'])===Boolean(meta.value));case'ipc3':return rs.filter(r=>String(r['_IPC3']||'').split(/[;；]/).map(x=>x.trim()).filter(Boolean).includes(String(meta.value)));case'ipc':return rs.filter(r=>String(r['IPC']).split(/[;；]/).map(normalizeIpc).includes(normalizeIpc(meta.value)));case'priority_country':return rs.filter(r=>priorityCountriesOf(r).includes(meta.value));default:return rs}}
 let baseListRows=[],baseListPage=1;const BASE_PAGE=20;
 function openBaseList(title,rows,badge='進階探索'){baseListRows=[...(rows||[])].sort((a,b)=>String(b['公開/公告日']).localeCompare(String(a['公開/公告日'])));baseListPage=1;document.getElementById('baseListBadge').textContent=badge;document.getElementById('baseListTitle').textContent=title;document.getElementById('baseListSub').textContent=`共 ${bfmt(baseListRows.length)} 件專利`;renderBaseList();document.getElementById('baseListOverlay').classList.add('open')}
-function renderBaseList(){const start=(baseListPage-1)*BASE_PAGE,rs=baseListRows.slice(start,start+BASE_PAGE);document.getElementById('baseListTable').innerHTML='<thead><tr><th>公開/公告號</th><th>公開/公告日</th><th>專利名稱</th></tr></thead><tbody>'+rs.map(r=>`<tr><td>${esc(r['公開/公告號'])}</td><td>${esc(r['公開/公告日'])}</td><td>${esc(r['專利名稱'])}</td></tr>`).join('')+'</tbody>';renderPager('baseListPagination',baseListRows.length,BASE_PAGE,baseListPage,p=>{baseListPage=p;renderBaseList()})}
+function googlePatentId(value){
+  let id=String(value||'').normalize('NFKC').trim().toUpperCase().replace(/[\s\-‐‑‒–—]+/g,'');
+  // Google Patents 的美國核准專利使用不補零的專利號，例如 US09999090B2 → US9999090B2。
+  const m=id.match(/^US0+(\d+)(B[12])$/);
+  if(m)id=`US${m[1]}${m[2]}`;
+  return id;
+}
+function patentLink(value){
+  const label=String(value||'').trim(),id=googlePatentId(label);
+  if(!id)return esc(label);
+  const href=`https://patents.google.com/patent/${encodeURIComponent(id)}`;
+  return `<a class="patent-link" href="${href}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`;
+}
+function renderBaseList(){const start=(baseListPage-1)*BASE_PAGE,rs=baseListRows.slice(start,start+BASE_PAGE);document.getElementById('baseListTable').innerHTML='<thead><tr><th>公開/公告號</th><th>公開/公告日</th><th>專利名稱</th></tr></thead><tbody>'+rs.map(r=>`<tr><td>${patentLink(r['公開/公告號'])}</td><td>${esc(r['公開/公告日'])}</td><td>${esc(r['專利名稱'])}</td></tr>`).join('')+'</tbody>';renderPager('baseListPagination',baseListRows.length,BASE_PAGE,baseListPage,p=>{baseListPage=p;renderBaseList()})}
 function renderPager(id,total,pageSize,current,onPage){const pages=Math.max(1,Math.ceil(total/pageSize)),el=document.getElementById(id);const nums=[];for(let p=Math.max(1,current-2);p<=Math.min(pages,current+2);p++)nums.push(p);el.innerHTML=`<button class="page-btn" data-p="${current-1}" ${current<=1?'disabled':''}>‹</button>${nums.map(p=>`<button class="page-btn ${p===current?'active':''}" data-p="${p}">${p}</button>`).join('')}<button class="page-btn" data-p="${current+1}" ${current>=pages?'disabled':''}>›</button>`;el.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{const p=Number(b.dataset.p);if(p>=1&&p<=pages&&p!==current)onPage(p)})}
 function renderCoverage(){document.getElementById('coverageTable').innerHTML='<thead><tr><th>國別</th><th>最早公開日</th><th>最晚公開日</th></tr></thead><tbody>'+(D.gpss.coverage||[]).map(x=>`<tr><td>${esc(x.country)}</td><td>${esc(x.earliest)}</td><td>${esc(x.latest)}</td></tr>`).join('')+'</tbody>'}
 function openCoverage(){renderCoverage();document.getElementById('coverageOverlay').classList.add('open')}
 
 let recordRows=[...B.rows],recordPage=1;const RECORD_PAGE=25;
-function renderPatentTable(){const q=String(document.getElementById('recordSearch').value||'').trim().toUpperCase();recordRows=sortByPubDateDesc(!q?[...B.rows]:B.rows.filter(r=>['申請號','公開/公告號','公開/公告日','專利名稱','申請人','第一申請人','IPC'].some(k=>String(r[k]||'').toUpperCase().includes(q))));const pages=Math.max(1,Math.ceil(recordRows.length/RECORD_PAGE));recordPage=Math.min(recordPage,pages);const rs=recordRows.slice((recordPage-1)*RECORD_PAGE,recordPage*RECORD_PAGE);document.getElementById('recordCount').textContent=`${bfmt(recordRows.length)} / ${bfmt(B.rows.length)} 件`; document.getElementById('patentTable').innerHTML='<thead><tr><th>公開/公告號</th><th>公開/公告日</th><th>專利名稱</th><th>申請人</th><th>IPC</th></tr></thead><tbody>'+rs.map(r=>`<tr><td>${esc(r['公開/公告號'])}</td><td>${esc(r['公開/公告日'])}</td><td>${esc(r['專利名稱'])}</td><td>${esc(r['申請人'])}</td><td>${esc(r['IPC'])}</td></tr>`).join('')+'</tbody>';renderPager('recordPagination',recordRows.length,RECORD_PAGE,recordPage,p=>{recordPage=p;renderPatentTable()})}
-document.getElementById('recordSearch').addEventListener('input',()=>{recordPage=1;renderPatentTable()});
+const RECORD_SEARCH_FIELDS={
+  all:['申請號','公開/公告號','公開/公告日','專利名稱','申請人','第一申請人','IPC'],
+  application_no:['申請號'],publication_no:['公開/公告號'],publication_date:['公開/公告日'],
+  title:['專利名稱'],applicant:['申請人','第一申請人'],ipc:['IPC']
+};
+function searchText(v){return String(v||'').normalize('NFKC').trim().toLocaleUpperCase('en-US')}
+function activeRecordConditions(){
+  return [...document.querySelectorAll('#recordSearchConditions [data-search-row]')].map(row=>({
+    field:row.querySelector('.record-field')?.value||'all',
+    q:searchText(row.querySelector('.record-query')?.value||'')
+  })).filter(x=>x.q);
+}
+function recordMatchesCondition(r,c){
+  const keys=RECORD_SEARCH_FIELDS[c.field]||RECORD_SEARCH_FIELDS.all;
+  return keys.some(k=>searchText(r[k]).includes(c.q));
+}
+function renderPatentTable(){
+  const conditions=activeRecordConditions();
+  recordRows=sortByPubDateDesc(!conditions.length?[...B.rows]:B.rows.filter(r=>conditions.every(c=>recordMatchesCondition(r,c))));
+  const pages=Math.max(1,Math.ceil(recordRows.length/RECORD_PAGE));recordPage=Math.min(recordPage,pages);
+  const rs=recordRows.slice((recordPage-1)*RECORD_PAGE,recordPage*RECORD_PAGE);
+  document.getElementById('recordCount').textContent=`${bfmt(recordRows.length)} / ${bfmt(B.rows.length)} 件`;
+  document.getElementById('patentTable').innerHTML='<thead><tr><th>公開/公告號</th><th>公開/公告日</th><th>專利名稱</th><th>申請人</th><th>IPC</th></tr></thead><tbody>'+rs.map(r=>`<tr><td>${patentLink(r['公開/公告號'])}</td><td>${esc(r['公開/公告日'])}</td><td>${esc(r['專利名稱'])}</td><td>${esc(r['申請人'])}</td><td>${esc(r['IPC'])}</td></tr>`).join('')+'</tbody>';
+  renderPager('recordPagination',recordRows.length,RECORD_PAGE,recordPage,p=>{recordPage=p;renderPatentTable()});
+}
+function addRecordCondition(){
+  const row=document.createElement('div');row.className='search-condition-row';row.dataset.searchRow='';
+  row.innerHTML=`<span class="search-logic">AND</span><select class="record-field" aria-label="搜尋欄位"><option value="all">全部欄位</option><option value="application_no">申請號</option><option value="publication_no">公開/公告號</option><option value="publication_date">公開/公告日</option><option value="title">專利名稱</option><option value="applicant">申請人</option><option value="ipc">IPC</option></select><input class="record-query" placeholder="增加 AND 條件…" aria-label="搜尋文字"><button class="search-condition-btn remove" type="button" title="移除此條件" aria-label="移除此條件">−</button>`;
+  document.getElementById('recordSearchConditions').appendChild(row);row.querySelector('.record-query').focus();
+}
+document.getElementById('addRecordCondition').addEventListener('click',addRecordCondition);
+document.getElementById('recordSearchConditions').addEventListener('input',e=>{if(e.target.matches('.record-query')){recordPage=1;renderPatentTable()}});
+document.getElementById('recordSearchConditions').addEventListener('change',e=>{if(e.target.matches('.record-field')){recordPage=1;renderPatentTable()}});
+document.getElementById('recordSearchConditions').addEventListener('click',e=>{const btn=e.target.closest('.search-condition-btn.remove');if(!btn)return;btn.closest('[data-search-row]')?.remove();recordPage=1;renderPatentTable()});
 ['coverageBtn','coverageInlineBtn'].forEach(id=>document.getElementById(id).onclick=openCoverage);
 document.getElementById('coverageClose').onclick=()=>document.getElementById('coverageOverlay').classList.remove('open');document.getElementById('coverageOverlay').addEventListener('click',e=>{if(e.target===e.currentTarget)e.currentTarget.classList.remove('open')});
 document.getElementById('baseModalClose').onclick=()=>document.getElementById('baseNodeOverlay').classList.remove('open');document.getElementById('baseNodeOverlay').addEventListener('click',e=>{if(e.target===e.currentTarget)e.currentTarget.classList.remove('open')});
