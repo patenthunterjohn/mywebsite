@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generator_version": "patent_html_pipeline_v2.6.8.2",
-  "build_id": "20261130_214042",
+  "generator_version": "patent_html_pipeline_v2.6.8.4",
+  "build_id": "20261130_222248",
   "company": "TSMC",
   "output_mode": "shared-site",
   "status": "PASS",
@@ -9,463 +9,522 @@
     {
       "id": "patent_pool",
       "status": "PASS",
-      "message": "公司專利池 665 件",
+      "message": "公司專利池 74,288 件",
       "metrics": {
-        "pool_size": 665
+        "pool_size": 74288
       }
     },
     {
       "id": "company_filter",
       "status": "PASS",
-      "message": "公司過濾後保留 665 件申請案",
+      "message": "公司過濾後保留 74,288 件申請案",
       "metrics": {
         "enabled": true,
         "company": "TSMC",
         "aliases": [
-          "大陸商台積電(中國)有限公司",
+          "Taiwan Semiconductor Manufacturing Company, Ltd.",
+          "台灣積體電路製造股份有限公司",
+          "Taiwan Semiconductor Manufacturing Company",
+          "TSMC CHINA COMPANY, LIMITED",
           "TSMC NANJING COMPANY, LIMITED",
+          "Company, Ltd., Taiwan Semiconductor Manufacturing",
+          "Ltd., Taiwan Semiconductor Manufacturing Company,",
+          "TSMC Solid State Lighting Ltd.",
+          "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, L",
           "TSMC Solar Ltd.",
-          "TSMC Arizona Corporation"
+          "TAIWAN SEMICONDUCTOR MANUFACTURING",
+          "Taiwan Semiconductor Manufacturing Company, Ltd., (\"TSMC\")",
+          "Taiwan Semiconductor Manufacturing Corporation",
+          "Taiwan Semiconductor Manufacturing Co., Inc.",
+          "Taiwan Semiconductor Manufacturing Co., Lid.",
+          "Taiwan Semiconductor Manufacturing Comapny, Ltd.",
+          "TSMC Arizona Corporation",
+          "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY LI",
+          "Taiwan Semiconductor Manufacturing Compnay, Ltd.",
+          "Taiwan Semiconductor Manufacturing, Ltd.",
+          "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY LT",
+          "TSMC-Acer Semiconductor Manufacturing Corp.",
+          "Taiwan Semiconductor Manufacturing Corp. Ltd.",
+          "TAIWAN SEMICONDUCTOR MANUFACTURING COM, LTD.",
+          "TSMC Acer Semiconductor Manufacturing Inc.",
+          "Taiwan Semiconductor Manufacturing Co., Ltd. Hsinchu",
+          "Taiwan Semiconductor Manufacturing Company Co., Ltd.",
+          "Taiwan Taiwan Semiconductor Manufacturing Company, Ltd.",
+          "DO NOT USE—Taiwan Semiconductor Manufacturing Co., Ltd.",
+          "Limited, Taiwan Semiconductor Manufacturing Compnay",
+          "Ltd., TAIWAN SEMICONDUCTOR MANUFACTURING,",
+          "MOMPANY, LTD., TAIWAN SEMICONDUCTOR MANUFACTURING",
+          "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY,N LTD.",
+          "TAIWAN SEMICONDUCTOR MANUFACTURING DOMPANY, LTD.",
+          "TSMC Sold State Lighting Ltd.",
+          "TSMC-Acer Semiconductor Manufacturing Company",
+          "Taiwan Semiconductor Manufacturing C., Ltd.",
+          "Taiwan Semiconductor Manufacturing Campany, Ltd.",
+          "Taiwan Semiconductor Manufacturing Cimpany, Ltd.",
+          "Taiwan Semiconductor Manufacturing Co,M Ltd.",
+          "Taiwan Semiconductor Manufacturing Col., Ltd.",
+          "Taiwan Semiconductor Manufacturing Comp. Ltd.",
+          "Taiwan Semiconductor Manufacturing Compant, Ltd.",
+          "Taiwan Semiconductor Manufacturing Company Limited Limited",
+          "Taiwan Semiconductor Manufacturing Company, Litd.",
+          "Taiwan Semiconductor Manufacturing Computer",
+          "Taiwan Semiconductor Manufacturing Con., Ltd.",
+          "Taiwan Semiconductor Manufacturing Copmany",
+          "Taiwan Semiconductor Manufacturing Copmany, Ltd.",
+          "Taiwan Semiconductor Manufacturing Dp., Ltd.",
+          "Taiwan Semiconductor Manufacturing Go. Ltd.",
+          "Taiwan Semiconductor Manufacturing Ltd. Co.",
+          "Taiwan Semiconductor Manufacturing Xo., Ltd.",
+          "Taiwan Semiconductor Manufacturing, Inc."
         ],
         "raw_row_count": 123070,
-        "kept_row_count": 1055,
-        "excluded_row_count": 122015,
+        "kept_row_count": 123000,
+        "excluded_row_count": 70,
         "raw_application_count": 74347,
-        "kept_application_count": 665,
-        "excluded_application_count": 73682,
+        "kept_application_count": 74288,
+        "excluded_application_count": 59,
         "excluded_samples": [
           {
             "_資料國別": "TW",
-            "申請號": "TW111123504",
-            "公開/公告號": "TW202401711A",
-            "專利名稱": "電子裝置、其電路板及電子裝置之製造方法;ELECTRIC DEVICE, ITS CIRCUIT BOARD AND METHOD OF MANUFACTURING THE ELECTRIC DEVICE",
-            "申請人": "創意電子股份有限公司;GLOBAL UNICHIP CORPORATION;台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "創意電子股份有限公司;GLOBAL UNICHIP CORPORATION"
+            "申請號": "TW101132457",
+            "公開/公告號": "TW201320376A",
+            "專利名稱": "用以支持太陽能電池板的框架、太陽能模組以及太陽能模組之複合式框架構件的組裝方法;A FRAME FOR SUPPORTING SOLAR PANELS, A SOLAR MODULE AND A METHOD FOR ASSEMBLING A COMPOUND FRAME MEMBER FOR A SOLAR MODULE",
+            "申請人": "台積太陽能股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING CO. SOLAR, LTD.",
+            "第一申請人": "台積太陽能股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING CO. SOLAR, LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW111140971",
-            "公開/公告號": "TW202401806A",
-            "專利名稱": "具有新型保護二極體結構之堆疊式影像感測器裝置及製造其之方法;STACKED IMAGE SENSOR DEVICES WITH NOVEL PROTECTION DIODE STRUCTURE AND METHOD OF FABRICATING THE SAME",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY LTD."
+            "申請號": "TW101143197",
+            "公開/公告號": "TW201321652A",
+            "專利名稱": "發光裝置、燈光照明設備及照明模組;ILLUMINATION APPARATUSES, LIGHTING INSTRUMENT, AND LIGHTING MODULE",
+            "申請人": "台積固態照明股份有限公司;TSMC SOLID STATE LIGHTING LTD.",
+            "第一申請人": "台積固態照明股份有限公司;TSMC SOLID STATE LIGHTING LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW111150030",
-            "公開/公告號": "TW202401057A",
-            "專利名稱": "包含微環調變器的光子系統及其使用方法;PHOTONIC SYSTEM INCLUDING MICRO RING MODULATOR AND METHOD OF USING",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY LTD."
+            "申請號": "TW101145397",
+            "公開/公告號": "TW201323767A",
+            "專利名稱": "路燈、發光設備及其發光模組;STREET LIGHT, LIGHTING INSTRUMENT AND LIGHTING MODULE THEREOF",
+            "申請人": "台積固態照明股份有限公司;TSMC SOLID STATE LIGHTING LTD.",
+            "第一申請人": "台積固態照明股份有限公司;TSMC SOLID STATE LIGHTING LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112100673",
-            "公開/公告號": "TW202401867A",
-            "專利名稱": "MIM電容及其形成方法;MIM CAPACITOR AND METHOD OF FORMING THE SAME",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW102104155",
+            "公開/公告號": "TW201334210A",
+            "專利名稱": "太陽能面板裝置及太陽能電池的裝配方法;SOLAR CELL WITH LOW PROFILE POTTING BOX",
+            "申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD.",
+            "第一申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112100674",
-            "公開/公告號": "TW202401731A",
-            "專利名稱": "具有高導磁合金芯電感器的封裝及其製造方法;PACKAGE WITH PERMALLOY CORE INDUCTOR AND MANUFACTURING METHOD THEREOF",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW102104157",
+            "公開/公告號": "TW201333239A",
+            "專利名稱": "太陽能電池的形成裝置與形成方法;APPARATUS AND METHOD FOR FORMING SOLAR CELL",
+            "申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD.",
+            "第一申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112100676",
-            "公開/公告號": "TW202401531A",
-            "專利名稱": "半導體裝置及製作方法;SEMICONDUCTOR DEVICE AND METHOD OF MAKING",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW102105122",
+            "公開/公告號": "TW201336107A",
+            "專利名稱": "裝置及發光二極體與其形成方法;APPARATUSES AND LIGHT EMITTING DIODES AND METHODS FOR MANUFACTURING THE SAME",
+            "申請人": "台積固態照明股份有限公司;TSMC SOLID STATE LIGHTING LTD.",
+            "第一申請人": "台積固態照明股份有限公司;TSMC SOLID STATE LIGHTING LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112100685",
-            "公開/公告號": "TW202401584A",
-            "專利名稱": "半導體封裝及其形成方法;SEMICONDUCTOR PACKAGES AND METHODS OF FORMING THE SAME",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW102105123",
+            "公開/公告號": "TW201336108A",
+            "專利名稱": "裝置與半導體元件及其形成方法;APPARATUSES AND SEMICONDUCTOR DEVICES AND METHODS FOR MANUFACTURING THE SAME",
+            "申請人": "台積固態照明股份有限公司;TSMC SOLID STATE LIGHTING LTD.",
+            "第一申請人": "台積固態照明股份有限公司;TSMC SOLID STATE LIGHTING LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112100699",
-            "公開/公告號": "TW202401289A",
-            "專利名稱": "積體電路的製造方法及積體電路設計系統;METHOD FOR MAKING AN INTEGRATING CIRCUIT AND INTEGRATED CIRCUIT DESIGN SYSTEM",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW102108788",
+            "公開/公告號": "TW201340384A",
+            "專利名稱": "元件與發光二極體與其製作方法;DEVICES AND LIGHT EMITTING DIODES AND METHODS OF FABRICATING THE SAME",
+            "申請人": "台積固態照明股份有限公司;TSMC SOLID STATE LIGHTING LTD.",
+            "第一申請人": "台積固態照明股份有限公司;TSMC SOLID STATE LIGHTING LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112100720",
-            "公開/公告號": "TW202401744A",
-            "專利名稱": "記憶體裝置及其形成方法;MEMORY DEVICE AND METHODS OF FORMING THE SAME",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW101132458",
+            "公開/公告號": "TW201342652A",
+            "專利名稱": "薄膜光伏元件的形成方法與ＣＩＧＳ太陽能電池結構;CIGS SOLAR CELL STRUCTURES AND METHODS FOR MANUFACTURING THIN FILM PHOTOVOLTAIC DEVICES",
+            "申請人": "台積太陽能股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING CO. SOLAR, LTD.",
+            "第一申請人": "台積太陽能股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING CO. SOLAR, LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112100732",
-            "公開/公告號": "TW202401575A",
-            "專利名稱": "半導體結構及製造方法;SEMICONDUCTOR STRUCTURE AND METHOD OF MANUFACTURE",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW102129096",
+            "公開/公告號": "TW201409771A",
+            "專利名稱": "發光二極體發光裝置、封裝發光二極體的方法、封裝晶粒的方法;METHOD AND APPARATUS FOR FABRICATING PHOSPHOR-COATED LED DIES",
+            "申請人": "台積固態照明股份有限公司;TSMC SOLID STATE LIGHTING LTD.",
+            "第一申請人": "台積固態照明股份有限公司;TSMC SOLID STATE LIGHTING LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112100733",
-            "公開/公告號": "TW202401833A",
-            "專利名稱": "電晶體、半導體裝置及半導體結構製造方法;TRANSISTOR, SEMICONDUCTOR DEVICE AND METHOD OF MANUFACTURING SEMICONDUCTOR STRUCTURE",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW102128943",
+            "公開/公告號": "TW201411871A",
+            "專利名稱": "可移除蓋系統及製造太陽能電池之方法;REMOVABLE COVER SYSTEM AND METHOD FOR FABRICATING SOLAR CELLS",
+            "申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD.",
+            "第一申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112100751",
-            "公開/公告號": "TW202401615A",
-            "專利名稱": "積體晶片處理工具;INTEGRATED CHIP PROCESSING TOOL",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW102133138",
+            "公開/公告號": "TW201411875A",
+            "專利名稱": "在基底成長ＩＩＩ－Ｖ族化合物層的方法及具有該ＩＩＩ－Ｖ族化合物層的半導體裝置與照明裝置;METHOD OF GROWING A III-V GROUP COMPOUND MATERIAL ON A SUBSTRATE, AND A SEMICONDUCTOR DEVICE AND A LIGHTING APPARATUS COMPRISING THE III-V GROUP COMPOUND MATERIAL",
+            "申請人": "台積固態照明股份有限公司;TSMC SOLID STATE LIGHTING LTD.",
+            "第一申請人": "台積固態照明股份有限公司;TSMC SOLID STATE LIGHTING LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112100753",
-            "公開/公告號": "TW202401059A",
-            "專利名稱": "光學神經網路的半導體裝置、設備及其形成方法;SEMICONDUCTOR DEVICES, APPARATUS OF OPTICAL NEURAL NETWORK AND METHODS OF FORMING THE SAME",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW102133140",
+            "公開/公告號": "TW201411877A",
+            "專利名稱": "光學裝置以及發光裝置及其製造方法;PHOTONIC DEVICES, LIGHT-EMITTING DEVICES AND METHODS OF FABRICATING THE LIGHT-EMITTING DEVICES",
+            "申請人": "台積固態照明股份有限公司;TSMC SOLID STATE LIGHTING LTD.",
+            "第一申請人": "台積固態照明股份有限公司;TSMC SOLID STATE LIGHTING LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112100794",
-            "公開/公告號": "TW202401823A",
-            "專利名稱": "半導體裝置與其形成方法;SEMICONDUCTOR DEVICE AND METHOD OF FORMING THE SAME",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW102133142",
+            "公開/公告號": "TW201411878A",
+            "專利名稱": "光學裝置及照明設備;ILLUMINATION APPARATUS AND PHOTONIC DEVICE",
+            "申請人": "台積固態照明股份有限公司;TSMC SOLID STATE LIGHTING LTD.",
+            "第一申請人": "台積固態照明股份有限公司;TSMC SOLID STATE LIGHTING LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112100795",
-            "公開/公告號": "TW202401712A",
-            "專利名稱": "半導體封裝;SEMICONDUCTOR PACKAGE",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW102129241",
+            "公開/公告號": "TW201413994A",
+            "專利名稱": "薄膜太陽能電池及其製造方法;SOLAR CELL",
+            "申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD.",
+            "第一申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112100858",
-            "公開/公告號": "TW202401732A",
-            "專利名稱": "積體電路裝置及製造方法;INTEGRATED CIRCUIT DEVICE AND MANUFACTURING METHOD",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW102130174",
+            "公開/公告號": "TW201414003A",
+            "專利名稱": "發光二極體之封裝及製作方法、照明裝置;METHODS OF PACKAGING AND FABRICATING LIGHT-EMITTING DIODES, AND LIGHTING APPARATUS",
+            "申請人": "台積固態照明股份有限公司;TSMC SOLID STATE LIGHTING LTD.",
+            "第一申請人": "台積固態照明股份有限公司;TSMC SOLID STATE LIGHTING LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112100859",
-            "公開/公告號": "TW202401934A",
-            "專利名稱": "光子封裝及製造方法;PHOTONIC PACKAGE AND METHOD OF MANUFACTURE",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW102134955",
+            "公開/公告號": "TW201413171A",
+            "專利名稱": "照明裝置及其製造方法、發光照明模組;LIGHTING APPARATUS AND METHOD OF FABRICATING THE SAME, AND PHOTONIC LIGHTING MODULE",
+            "申請人": "台積固態照明股份有限公司;TSMC SOLID STATE LIGHTING LTD.",
+            "第一申請人": "台積固態照明股份有限公司;TSMC SOLID STATE LIGHTING LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112100877",
-            "公開/公告號": "TW202402004A",
-            "專利名稱": "光學系統及其元件的操作方法;OPTICAL SYSTEM AND OPERATING METHOD OF OPTICAL DEVICE",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW102133144",
+            "公開/公告號": "TW201417337A",
+            "專利名稱": "照明裝置及高壓發光二極體裝置的製造方法;LIGHTING APPARATUSES AND METHODS OF FABRICATING HIGH VOLTAGE LIGHT-EMITTING DIODE APPARATUSES",
+            "申請人": "台積固態照明股份有限公司;TSMC SOLID STATE LIGHTING LTD.",
+            "第一申請人": "台積固態照明股份有限公司;TSMC SOLID STATE LIGHTING LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112100981",
-            "公開/公告號": "TW202401695A",
-            "專利名稱": "半導體封裝及方法;SEMICONDUCTOR PACKAGE AND METHOD",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW102138608",
+            "公開/公告號": "TW201418494A",
+            "專利名稱": "用於成型一材料薄膜於一太陽能電池底材上之裝置;APPARATUS FOR FORMING A MATERIAL FILM ON A SOLAR CELL SUBSTRATE",
+            "申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD.",
+            "第一申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112100982",
-            "公開/公告號": "TW202401989A",
-            "專利名稱": "類比至數位轉換器以及使量化誤差減小的方法;ANALOG-TO-DIGITAL CONVERTER AND METHOD OF REDUCING QUANTIZATION ERROR",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW102139909",
+            "公開/公告號": "TW201419565A",
+            "專利名稱": "薄膜太陽能電池元件的製作方法與ＣＩＧＳ太陽能電池製程器具;METHOD FOR MANUFACTURING A THIN FILM SOLAR CELL DEVICE AND CIGS SOLAR CELL FABRICATION PROCESS TOOL",
+            "申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD.",
+            "第一申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112101101",
-            "公開/公告號": "TW202401663A",
-            "專利名稱": "互連結構和其製造方法;INTERCONNECT STRUCTURE AND MANUFACTURING METHOD THEREOF",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW102140629",
+            "公開/公告號": "TW201421725A",
+            "專利名稱": "太陽能電池及其形成方法;INDIUM SPUTTERING METHOD AND MATERIALS FOR CHALCOPYRITE-BASED MATERIAL USABLE AS SOLAR CELL ABSORBER LAYERS",
+            "申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD.",
+            "第一申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112101184",
-            "公開/公告號": "TW202401597A",
-            "專利名稱": "半導體結構及其形成方法;SEMICONDUCTOR STRUCTURE AND METHOD OF FORMING THE SAME",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW102142785",
+            "公開/公告號": "TW201423029A",
+            "專利名稱": "太陽能電池薄膜厚度的量測方法與其裝置及太陽能電池模組上多重位置之厚度的量測方法;METHOD AND APPARATUS FOR MEASURING THICKNESS OF A SOLAR CELL FILM AND METHOD FOR MEASURING THICKNESS AT MULTIPLE LOCATIONS ON A SOLAR CELL MODULE",
+            "申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD.",
+            "第一申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112101546",
-            "公開/公告號": "TW202401866A",
-            "專利名稱": "半導體結構及其形成方法;SEMICONDUCTOR STRUCTURE AND FORMING METHOD THEREOF",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW102144360",
+            "公開/公告號": "TW201424030A",
+            "專利名稱": "太陽能電池的形成方法與製作裝置;METHOD OF FORMING SOLAR CELL AND MANUFACTURING APPARATUS",
+            "申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD.",
+            "第一申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112101547",
-            "公開/公告號": "TW202401832A",
-            "專利名稱": "半導體結構;SEMICONDUCTOR STRUCTURE",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW102143988",
+            "公開/公告號": "TW201428992A",
+            "專利名稱": "製造太陽能電池的裝置及方法;APPARATUS AND METHOD OF FORMING SOLAR CELL",
+            "申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD.",
+            "第一申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112101548",
-            "公開/公告號": "TW202401659A",
-            "專利名稱": "具有隔離結構的半導體結構;SEMICONDUCTOR STRUCTURE WITH ISOLATION STRUCTURE",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW102145799",
+            "公開/公告號": "TW201431041A",
+            "專利名稱": "發光二極體封裝結構與封裝發光二極體的方法及發光裝置;LED PACKAGING STRUCTURE AND METHOD FOR PACKAGING LED AND PHOTONIC LIGHTING APPARATUS",
+            "申請人": "台積固態照明股份有限公司;TSMC SOLID STATE LIGHTING LTD.",
+            "第一申請人": "台積固態照明股份有限公司;TSMC SOLID STATE LIGHTING LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112101862",
-            "公開/公告號": "TW202401660A",
-            "專利名稱": "深溝槽隔離結構及其製造方法;DEEP TRENCH ISOLATION STRUCTURE AND METHODS FOR FABRICATION THEREOF",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW102148202",
+            "公開/公告號": "TW201436260A",
+            "專利名稱": "光伏元件與其製作方法;PHOTOVOLTAIC DEVICE AND METHOD FOR FABRICATING THE SAME",
+            "申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD.",
+            "第一申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112101863",
-            "公開/公告號": "TW202401519A",
-            "專利名稱": "半導體裝置及其形成方法;SEMICONDUCTOR DEVICE AND METHOD FOR FORMING THE SAME",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW102149202",
+            "公開/公告號": "TW201436261A",
+            "專利名稱": "光伏元件與其製作方法;PHOTOVOLTAIC DEVICE AND METHOD FOR FABRICATING THE SAME",
+            "申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD.",
+            "第一申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112101910",
-            "公開/公告號": "TW202401728A",
-            "專利名稱": "半導體結構及其形成方法;SEMICONDUCTOR STRUCTURE AND METHODS FOR FORMING THE SAME",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW103101735",
+            "公開/公告號": "TW201436293A",
+            "專利名稱": "封裝發光二極體之方法及發光二極體封裝結構;METHOD OF PACKAGING A LIGHT-EMITTING DIODE AND LIGHT-EMITTING DIODE PACKAGING STRUCTURE",
+            "申請人": "台積固態照明股份有限公司;TSMC SOLID STATE LIGHTING LTD.",
+            "第一申請人": "台積固態照明股份有限公司;TSMC SOLID STATE LIGHTING LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112102012",
-            "公開/公告號": "TW202400359A",
-            "專利名稱": "半導體處理工具及操作方法;SEMICONDUCTOR PROCESSING TOOL AND METHODS OF OPERATION",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW103101736",
+            "公開/公告號": "TW201436635A",
+            "專利名稱": "發光二極體裝置、電子裝置，以及電子電路;LIGHT-EMITTING DIODE DEVICE, ELECTRONIC DEVICE, AND ELECTRONIC CIRCUIT",
+            "申請人": "台積固態照明股份有限公司;TSMC SOLID STATE LIGHTING LTD.",
+            "第一申請人": "台積固態照明股份有限公司;TSMC SOLID STATE LIGHTING LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112102019",
-            "公開/公告號": "TW202401700A",
-            "專利名稱": "冷卻蓋、包括其的封裝的半導體裝置以及冷卻封裝的半導體裝置的方法;COOLING COVER, PACKAGED SEMICONDUCTOR DEVICES INCLUDING THE SAME, AND METHOD OF COOLING PACKAGED SEMICONDUCTOR DEVICES",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW103106414",
+            "公開/公告號": "TW201436248A",
+            "專利名稱": "太陽能電池與其形成方法;SOLAR CELL AND METHOD FOR MANUFACTURING THE SAME",
+            "申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD.",
+            "第一申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112102022",
-            "公開/公告號": "TW202401858A",
-            "專利名稱": "半導體裝置;SEMICONDUCTOR DEVICE",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW103106416",
+            "公開/公告號": "TW201436276A",
+            "專利名稱": "太陽能電池之封裝方法;METHOD FOR ENCAPSULATING A SOLAR CELL",
+            "申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD.",
+            "第一申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112102434",
-            "公開/公告號": "TW202401551A",
-            "專利名稱": "晶圓邊緣修整方法與雙修整刀片工具;WAFER EDGE TRIMMING METHOD AND DUAL TRIM BLADE TOOL",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW103108091",
+            "公開/公告號": "TW201434537A",
+            "專利名稱": "遮罩組件及噴塗晶片之方法;SHADOW MASK ASSEMBLY",
+            "申請人": "台積固態照明股份有限公司;TSMC SOLID STATE LIGHTING LTD.",
+            "第一申請人": "台積固態照明股份有限公司;TSMC SOLID STATE LIGHTING LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112102438",
-            "公開/公告號": "TW202401808A",
-            "專利名稱": "影像感測器結構及其形成方法;IMAGE SENSOR STRUCTURE AND METHOD OF FORMING THE SAME",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW103109372",
+            "公開/公告號": "TW201436264A",
+            "專利名稱": "太陽能電池及其製造方法;SOLAR CELL AND METHOD OF MANUFACTURE THEREOF",
+            "申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD.",
+            "第一申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112102972",
-            "公開/公告號": "TW202401799A",
-            "專利名稱": "記憶體裝置及其形成方法;MEMORY DEVICE AND FORMING METHOD THEREOF",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW103100480",
+            "公開/公告號": "TW201445754A",
+            "專利名稱": "太陽能電池及其製造方法;SOLAR CELL OR TANDEM SOLAR CELL AND METHOD OF FORMING SAME",
+            "申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD.",
+            "第一申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112103384",
-            "公開/公告號": "TW202401745A",
-            "專利名稱": "積體電路及其形成方法;INTEGRATED CIRCUIT AND METHOD FOR FORMING THE SAME",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW103100618",
+            "公開/公告號": "TW201448241A",
+            "專利名稱": "太陽能電池與其製作方法;SOLAR CELL AND METHOD OF FABRICATING THE SAME",
+            "申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD.",
+            "第一申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112103566",
-            "公開/公告號": "TW202401576A",
-            "專利名稱": "半導體裝置及其製造方法;SEMICONDUCTOR DEVICE AND METHOD OF MANUFACTURING THE SAME",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW103100619",
+            "公開/公告號": "TW201448242A",
+            "專利名稱": "用於形成太陽能電池的光照設備以及太陽能電池的製造方法;APPARATUS AND METHOD FOR PRODUCING SOLAR CELLS USING LIGHT TREATMENT",
+            "申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD.",
+            "第一申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112103569",
-            "公開/公告號": "TW202401685A",
-            "專利名稱": "晶片封裝結構;CHIP PACKAGE STRUCTURE",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW103106706",
+            "公開/公告號": "TW201501343A",
+            "專利名稱": "太陽能電池的製作方法、噴嘴組件、與沉積系統;METHOD FOR FABRICATING SOLAR CELL, NOZZLE ASSEMBLY, AND DEPOSITION SYSTEM",
+            "申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD.",
+            "第一申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112103859",
-            "公開/公告號": "TW202401800A",
-            "專利名稱": "半導體裝置及其製造方法以及包括記憶體堆疊的半導體裝置的製造方法;SEMICONDUCTOR DEVICE AND METHOD FOR FORMING THE SAME AND METHOD OF FORMING A SEMICONDUCTOR DEVICE INCLUDING A MEMORY STACK",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW103106707",
+            "公開/公告號": "TW201500702A",
+            "專利名稱": "光伏系統、增加光伏系統效能的方法以及增加光伏產生器效能的系統;PHOTOVOLTAIC SYSTEM, METHOD OF INCREASING THE EFFICIENCY THEREOF AND SYSTEM FOR INCREASING THE EFFICIENCY OF A PHOTOVOLTAIC GENERATOR",
+            "申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD.",
+            "第一申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112104679",
-            "公開/公告號": "TW202401777A",
-            "專利名稱": "記憶體結構及其形成方法;MEMORY STRUCTURE AND METHOD OF FORMING THE SAME",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW103100772",
+            "公開/公告號": "TW201503396A",
+            "專利名稱": "光伏裝置及製造光伏裝置之方法;PHOTOVOLTAIC DEVICE AND METHOD OF MAKING A PHOTOVOLTAIC DEVICE",
+            "申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD.",
+            "第一申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112104883",
-            "公開/公告號": "TW202401158A",
-            "專利名稱": "動態控制恆溫倍縮光罩組件的倍縮光罩溫度的方法;METHOD FOR DYNAMICALLY CONTROLLING RETICLE TEMPERATURE OF THERMOSTATIC RETICLE ASSEMBLY",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW103103424",
+            "公開/公告號": "TW201503402A",
+            "專利名稱": "太陽能電池與其製作方法;SOLAR CELL AND METHOD OF FABRICATING THE SAME",
+            "申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD.",
+            "第一申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112104962",
-            "公開/公告號": "TW202401159A",
-            "專利名稱": "半導體製程工具操作方法;OPERATION METHODS FOR SEMICONDUCTOR PROCESSING TOOL",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW103106963",
+            "公開/公告號": "TW201503397A",
+            "專利名稱": "光電裝置及其製造方法;PHOTOVOLTAIC DEVICE AND METHOD OF FABRICATING THE SAME",
+            "申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD.",
+            "第一申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112104997",
-            "公開/公告號": "TW202401434A",
-            "專利名稱": "電力控制裝置、電路及方法;POWER CONTROL DEVICE, CIRCUIT, AND METHOD",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW103106964",
+            "公開/公告號": "TW201503235A",
+            "專利名稱": "基板載具以及沉積硒於基板上之系統與製程;SUBSTRATE CARRIER AND SYSTEM AND PROCESS OF DEPOSITING SELENIUM ON A SUBSTRATE",
+            "申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD.",
+            "第一申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112105183",
-            "公開/公告號": "TW202401778A",
-            "專利名稱": "記憶體裝置及其形成方法;MEMORY DEVICE AND METHODS OF FORMING THE SAME",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW103116354",
+            "公開/公告號": "TW201503379A",
+            "專利名稱": "成型太陽能電池之吸收物層之方法;METHOD OF FORMING AN ABSORBER LAYER OF A SOLAR CELL",
+            "申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD.",
+            "第一申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112105274",
-            "公開/公告號": "TW202401834A",
-            "專利名稱": "半導體裝置及形成方法;SEMICONDUCTOR DEVICES AND METHODS OF FORMATION",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW103103423",
+            "公開/公告號": "TW201505197A",
+            "專利名稱": "用於成型太陽能電池之加熱裝置、成型太陽能電池之方法及用於成型太陽能電池之裝置;HEATER APPARATUS FOR FORMING A SOLAR CELL, METHOD OF FORMING A SOLAR CELL, AND APPARATUS FOR FORMING A SOLAR CELL",
+            "申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD.",
+            "第一申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112105385",
-            "公開/公告號": "TW202401686A",
-            "專利名稱": "封裝結構及其形成方法;PACKAGE STRUCTURE AND FORMING METHOD THEREOF",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW103107583",
+            "公開/公告號": "TW201504464A",
+            "專利名稱": "蒸氣分配裝置及成型太陽能面板之方法;VAPOR DISPENSING APPARATUS AND METHOD FOR FORMING SOLAR PANEL",
+            "申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD.",
+            "第一申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112105399",
-            "公開/公告號": "TW202401677A",
-            "專利名稱": "半導體晶粒;SEMICONDUCTOR DIE",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW103107584",
+            "公開/公告號": "TW201507180A",
+            "專利名稱": "光伏發電裝置及其製作方法;PHOTOVOLTAIC DEVICE AND FABRICATION THEREOF",
+            "申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD.",
+            "第一申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112105449",
-            "公開/公告號": "TW202401501A",
-            "專利名稱": "半導體裝置及其製造方法;SEMICONDUCTOR DEVICE AND METHODS OF MANUFACTURING",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY LTD."
+            "申請號": "TW103107585",
+            "公開/公告號": "TW201507174A",
+            "專利名稱": "用於形成硫族化合物半導體吸收物材料之方法及用於形成硫族化合物半導體吸收物材料之系統;METHOD AND SYSTEM FOR FORMING CHALCOGENIDE SEMICONDUCTOR ABSORBER MATERIALS WITH SODIUM IMPURITIES",
+            "申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD.",
+            "第一申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112105612",
-            "公開/公告號": "TW202401577A",
-            "專利名稱": "半導體裝置及半導體製造方法;SEMICONDUCTOR DEVICE AND SEMICONDUCTOR MANUFACTURING METHOD",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW103107586",
+            "公開/公告號": "TW201507181A",
+            "專利名稱": "形成ＣＩＧＳ膜之方法;MRTHOD OF FORMING CHALCOPYRITE THIN FILM",
+            "申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD.",
+            "第一申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112106056",
-            "公開/公告號": "TW202401835A",
-            "專利名稱": "電晶體裝置及其製造方法;TRANSISTOR DEVICE AND MANUFACTURING METHOD THEREOF",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW103107840",
+            "公開/公告號": "TW201508935A",
+            "專利名稱": "光伏裝置及成型光伏裝置之方法;PHOTOVOLTAIC DEVICE AND METHOD OF FORMING A PHOTOVOLTAIC DEVICE",
+            "申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD.",
+            "第一申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD."
           },
           {
             "_資料國別": "TW",
-            "申請號": "TW112106589",
-            "公開/公告號": "TW202401696A",
-            "專利名稱": "半導體封裝的製造方法;METHOD OF MANUFACTURING SEMICONDUCTOR PACKAGE",
-            "申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
-            "第一申請人": "台灣積體電路製造股份有限公司;TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD."
+            "申請號": "TW103107839",
+            "公開/公告號": "TW201511317A",
+            "專利名稱": "製造太陽能電池的裝置與方法;APPARATUS AND METHODS FOR FABRICATING SOLAR CELLS",
+            "申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD.",
+            "第一申請人": "台積太陽能股份有限公司;TSMC SOLAR LTD."
           }
         ],
         "entity_resolution": {
           "enabled": true,
           "company": "TSMC",
           "target_names": [
-            "TSMC"
+            "TSMC",
+            "Taiwan Semiconductor Manufacturing Company",
+            "Taiwan Semiconductor Manufacturing Company Limited",
+            "Taiwan Semiconductor Manufacturing Co., Ltd.",
+            "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY LTD.",
+            "台灣積體電路製造股份有限公司",
+            "台湾積体電路製造股份有限公司"
           ],
-          "anchor": "大陸商台積電(中國)有限公司",
-          "anchor_application_count": 337,
-          "confirmed_entity_count": 4,
-          "candidate_entity_count": 6,
+          "anchor": "Taiwan Semiconductor Manufacturing Company, Ltd.",
+          "anchor_application_count": 54157,
+          "confirmed_entity_count": 54,
+          "candidate_entity_count": 5,
           "excluded_target_entity_count": 0,
           "group_only_application_count": 0,
-          "candidate_application_count": 142,
-          "unresolved_target_text_application_count": 150,
+          "candidate_application_count": 59,
+          "unresolved_target_text_application_count": 57,
           "manual_aliases": [],
           "manual_excludes": [],
           "confirmed_entities": [
             {
-              "name": "大陸商台積電(中國)有限公司",
+              "name": "Taiwan Semiconductor Manufacturing Company, Ltd.",
+              "match_aliases": [],
+              "local_name_available": true,
               "entity_type": "organization",
               "status": "CONFIRMED",
-              "score": 99.0,
-              "application_count": 337,
-              "year_min": 2018,
+              "score": 123.0,
+              "application_count": 54157,
+              "year_min": 1987,
               "year_max": 2026,
               "relative_to_anchor_pct": 100.0,
               "inventor_overlap_pct": 100.0,
               "ipc_jaccard_pct": 100.0,
               "reasons": [
-                "name_match=0.90",
+                "name_match=1.00",
                 "organization_marker",
+                "exact_core_name",
                 "frequency>=2%_of_anchor",
                 "inventor_overlap>=25%",
                 "ipc_overlap>=50%",
@@ -474,19 +533,51 @@
               ]
             },
             {
-              "name": "TSMC NANJING COMPANY, LIMITED",
+              "name": "台灣積體電路製造股份有限公司",
+              "match_aliases": [
+                "TAIWAN SEMICONDUCTOR MANUFACTURING CO., LTD",
+                "TAIWAN SEMICONDUCTOR MANUFACTURING CO., LTD.",
+                "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY LIMITED",
+                "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY LTD.",
+                "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+                "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY,LTD."
+              ],
+              "local_name_available": true,
               "entity_type": "organization",
               "status": "CONFIRMED",
-              "score": 96.0,
-              "application_count": 261,
-              "year_min": 2019,
+              "score": 108.0,
+              "application_count": 17976,
+              "year_min": 1998,
               "year_max": 2026,
-              "relative_to_anchor_pct": 77.448,
-              "inventor_overlap_pct": 27.52,
-              "ipc_jaccard_pct": 30.51,
+              "relative_to_anchor_pct": 33.192,
+              "inventor_overlap_pct": 0.43,
+              "ipc_jaccard_pct": 57.81,
               "reasons": [
-                "name_match=0.90",
+                "name_match=1.00",
                 "organization_marker",
+                "exact_core_name",
+                "frequency>=2%_of_anchor",
+                "ipc_overlap>=50%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Taiwan Semiconductor Manufacturing Company",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 120.0,
+              "application_count": 2187,
+              "year_min": 1990,
+              "year_max": 2025,
+              "relative_to_anchor_pct": 4.038,
+              "inventor_overlap_pct": 75.27,
+              "ipc_jaccard_pct": 36.98,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
                 "frequency>=2%_of_anchor",
                 "inventor_overlap>=25%",
                 "ipc_overlap>=20%",
@@ -494,147 +585,1158 @@
               ]
             },
             {
-              "name": "TSMC Solar Ltd.",
+              "name": "TSMC CHINA COMPANY, LIMITED",
+              "match_aliases": [],
+              "local_name_available": true,
               "entity_type": "organization",
               "status": "CONFIRMED",
-              "score": 78.0,
-              "application_count": 127,
-              "year_min": 2009,
-              "year_max": 2020,
-              "relative_to_anchor_pct": 37.685,
-              "inventor_overlap_pct": 0.0,
-              "ipc_jaccard_pct": 18.97,
+              "score": 83.0,
+              "application_count": 236,
+              "year_min": 2018,
+              "year_max": 2026,
+              "relative_to_anchor_pct": 0.436,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 12.7,
               "reasons": [
                 "name_match=0.90",
                 "organization_marker",
-                "frequency>=2%_of_anchor",
+                "frequency>=0.1%_of_anchor",
+                "inventor_overlap>=25%",
                 "ipc_overlap>=5%",
                 "year_overlap_or_adjacent"
               ]
             },
             {
-              "name": "TSMC Arizona Corporation",
+              "name": "TSMC NANJING COMPANY, LIMITED",
+              "match_aliases": [],
+              "local_name_available": true,
               "entity_type": "organization",
               "status": "CONFIRMED",
-              "score": 78.0,
-              "application_count": 23,
-              "year_min": 2024,
+              "score": 83.0,
+              "application_count": 188,
+              "year_min": 2019,
               "year_max": 2026,
-              "relative_to_anchor_pct": 6.825,
-              "inventor_overlap_pct": 0.0,
-              "ipc_jaccard_pct": 16.0,
+              "relative_to_anchor_pct": 0.347,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 8.14,
               "reasons": [
                 "name_match=0.90",
                 "organization_marker",
-                "frequency>=2%_of_anchor",
+                "frequency>=0.1%_of_anchor",
+                "inventor_overlap>=25%",
                 "ipc_overlap>=5%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Company, Ltd., Taiwan Semiconductor Manufacturing",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 83.0,
+              "application_count": 119,
+              "year_min": 2012,
+              "year_max": 2013,
+              "relative_to_anchor_pct": 0.22,
+              "inventor_overlap_pct": 99.13,
+              "ipc_jaccard_pct": 7.49,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=0.1%_of_anchor",
+                "inventor_overlap>=25%",
+                "ipc_overlap>=5%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Ltd., Taiwan Semiconductor Manufacturing Company,",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 83.0,
+              "application_count": 90,
+              "year_min": 2012,
+              "year_max": 2013,
+              "relative_to_anchor_pct": 0.166,
+              "inventor_overlap_pct": 99.29,
+              "ipc_jaccard_pct": 7.17,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=0.1%_of_anchor",
+                "inventor_overlap>=25%",
+                "ipc_overlap>=5%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "TSMC Solid State Lighting Ltd.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 81.0,
+              "application_count": 86,
+              "year_min": 2008,
+              "year_max": 2015,
+              "relative_to_anchor_pct": 0.159,
+              "inventor_overlap_pct": 76.19,
+              "ipc_jaccard_pct": 3.87,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=0.1%_of_anchor",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, L",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 83.0,
+              "application_count": 78,
+              "year_min": 2012,
+              "year_max": 2013,
+              "relative_to_anchor_pct": 0.144,
+              "inventor_overlap_pct": 99.59,
+              "ipc_jaccard_pct": 6.19,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=0.1%_of_anchor",
+                "inventor_overlap>=25%",
+                "ipc_overlap>=5%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "TSMC Solar Ltd.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 83.0,
+              "application_count": 77,
+              "year_min": 2012,
+              "year_max": 2020,
+              "relative_to_anchor_pct": 0.142,
+              "inventor_overlap_pct": 41.67,
+              "ipc_jaccard_pct": 5.21,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=0.1%_of_anchor",
+                "inventor_overlap>=25%",
+                "ipc_overlap>=5%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "TAIWAN SEMICONDUCTOR MANUFACTURING",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 102.0,
+              "application_count": 48,
+              "year_min": 1996,
+              "year_max": 2018,
+              "relative_to_anchor_pct": 0.089,
+              "inventor_overlap_pct": 99.37,
+              "ipc_jaccard_pct": 5.54,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "inventor_overlap>=25%",
+                "ipc_overlap>=5%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Taiwan Semiconductor Manufacturing Company, Ltd., (\"TSMC\")",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 32,
+              "year_min": 2009,
+              "year_max": 2012,
+              "relative_to_anchor_pct": 0.059,
+              "inventor_overlap_pct": 96.52,
+              "ipc_jaccard_pct": 4.23,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Taiwan Semiconductor Manufacturing Corporation",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 29,
+              "year_min": 1997,
+              "year_max": 2004,
+              "relative_to_anchor_pct": 0.054,
+              "inventor_overlap_pct": 67.74,
+              "ipc_jaccard_pct": 3.26,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Taiwan Semiconductor Manufacturing Co., Inc.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 17,
+              "year_min": 1997,
+              "year_max": 2026,
+              "relative_to_anchor_pct": 0.031,
+              "inventor_overlap_pct": 92.11,
+              "ipc_jaccard_pct": 3.91,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Taiwan Semiconductor Manufacturing Co., Lid.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 14,
+              "year_min": 2021,
+              "year_max": 2025,
+              "relative_to_anchor_pct": 0.026,
+              "inventor_overlap_pct": 98.15,
+              "ipc_jaccard_pct": 3.26,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Taiwan Semiconductor Manufacturing Comapny, Ltd.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 14,
+              "year_min": 2003,
+              "year_max": 2024,
+              "relative_to_anchor_pct": 0.026,
+              "inventor_overlap_pct": 98.51,
+              "ipc_jaccard_pct": 1.3,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "TSMC Arizona Corporation",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 13,
+              "year_min": 2024,
+              "year_max": 2026,
+              "relative_to_anchor_pct": 0.024,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 1.95,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY LI",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 11,
+              "year_min": 2012,
+              "year_max": 2012,
+              "relative_to_anchor_pct": 0.02,
+              "inventor_overlap_pct": 97.37,
+              "ipc_jaccard_pct": 1.63,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Taiwan Semiconductor Manufacturing Compnay, Ltd.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 6,
+              "year_min": 1996,
+              "year_max": 2023,
+              "relative_to_anchor_pct": 0.011,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 1.63,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Taiwan Semiconductor Manufacturing, Ltd.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 6,
+              "year_min": 1996,
+              "year_max": 2023,
+              "relative_to_anchor_pct": 0.011,
+              "inventor_overlap_pct": 93.75,
+              "ipc_jaccard_pct": 0.98,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY LT",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 5,
+              "year_min": 2012,
+              "year_max": 2013,
+              "relative_to_anchor_pct": 0.009,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.65,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "TSMC-Acer Semiconductor Manufacturing Corp.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 4,
+              "year_min": 1999,
+              "year_max": 2000,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 50.0,
+              "ipc_jaccard_pct": 0.65,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Taiwan Semiconductor Manufacturing Corp. Ltd.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 3,
+              "year_min": 1994,
+              "year_max": 2001,
+              "relative_to_anchor_pct": 0.006,
+              "inventor_overlap_pct": 45.45,
+              "ipc_jaccard_pct": 0.65,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "TAIWAN SEMICONDUCTOR MANUFACTURING COM, LTD.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 2,
+              "year_min": 2012,
+              "year_max": 2012,
+              "relative_to_anchor_pct": 0.004,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.65,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "TSMC Acer Semiconductor Manufacturing Inc.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 2,
+              "year_min": 1999,
+              "year_max": 1999,
+              "relative_to_anchor_pct": 0.004,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.65,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Taiwan Semiconductor Manufacturing Co., Ltd. Hsinchu",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 2,
+              "year_min": 2020,
+              "year_max": 2024,
+              "relative_to_anchor_pct": 0.004,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.65,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Taiwan Semiconductor Manufacturing Company Co., Ltd.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 2,
+              "year_min": 2023,
+              "year_max": 2023,
+              "relative_to_anchor_pct": 0.004,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 1.3,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Taiwan Taiwan Semiconductor Manufacturing Company, Ltd.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 2,
+              "year_min": 2023,
+              "year_max": 2023,
+              "relative_to_anchor_pct": 0.004,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.65,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "DO NOT USE—Taiwan Semiconductor Manufacturing Co., Ltd.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2021,
+              "year_max": 2021,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.33,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Limited, Taiwan Semiconductor Manufacturing Compnay",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2013,
+              "year_max": 2013,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.33,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Ltd., TAIWAN SEMICONDUCTOR MANUFACTURING,",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2013,
+              "year_max": 2013,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.65,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "MOMPANY, LTD., TAIWAN SEMICONDUCTOR MANUFACTURING",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2012,
+              "year_max": 2012,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.33,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY,N LTD.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2023,
+              "year_max": 2023,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.65,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "TAIWAN SEMICONDUCTOR MANUFACTURING DOMPANY, LTD.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2025,
+              "year_max": 2025,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.33,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "TSMC Sold State Lighting Ltd.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2014,
+              "year_max": 2014,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.65,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "TSMC-Acer Semiconductor Manufacturing Company",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 1999,
+              "year_max": 1999,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.33,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Taiwan Semiconductor Manufacturing C., Ltd.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2023,
+              "year_max": 2023,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.33,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Taiwan Semiconductor Manufacturing Campany, Ltd.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2013,
+              "year_max": 2013,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.33,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Taiwan Semiconductor Manufacturing Cimpany, Ltd.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2019,
+              "year_max": 2019,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.33,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Taiwan Semiconductor Manufacturing Co,M Ltd.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2005,
+              "year_max": 2005,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.65,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Taiwan Semiconductor Manufacturing Col., Ltd.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2024,
+              "year_max": 2024,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.33,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Taiwan Semiconductor Manufacturing Comp. Ltd.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 1995,
+              "year_max": 1995,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.65,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Taiwan Semiconductor Manufacturing Compant, Ltd.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2023,
+              "year_max": 2023,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 66.67,
+              "ipc_jaccard_pct": 0.33,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Taiwan Semiconductor Manufacturing Company Limited Limited",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2015,
+              "year_max": 2015,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.65,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Taiwan Semiconductor Manufacturing Company, Litd.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2019,
+              "year_max": 2019,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.33,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Taiwan Semiconductor Manufacturing Computer",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2000,
+              "year_max": 2000,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.33,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Taiwan Semiconductor Manufacturing Con., Ltd.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2023,
+              "year_max": 2023,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.33,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Taiwan Semiconductor Manufacturing Copmany",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2012,
+              "year_max": 2012,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.33,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Taiwan Semiconductor Manufacturing Copmany, Ltd.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2023,
+              "year_max": 2023,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.65,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Taiwan Semiconductor Manufacturing Dp., Ltd.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2024,
+              "year_max": 2024,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.33,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Taiwan Semiconductor Manufacturing Go. Ltd.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2005,
+              "year_max": 2005,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.33,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Taiwan Semiconductor Manufacturing Ltd. Co.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2004,
+              "year_max": 2004,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.33,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Taiwan Semiconductor Manufacturing Xo., Ltd.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2004,
+              "year_max": 2004,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.65,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Taiwan Semiconductor Manufacturing, Inc.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2010,
+              "year_max": 2010,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.33,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "inventor_overlap>=25%",
                 "year_overlap_or_adjacent"
               ]
             }
           ],
           "candidate_entities": [
             {
-              "name": "TSMC Solid State Lighting Ltd.",
+              "name": "大陸商台積電(中國)有限公司",
+              "match_aliases": [
+                "TSMC CHINA COMPANY LIMITED"
+              ],
+              "local_name_available": true,
               "entity_type": "organization",
               "status": "CANDIDATE",
-              "score": 73.0,
-              "application_count": 103,
-              "year_min": 2008,
-              "year_max": 2015,
-              "relative_to_anchor_pct": 30.564,
+              "score": 68.0,
+              "application_count": 101,
+              "year_min": 2019,
+              "year_max": 2025,
+              "relative_to_anchor_pct": 0.186,
               "inventor_overlap_pct": 0.0,
-              "ipc_jaccard_pct": 6.15,
+              "ipc_jaccard_pct": 11.07,
               "reasons": [
                 "name_match=0.90",
                 "organization_marker",
-                "frequency>=2%_of_anchor",
-                "ipc_overlap>=5%"
+                "frequency>=0.1%_of_anchor",
+                "ipc_overlap>=5%",
+                "year_overlap_or_adjacent"
               ]
             },
             {
-              "name": "Taiwan Semiconductor Manufacturing Company, Ltd., (\"TSMC\")",
+              "name": "大陸商台積電(南京)有限公司",
+              "match_aliases": [
+                "TSMC NANJING COMPANY LIMITED"
+              ],
+              "local_name_available": true,
               "entity_type": "organization",
               "status": "CANDIDATE",
-              "score": 73.0,
-              "application_count": 32,
+              "score": 68.0,
+              "application_count": 73,
+              "year_min": 2020,
+              "year_max": 2025,
+              "relative_to_anchor_pct": 0.135,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 5.86,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=0.1%_of_anchor",
+                "ipc_overlap>=5%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "台積太陽能股份有限公司",
+              "match_aliases": [
+                "TAIWAN SEMICONDUCTOR MANUFACTURING CO. SOLAR, LTD.",
+                "TSMC SOLAR LTD."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 52,
               "year_min": 2009,
-              "year_max": 2012,
-              "relative_to_anchor_pct": 9.496,
+              "year_max": 2015,
+              "relative_to_anchor_pct": 0.096,
               "inventor_overlap_pct": 0.0,
-              "ipc_jaccard_pct": 16.98,
+              "ipc_jaccard_pct": 2.27,
               "reasons": [
                 "name_match=0.90",
                 "organization_marker",
-                "frequency>=2%_of_anchor",
-                "ipc_overlap>=5%"
+                "year_overlap_or_adjacent"
               ]
             },
             {
-              "name": "TSMC-Acer Semiconductor Manufacturing Corp.",
-              "entity_type": "organization",
-              "status": "CANDIDATE",
-              "score": 66.0,
-              "application_count": 4,
-              "year_min": 1999,
-              "year_max": 2000,
-              "relative_to_anchor_pct": 1.187,
-              "inventor_overlap_pct": 0.0,
-              "ipc_jaccard_pct": 4.08,
-              "reasons": [
-                "name_match=0.90",
-                "organization_marker",
-                "frequency>=0.5%_of_anchor"
-              ]
-            },
-            {
-              "name": "TSMC Acer Semiconductor Manufacturing Inc.",
-              "entity_type": "organization",
-              "status": "CANDIDATE",
-              "score": 66.0,
-              "application_count": 2,
-              "year_min": 1999,
-              "year_max": 1999,
-              "relative_to_anchor_pct": 0.593,
-              "inventor_overlap_pct": 0.0,
-              "ipc_jaccard_pct": 4.08,
-              "reasons": [
-                "name_match=0.90",
-                "organization_marker",
-                "frequency>=0.5%_of_anchor"
-              ]
-            },
-            {
-              "name": "TSMC Sold State Lighting Ltd.",
+              "name": "台積固態照明股份有限公司",
+              "match_aliases": [
+                "TSMC SOLID STATE LIGHTING LTD."
+              ],
+              "local_name_available": true,
               "entity_type": "organization",
               "status": "CANDIDATE",
               "score": 61.0,
-              "application_count": 1,
-              "year_min": 2014,
+              "application_count": 17,
+              "year_min": 2012,
               "year_max": 2014,
-              "relative_to_anchor_pct": 0.297,
+              "relative_to_anchor_pct": 0.031,
               "inventor_overlap_pct": 0.0,
-              "ipc_jaccard_pct": 0.0,
+              "ipc_jaccard_pct": 2.58,
               "reasons": [
                 "name_match=0.90",
                 "organization_marker",
-                "frequency>=0.1%_of_anchor"
+                "year_overlap_or_adjacent"
               ]
             },
             {
-              "name": "TSMC-Acer Semiconductor Manufacturing Company",
+              "name": "美商台積電亞利桑那公司",
+              "match_aliases": [
+                "TSMC ARIZONA CORPORATION"
+              ],
+              "local_name_available": true,
               "entity_type": "organization",
               "status": "CANDIDATE",
               "score": 61.0,
-              "application_count": 1,
-              "year_min": 1999,
-              "year_max": 1999,
-              "relative_to_anchor_pct": 0.297,
+              "application_count": 10,
+              "year_min": 2024,
+              "year_max": 2025,
+              "relative_to_anchor_pct": 0.018,
               "inventor_overlap_pct": 0.0,
-              "ipc_jaccard_pct": 2.04,
+              "ipc_jaccard_pct": 2.28,
               "reasons": [
                 "name_match=0.90",
                 "organization_marker",
-                "frequency>=0.1%_of_anchor"
+                "year_overlap_or_adjacent"
               ]
             }
           ],
@@ -645,25 +1747,28 @@
     {
       "id": "company_entity_resolution",
       "status": "PASS",
-      "message": "企業實體辨識：CONFIRMED 4、CANDIDATE 6、目標字樣排除實體 0",
+      "message": "企業實體辨識：CONFIRMED 54、CANDIDATE 5、目標字樣排除實體 0",
       "metrics": {
-        "anchor": "大陸商台積電(中國)有限公司",
-        "anchor_application_count": 337,
+        "anchor": "Taiwan Semiconductor Manufacturing Company, Ltd.",
+        "anchor_application_count": 54157,
         "confirmed_entities": [
           {
-            "name": "大陸商台積電(中國)有限公司",
+            "name": "Taiwan Semiconductor Manufacturing Company, Ltd.",
+            "match_aliases": [],
+            "local_name_available": true,
             "entity_type": "organization",
             "status": "CONFIRMED",
-            "score": 99.0,
-            "application_count": 337,
-            "year_min": 2018,
+            "score": 123.0,
+            "application_count": 54157,
+            "year_min": 1987,
             "year_max": 2026,
             "relative_to_anchor_pct": 100.0,
             "inventor_overlap_pct": 100.0,
             "ipc_jaccard_pct": 100.0,
             "reasons": [
-              "name_match=0.90",
+              "name_match=1.00",
               "organization_marker",
+              "exact_core_name",
               "frequency>=2%_of_anchor",
               "inventor_overlap>=25%",
               "ipc_overlap>=50%",
@@ -672,19 +1777,51 @@
             ]
           },
           {
-            "name": "TSMC NANJING COMPANY, LIMITED",
+            "name": "台灣積體電路製造股份有限公司",
+            "match_aliases": [
+              "TAIWAN SEMICONDUCTOR MANUFACTURING CO., LTD",
+              "TAIWAN SEMICONDUCTOR MANUFACTURING CO., LTD.",
+              "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY LIMITED",
+              "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY LTD.",
+              "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+              "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY,LTD."
+            ],
+            "local_name_available": true,
             "entity_type": "organization",
             "status": "CONFIRMED",
-            "score": 96.0,
-            "application_count": 261,
-            "year_min": 2019,
+            "score": 108.0,
+            "application_count": 17976,
+            "year_min": 1998,
             "year_max": 2026,
-            "relative_to_anchor_pct": 77.448,
-            "inventor_overlap_pct": 27.52,
-            "ipc_jaccard_pct": 30.51,
+            "relative_to_anchor_pct": 33.192,
+            "inventor_overlap_pct": 0.43,
+            "ipc_jaccard_pct": 57.81,
             "reasons": [
-              "name_match=0.90",
+              "name_match=1.00",
               "organization_marker",
+              "exact_core_name",
+              "frequency>=2%_of_anchor",
+              "ipc_overlap>=50%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Taiwan Semiconductor Manufacturing Company",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 120.0,
+            "application_count": 2187,
+            "year_min": 1990,
+            "year_max": 2025,
+            "relative_to_anchor_pct": 4.038,
+            "inventor_overlap_pct": 75.27,
+            "ipc_jaccard_pct": 36.98,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
               "frequency>=2%_of_anchor",
               "inventor_overlap>=25%",
               "ipc_overlap>=20%",
@@ -692,155 +1829,1084 @@
             ]
           },
           {
-            "name": "TSMC Solar Ltd.",
+            "name": "TSMC CHINA COMPANY, LIMITED",
+            "match_aliases": [],
+            "local_name_available": true,
             "entity_type": "organization",
             "status": "CONFIRMED",
-            "score": 78.0,
-            "application_count": 127,
-            "year_min": 2009,
-            "year_max": 2020,
-            "relative_to_anchor_pct": 37.685,
-            "inventor_overlap_pct": 0.0,
-            "ipc_jaccard_pct": 18.97,
+            "score": 83.0,
+            "application_count": 236,
+            "year_min": 2018,
+            "year_max": 2026,
+            "relative_to_anchor_pct": 0.436,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 12.7,
             "reasons": [
               "name_match=0.90",
               "organization_marker",
-              "frequency>=2%_of_anchor",
+              "frequency>=0.1%_of_anchor",
+              "inventor_overlap>=25%",
               "ipc_overlap>=5%",
               "year_overlap_or_adjacent"
             ]
           },
           {
-            "name": "TSMC Arizona Corporation",
+            "name": "TSMC NANJING COMPANY, LIMITED",
+            "match_aliases": [],
+            "local_name_available": true,
             "entity_type": "organization",
             "status": "CONFIRMED",
-            "score": 78.0,
-            "application_count": 23,
-            "year_min": 2024,
+            "score": 83.0,
+            "application_count": 188,
+            "year_min": 2019,
             "year_max": 2026,
-            "relative_to_anchor_pct": 6.825,
-            "inventor_overlap_pct": 0.0,
-            "ipc_jaccard_pct": 16.0,
+            "relative_to_anchor_pct": 0.347,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 8.14,
             "reasons": [
               "name_match=0.90",
               "organization_marker",
-              "frequency>=2%_of_anchor",
+              "frequency>=0.1%_of_anchor",
+              "inventor_overlap>=25%",
               "ipc_overlap>=5%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Company, Ltd., Taiwan Semiconductor Manufacturing",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 83.0,
+            "application_count": 119,
+            "year_min": 2012,
+            "year_max": 2013,
+            "relative_to_anchor_pct": 0.22,
+            "inventor_overlap_pct": 99.13,
+            "ipc_jaccard_pct": 7.49,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=0.1%_of_anchor",
+              "inventor_overlap>=25%",
+              "ipc_overlap>=5%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Ltd., Taiwan Semiconductor Manufacturing Company,",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 83.0,
+            "application_count": 90,
+            "year_min": 2012,
+            "year_max": 2013,
+            "relative_to_anchor_pct": 0.166,
+            "inventor_overlap_pct": 99.29,
+            "ipc_jaccard_pct": 7.17,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=0.1%_of_anchor",
+              "inventor_overlap>=25%",
+              "ipc_overlap>=5%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "TSMC Solid State Lighting Ltd.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 81.0,
+            "application_count": 86,
+            "year_min": 2008,
+            "year_max": 2015,
+            "relative_to_anchor_pct": 0.159,
+            "inventor_overlap_pct": 76.19,
+            "ipc_jaccard_pct": 3.87,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=0.1%_of_anchor",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, L",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 83.0,
+            "application_count": 78,
+            "year_min": 2012,
+            "year_max": 2013,
+            "relative_to_anchor_pct": 0.144,
+            "inventor_overlap_pct": 99.59,
+            "ipc_jaccard_pct": 6.19,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=0.1%_of_anchor",
+              "inventor_overlap>=25%",
+              "ipc_overlap>=5%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "TSMC Solar Ltd.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 83.0,
+            "application_count": 77,
+            "year_min": 2012,
+            "year_max": 2020,
+            "relative_to_anchor_pct": 0.142,
+            "inventor_overlap_pct": 41.67,
+            "ipc_jaccard_pct": 5.21,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=0.1%_of_anchor",
+              "inventor_overlap>=25%",
+              "ipc_overlap>=5%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "TAIWAN SEMICONDUCTOR MANUFACTURING",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 102.0,
+            "application_count": 48,
+            "year_min": 1996,
+            "year_max": 2018,
+            "relative_to_anchor_pct": 0.089,
+            "inventor_overlap_pct": 99.37,
+            "ipc_jaccard_pct": 5.54,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "inventor_overlap>=25%",
+              "ipc_overlap>=5%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Taiwan Semiconductor Manufacturing Company, Ltd., (\"TSMC\")",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 32,
+            "year_min": 2009,
+            "year_max": 2012,
+            "relative_to_anchor_pct": 0.059,
+            "inventor_overlap_pct": 96.52,
+            "ipc_jaccard_pct": 4.23,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Taiwan Semiconductor Manufacturing Corporation",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 29,
+            "year_min": 1997,
+            "year_max": 2004,
+            "relative_to_anchor_pct": 0.054,
+            "inventor_overlap_pct": 67.74,
+            "ipc_jaccard_pct": 3.26,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Taiwan Semiconductor Manufacturing Co., Inc.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 17,
+            "year_min": 1997,
+            "year_max": 2026,
+            "relative_to_anchor_pct": 0.031,
+            "inventor_overlap_pct": 92.11,
+            "ipc_jaccard_pct": 3.91,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Taiwan Semiconductor Manufacturing Co., Lid.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 14,
+            "year_min": 2021,
+            "year_max": 2025,
+            "relative_to_anchor_pct": 0.026,
+            "inventor_overlap_pct": 98.15,
+            "ipc_jaccard_pct": 3.26,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Taiwan Semiconductor Manufacturing Comapny, Ltd.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 14,
+            "year_min": 2003,
+            "year_max": 2024,
+            "relative_to_anchor_pct": 0.026,
+            "inventor_overlap_pct": 98.51,
+            "ipc_jaccard_pct": 1.3,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "TSMC Arizona Corporation",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 13,
+            "year_min": 2024,
+            "year_max": 2026,
+            "relative_to_anchor_pct": 0.024,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 1.95,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY LI",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 11,
+            "year_min": 2012,
+            "year_max": 2012,
+            "relative_to_anchor_pct": 0.02,
+            "inventor_overlap_pct": 97.37,
+            "ipc_jaccard_pct": 1.63,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Taiwan Semiconductor Manufacturing Compnay, Ltd.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 6,
+            "year_min": 1996,
+            "year_max": 2023,
+            "relative_to_anchor_pct": 0.011,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 1.63,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Taiwan Semiconductor Manufacturing, Ltd.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 6,
+            "year_min": 1996,
+            "year_max": 2023,
+            "relative_to_anchor_pct": 0.011,
+            "inventor_overlap_pct": 93.75,
+            "ipc_jaccard_pct": 0.98,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY LT",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 5,
+            "year_min": 2012,
+            "year_max": 2013,
+            "relative_to_anchor_pct": 0.009,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.65,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "TSMC-Acer Semiconductor Manufacturing Corp.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 4,
+            "year_min": 1999,
+            "year_max": 2000,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 50.0,
+            "ipc_jaccard_pct": 0.65,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Taiwan Semiconductor Manufacturing Corp. Ltd.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 3,
+            "year_min": 1994,
+            "year_max": 2001,
+            "relative_to_anchor_pct": 0.006,
+            "inventor_overlap_pct": 45.45,
+            "ipc_jaccard_pct": 0.65,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "TAIWAN SEMICONDUCTOR MANUFACTURING COM, LTD.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 2,
+            "year_min": 2012,
+            "year_max": 2012,
+            "relative_to_anchor_pct": 0.004,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.65,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "TSMC Acer Semiconductor Manufacturing Inc.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 2,
+            "year_min": 1999,
+            "year_max": 1999,
+            "relative_to_anchor_pct": 0.004,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.65,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Taiwan Semiconductor Manufacturing Co., Ltd. Hsinchu",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 2,
+            "year_min": 2020,
+            "year_max": 2024,
+            "relative_to_anchor_pct": 0.004,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.65,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Taiwan Semiconductor Manufacturing Company Co., Ltd.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 2,
+            "year_min": 2023,
+            "year_max": 2023,
+            "relative_to_anchor_pct": 0.004,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 1.3,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Taiwan Taiwan Semiconductor Manufacturing Company, Ltd.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 2,
+            "year_min": 2023,
+            "year_max": 2023,
+            "relative_to_anchor_pct": 0.004,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.65,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "DO NOT USE—Taiwan Semiconductor Manufacturing Co., Ltd.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2021,
+            "year_max": 2021,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.33,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Limited, Taiwan Semiconductor Manufacturing Compnay",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2013,
+            "year_max": 2013,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.33,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Ltd., TAIWAN SEMICONDUCTOR MANUFACTURING,",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2013,
+            "year_max": 2013,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.65,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "MOMPANY, LTD., TAIWAN SEMICONDUCTOR MANUFACTURING",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2012,
+            "year_max": 2012,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.33,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY,N LTD.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2023,
+            "year_max": 2023,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.65,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "TAIWAN SEMICONDUCTOR MANUFACTURING DOMPANY, LTD.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2025,
+            "year_max": 2025,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.33,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "TSMC Sold State Lighting Ltd.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2014,
+            "year_max": 2014,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.65,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "TSMC-Acer Semiconductor Manufacturing Company",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 1999,
+            "year_max": 1999,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.33,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Taiwan Semiconductor Manufacturing C., Ltd.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2023,
+            "year_max": 2023,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.33,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Taiwan Semiconductor Manufacturing Campany, Ltd.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2013,
+            "year_max": 2013,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.33,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Taiwan Semiconductor Manufacturing Cimpany, Ltd.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2019,
+            "year_max": 2019,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.33,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Taiwan Semiconductor Manufacturing Co,M Ltd.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2005,
+            "year_max": 2005,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.65,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Taiwan Semiconductor Manufacturing Col., Ltd.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2024,
+            "year_max": 2024,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.33,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Taiwan Semiconductor Manufacturing Comp. Ltd.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 1995,
+            "year_max": 1995,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.65,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Taiwan Semiconductor Manufacturing Compant, Ltd.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2023,
+            "year_max": 2023,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 66.67,
+            "ipc_jaccard_pct": 0.33,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Taiwan Semiconductor Manufacturing Company Limited Limited",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2015,
+            "year_max": 2015,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.65,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Taiwan Semiconductor Manufacturing Company, Litd.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2019,
+            "year_max": 2019,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.33,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Taiwan Semiconductor Manufacturing Computer",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2000,
+            "year_max": 2000,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.33,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Taiwan Semiconductor Manufacturing Con., Ltd.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2023,
+            "year_max": 2023,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.33,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Taiwan Semiconductor Manufacturing Copmany",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2012,
+            "year_max": 2012,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.33,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Taiwan Semiconductor Manufacturing Copmany, Ltd.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2023,
+            "year_max": 2023,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.65,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Taiwan Semiconductor Manufacturing Dp., Ltd.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2024,
+            "year_max": 2024,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.33,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
               "year_overlap_or_adjacent"
             ]
           }
         ],
         "candidate_entities": [
           {
-            "name": "TSMC Solid State Lighting Ltd.",
+            "name": "大陸商台積電(中國)有限公司",
+            "match_aliases": [
+              "TSMC CHINA COMPANY LIMITED"
+            ],
+            "local_name_available": true,
             "entity_type": "organization",
             "status": "CANDIDATE",
-            "score": 73.0,
-            "application_count": 103,
-            "year_min": 2008,
-            "year_max": 2015,
-            "relative_to_anchor_pct": 30.564,
+            "score": 68.0,
+            "application_count": 101,
+            "year_min": 2019,
+            "year_max": 2025,
+            "relative_to_anchor_pct": 0.186,
             "inventor_overlap_pct": 0.0,
-            "ipc_jaccard_pct": 6.15,
+            "ipc_jaccard_pct": 11.07,
             "reasons": [
               "name_match=0.90",
               "organization_marker",
-              "frequency>=2%_of_anchor",
-              "ipc_overlap>=5%"
+              "frequency>=0.1%_of_anchor",
+              "ipc_overlap>=5%",
+              "year_overlap_or_adjacent"
             ]
           },
           {
-            "name": "Taiwan Semiconductor Manufacturing Company, Ltd., (\"TSMC\")",
+            "name": "大陸商台積電(南京)有限公司",
+            "match_aliases": [
+              "TSMC NANJING COMPANY LIMITED"
+            ],
+            "local_name_available": true,
             "entity_type": "organization",
             "status": "CANDIDATE",
-            "score": 73.0,
-            "application_count": 32,
+            "score": 68.0,
+            "application_count": 73,
+            "year_min": 2020,
+            "year_max": 2025,
+            "relative_to_anchor_pct": 0.135,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 5.86,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=0.1%_of_anchor",
+              "ipc_overlap>=5%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "台積太陽能股份有限公司",
+            "match_aliases": [
+              "TAIWAN SEMICONDUCTOR MANUFACTURING CO. SOLAR, LTD.",
+              "TSMC SOLAR LTD."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 52,
             "year_min": 2009,
-            "year_max": 2012,
-            "relative_to_anchor_pct": 9.496,
+            "year_max": 2015,
+            "relative_to_anchor_pct": 0.096,
             "inventor_overlap_pct": 0.0,
-            "ipc_jaccard_pct": 16.98,
+            "ipc_jaccard_pct": 2.27,
             "reasons": [
               "name_match=0.90",
               "organization_marker",
-              "frequency>=2%_of_anchor",
-              "ipc_overlap>=5%"
+              "year_overlap_or_adjacent"
             ]
           },
           {
-            "name": "TSMC-Acer Semiconductor Manufacturing Corp.",
-            "entity_type": "organization",
-            "status": "CANDIDATE",
-            "score": 66.0,
-            "application_count": 4,
-            "year_min": 1999,
-            "year_max": 2000,
-            "relative_to_anchor_pct": 1.187,
-            "inventor_overlap_pct": 0.0,
-            "ipc_jaccard_pct": 4.08,
-            "reasons": [
-              "name_match=0.90",
-              "organization_marker",
-              "frequency>=0.5%_of_anchor"
-            ]
-          },
-          {
-            "name": "TSMC Acer Semiconductor Manufacturing Inc.",
-            "entity_type": "organization",
-            "status": "CANDIDATE",
-            "score": 66.0,
-            "application_count": 2,
-            "year_min": 1999,
-            "year_max": 1999,
-            "relative_to_anchor_pct": 0.593,
-            "inventor_overlap_pct": 0.0,
-            "ipc_jaccard_pct": 4.08,
-            "reasons": [
-              "name_match=0.90",
-              "organization_marker",
-              "frequency>=0.5%_of_anchor"
-            ]
-          },
-          {
-            "name": "TSMC Sold State Lighting Ltd.",
+            "name": "台積固態照明股份有限公司",
+            "match_aliases": [
+              "TSMC SOLID STATE LIGHTING LTD."
+            ],
+            "local_name_available": true,
             "entity_type": "organization",
             "status": "CANDIDATE",
             "score": 61.0,
-            "application_count": 1,
-            "year_min": 2014,
+            "application_count": 17,
+            "year_min": 2012,
             "year_max": 2014,
-            "relative_to_anchor_pct": 0.297,
+            "relative_to_anchor_pct": 0.031,
             "inventor_overlap_pct": 0.0,
-            "ipc_jaccard_pct": 0.0,
+            "ipc_jaccard_pct": 2.58,
             "reasons": [
               "name_match=0.90",
               "organization_marker",
-              "frequency>=0.1%_of_anchor"
+              "year_overlap_or_adjacent"
             ]
           },
           {
-            "name": "TSMC-Acer Semiconductor Manufacturing Company",
+            "name": "美商台積電亞利桑那公司",
+            "match_aliases": [
+              "TSMC ARIZONA CORPORATION"
+            ],
+            "local_name_available": true,
             "entity_type": "organization",
             "status": "CANDIDATE",
             "score": 61.0,
-            "application_count": 1,
-            "year_min": 1999,
-            "year_max": 1999,
-            "relative_to_anchor_pct": 0.297,
+            "application_count": 10,
+            "year_min": 2024,
+            "year_max": 2025,
+            "relative_to_anchor_pct": 0.018,
             "inventor_overlap_pct": 0.0,
-            "ipc_jaccard_pct": 2.04,
+            "ipc_jaccard_pct": 2.28,
             "reasons": [
               "name_match=0.90",
               "organization_marker",
-              "frequency>=0.1%_of_anchor"
+              "year_overlap_or_adjacent"
             ]
           }
         ],
         "excluded_target_entities": [],
-        "candidate_application_count": 142,
-        "unresolved_target_text_application_count": 150,
+        "candidate_application_count": 59,
+        "unresolved_target_text_application_count": 57,
         "group_only_application_count": 0,
-        "candidate_share_pct": 0.191,
+        "candidate_share_pct": 0.079,
         "manual_aliases": [],
         "manual_excludes": []
       }
@@ -848,31 +2914,94 @@
     {
       "id": "applicant_normalization",
       "status": "PASS",
-      "message": "正規化後法人實體 5 個（僅 organization）",
+      "message": "正規化後法人實體 96 個（僅 organization）",
       "metrics": {
-        "entity_count": 5,
-        "alias_group_count": 5,
+        "entity_count": 96,
+        "alias_group_count": 29,
         "organization_only": true,
-        "source_entity_count": 5,
-        "organization_entity_count": 5,
-        "excluded_person_entity_count": 0,
-        "excluded_unknown_entity_count": 0,
-        "excluded_samples": [],
-        "typo_correction_count": 0,
-        "typo_correction_samples": []
+        "source_entity_count": 109,
+        "organization_entity_count": 96,
+        "excluded_person_entity_count": 3,
+        "excluded_unknown_entity_count": 10,
+        "excluded_samples": [
+          {
+            "name": "李蘭史丹佛學院理事會",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "Katholieke Universiteit Leuven",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "IMEC VZW",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "NXP B. V.",
+            "entity_type": "person"
+          },
+          {
+            "name": "IMEC",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "KATHOLIEKE UNIVERSITEIT LEUVEN, K.U. LEUVEN R&D",
+            "entity_type": "person"
+          },
+          {
+            "name": "Chen, Billie",
+            "entity_type": "person"
+          },
+          {
+            "name": "Interuniversitair MicroelektronicaCentrum (IMEC)",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "INTERUNIVERSITAIR MICROELEKTRONICA CENTRUM (IMEC)",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "Interuniversitair Microelektronica Centrum (IMEC)",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "Interuniversitair Mcroelektronica Centrum vzw(IMEC)",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "Interuniversitair Microelektronica Centrum (IMEC) vzw",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "Interuniversitair Microelektronica Centrum vzw (IMEC)",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "Tai-Haur Kuo",
+            "entity_type": "unknown"
+          }
+        ],
+        "typo_correction_count": 1,
+        "typo_correction_samples": [
+          {
+            "original": "Samsung Electonics Co. Ltd.",
+            "normalized": "Samsung Electronics Co. Ltd.",
+            "corrections": "Electonics->electronics"
+          }
+        ]
       }
     },
     {
       "id": "grant_summary",
       "status": "PASS",
-      "message": "已核准／公告申請案 402 件（占專利池 60.45%）",
+      "message": "已核准／公告申請案 53,234 件（占專利池 71.66%）",
       "metrics": {
-        "grant_count": 402,
-        "grant_share_pct": 60.45,
-        "peak_application_year": 2021,
-        "peak_application_year_count": 91,
+        "grant_count": 53234,
+        "grant_share_pct": 71.66,
+        "peak_application_year": 2023,
+        "peak_application_year_count": 5674,
         "top_country": "US",
-        "top_country_count": 263,
+        "top_country_count": 39738,
         "counting_basis": "application",
         "trend_basis": "application_year"
       }
@@ -880,12 +3009,23 @@
     {
       "id": "priority_normalization",
       "status": "PASS",
-      "message": "優先權來源解析率 100.00%",
+      "message": "優先權來源解析率 99.99%",
       "metrics": {
-        "item_count": 704,
-        "unknown_item_count": 0,
-        "parse_rate_pct": 100.0,
-        "unknown_samples": []
+        "item_count": 148075,
+        "unknown_item_count": 20,
+        "parse_rate_pct": 99.99,
+        "unknown_samples": [
+          "希臘 20240100186 20240313",
+          "希臘 20240100149 20240229",
+          "希臘 20240100924 20241227",
+          "GR 20240100505 20240719",
+          "GR 20240100555 20240805",
+          "GR 20240100924 20241227",
+          "GR 20240100149 20240229",
+          "GR 20240100186 20240313",
+          "IB 2008IB53390 20080822",
+          "IB 2008IB53390 20080822"
+        ]
       }
     },
     {
@@ -899,25 +3039,25 @@
     {
       "id": "payload_optimization",
       "status": "PASS",
-      "message": "compact records 665 筆；raw_records 已移除",
+      "message": "compact records 74,288 筆；raw_records 已移除",
       "metrics": {
-        "record_count": 665,
+        "record_count": 74288,
         "raw_records_present": false
       }
     },
     {
       "id": "shared_site_bundle",
       "status": "PASS",
-      "message": "shared-site 公司資料已新增：data/tsmc/；輸出 companies.json 已同步",
+      "message": "shared-site 公司資料已更新：data/tsmc/；輸出 companies.json 已同步",
       "metrics": {
         "slug": "tsmc",
         "output_root": "C:\\AI專利情報系統_v1\\10_專案資料\\P010_專利情報庫_TSMC\\09_輸出檔",
         "registry_source": "C:\\mywebsite\\company_dashboard\\companies.json",
         "registry_output": "C:\\AI專利情報系統_v1\\10_專案資料\\P010_專利情報庫_TSMC\\09_輸出檔\\companies.json",
-        "registry_action": "added",
+        "registry_action": "updated",
         "registry_company_count": 6,
-        "summary_bytes": 156902,
-        "records_bytes": 383677,
+        "summary_bytes": 840535,
+        "records_bytes": 40273342,
         "classification_bytes": 184
       }
     }
