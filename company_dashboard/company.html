@@ -160,7 +160,7 @@ body{
 .base-modal-head{display:flex;justify-content:space-between;gap:18px;align-items:flex-start;padding:20px 22px;border-bottom:1px solid var(--line);background:#fbfcfb}.base-modal-head h2{margin:4px 0 6px;font-size:26px}.base-modal-head p{margin:0;color:var(--muted);font-size:13px;line-height:1.65}.base-modal-body{padding:18px 22px 22px}
 .base-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.base-tab{border:1px solid var(--line);background:#fff;color:#68786f;padding:8px 12px;border-radius:999px;font-weight:900;font-size:12px;cursor:pointer}.base-tab.active{background:var(--green-dark);border-color:var(--green-dark);color:#fff}
 .base-panel{display:none}.base-panel.active{display:block}.base-metric-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:13px}.base-metric{padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--card-soft)}.base-metric .k{font-size:11px;color:var(--muted)}.base-metric .v{font-size:21px;font-weight:900;margin-top:5px;color:var(--ink)}
-.base-panel-card{border:1px solid var(--line);border-radius:16px;background:var(--card-soft);padding:14px}.base-panel-card h4{margin:0 0 10px;font-size:16px}.base-drill{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.base-drill-card{border:1px solid var(--line);border-radius:13px;background:#fff;padding:12px;cursor:pointer}.base-drill-card:hover{border-color:#a9d1bd;background:var(--green-pale)}.base-drill-card .n{font-size:19px;font-weight:900}.base-drill-card .t{font-size:11px;color:var(--muted);margin-top:4px;line-height:1.45}
+.base-panel-card{border:1px solid var(--line);border-radius:16px;background:var(--card-soft);padding:14px}.base-panel-card h4{margin:0 0 10px;font-size:16px}.base-summary-note{border:1px solid var(--line);border-radius:14px;background:#fff;padding:12px 14px;margin:0 0 13px;color:var(--muted);font-size:12px;line-height:1.7}.base-summary-note:empty{display:none}.base-summary-note b{color:var(--ink)}.base-summary-note .note-block+.note-block{margin-top:7px}.base-drill{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.base-drill-card{border:1px solid var(--line);border-radius:13px;background:#fff;padding:12px;cursor:pointer}.base-drill-card:hover{border-color:#a9d1bd;background:var(--green-pale)}.base-drill-card .n{font-size:19px;font-weight:900}.base-drill-card .s{font-size:11px;color:#557166;margin-top:4px;line-height:1.45}.base-drill-card .t{font-size:11px;color:var(--muted);margin-top:4px;line-height:1.45}
 .base-chart-wrap{height:320px}
 /* 分析視窗中的寬表格必須允許 Grid 子項縮小，避免內容把彈窗往右撐出後被裁切 */
 .base-panel,.base-panel-card,.base-visual-stack,.base-visual-subcard{min-width:0;max-width:100%}
@@ -416,7 +416,7 @@ body{
       <div class="base-modal-head"><div><div class="eyebrow">專利概況</div><h2 id="baseModalTitle"></h2><p id="baseModalQuestion"></p></div><button class="modal-close" id="baseModalClose">×</button></div>
       <div class="base-modal-body">
         <div class="base-tabs"><button class="base-tab active" data-base-tab="summary">摘要</button><button class="base-tab" data-base-tab="visual">圖表</button><button class="base-tab" data-base-tab="records" id="baseRecordsTab">專利</button></div>
-        <div class="base-panel active" id="basePanelSummary"><div class="base-metric-grid" id="baseMetricGrid"></div><div class="base-panel-card"><h4>進一步查看</h4><div class="base-drill" id="baseDrillGrid"></div></div></div>
+        <div class="base-panel active" id="basePanelSummary"><div class="base-metric-grid" id="baseMetricGrid"></div><div class="base-summary-note" id="baseSummaryNote"></div><div class="base-panel-card"><h4>進一步查看</h4><div class="base-drill" id="baseDrillGrid"></div></div></div>
         <div class="base-panel" id="basePanelVisual"><div class="base-panel-card"><h4 id="baseChartTitle"></h4><div id="baseVisualContent" class="base-visual-stack"><div class="base-chart-wrap"><canvas id="baseChart"></canvas></div></div></div></div>
         <div class="base-panel" id="basePanelRecords"><div class="base-panel-card"><h4 id="baseRecordsTitle">相關專利</h4><div style="overflow:auto"><table class="base-table" id="baseRecordsTable"></table></div></div></div>
       </div>
@@ -896,12 +896,28 @@ function priorityCountriesOf(r){
 }
 function pubDateKey(r){const x=String(r?.['公開/公告日']||'').replace(/\D/g,'').slice(0,8);return Number(x||0)}
 function sortByPubDateDesc(rows){return [...(rows||[])].sort((a,b)=>pubDateKey(b)-pubDateKey(a)||String(b?.['公開/公告號']||'').localeCompare(String(a?.['公開/公告號']||''),'en'))}
+function publicationKind(pubNo){const x=String(pubNo||'').toUpperCase().replace(/\s+/g,'');const m=x.match(/([A-Z]\d?)$/);return m?m[1]:''}
+function isGrantedRecord(r){
+  const c=String(r?.['_資料國別']||'').toUpperCase(),k=publicationKind(r?.['公開/公告號']);
+  if(c==='TW')return ['B','B1','B2','U','S'].includes(k);
+  if(c==='US')return ['B1','B2','E'].includes(k);
+  return /^(B|C|U|S|E)/.test(k);
+}
+function fallbackGrantStats(rows){
+  const granted=(rows||[]).filter(isGrantedRecord),yearMap=new Map(),countryMap=new Map(),cy=new Map();
+  granted.forEach(r=>{const y=appYear(r),c=String(r['_資料國別']||'OTHER');countryMap.set(c,(countryMap.get(c)||0)+1);if(y){yearMap.set(y,(yearMap.get(y)||0)+1);if(!cy.has(c))cy.set(c,new Map());cy.get(c).set(y,(cy.get(c).get(y)||0)+1)}});
+  const years=[...yearMap.entries()].sort((a,b)=>a[0]-b[0]),countries=[...countryMap.entries()].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));
+  const peak=years.reduce((best,x)=>!best||x[1]>best[1]||(x[1]===best[1]&&x[0]>best[0])?x:best,null);
+  return {grantCount:granted.length,grantShare:(rows||[]).length?granted.length/(rows||[]).length*100:0,grantPeakYear:peak?.[0]||null,grantPeakYearCount:peak?.[1]||0,grantTopCountry:countries[0]?.[0]||'',grantTopCountryCount:countries[0]?.[1]||0,grantYears:years,grantCountries:countries.map(([country,count])=>({country,count})),grantCountryYears:[...cy.entries()].map(([country,m])=>({country,series:[...m.entries()].sort((a,b)=>a[0]-b[0])}))};
+}
+function fallbackInventorMean(rows){if(!(rows||[]).length)return 0;let sum=0;(rows||[]).forEach(r=>{const a=String(r['_發明人正規化']||'').split(/[;；]/).map(x=>x.trim()).filter(Boolean);sum+=new Set(a).size});return sum/rows.length}
 const B={
   // v2.6.2：所有前端專利列表預設公開／公告日由新到舊。
   rows:sortByPubDateDesc(unpackRecordTable(G.record_table||G.records||[])),
   pool:Number(G.pool_size??D.total_patents??0),
   active_min:G.active_min||'—',active_max:G.active_max||'—',
-  inventor_count:Number(G.inventor_count||0),applicant_count:Number(G.applicant_count||0),
+  inventor_count:Number(G.inventor_count||0),inventorMean:G.inventor_mean_per_patent==null?null:Number(G.inventor_mean_per_patent||0),applicant_count:Number(G.applicant_count||0),
+  grantCount:G.grant_count==null?null:Number(G.grant_count||0),grantShare:G.grant_share_pct==null?null:Number(G.grant_share_pct||0),grantPeakYear:G.grant_peak_application_year??null,grantPeakYearCount:Number(G.grant_peak_application_year_count||0),grantTopCountry:G.grant_top_country||'',grantTopCountryCount:Number(G.grant_top_country_count||0),grantYears:Array.isArray(G.grant_app_years)?G.grant_app_years:[],grantCountries:Array.isArray(G.grant_country_counts)?G.grant_country_counts:[],grantCountryYears:Array.isArray(G.grant_country_app_years)?G.grant_country_app_years:[],
   citation_median:Number(G.citation_median||0),citation_mean:Number(G.citation_mean||0),citation_q1:Number(G.citation_q1||0),citation_q3:Number(G.citation_q3||0),citation_max:Number(G.citation_max||0),citation_nonempty:Number(G.citation_nonempty_application_count||0),citation_coverage:Number(G.citation_coverage_pct||0),
   ipc_median:Number(G.ipc_count_median||0),ipc_mean:Number(G.ipc_count_mean||0),ipc_max:Number(G.ipc_count_max||0),ipc_unique:Number(G.ipc_unique_full_code_count||0),
   ipc_top:G.ipc_top||[],applicants:G.applicant_entities||[],priority:G.priority_countries||[],years:G.app_years||[],countryPool:G.country_pool||[],
@@ -928,6 +944,8 @@ const B={
   ipc3TitleSource:G.ipc3_title_source||'IPC',
   ipc3DeepAnalysis:G.ipc3_deep_analysis||{}
 };
+if(B.inventorMean===null)B.inventorMean=fallbackInventorMean(B.rows);
+if(B.grantCount===null){const g=fallbackGrantStats(B.rows);Object.assign(B,g)}
 const bfmt=n=>Number.isInteger(Number(n))?Number(n).toLocaleString('zh-TW'):Number(n).toFixed(1);
 const pct=n=>`${Number(n||0).toFixed(1)}%`;
 function barChart(pairs,label){return {type:'bar',data:{labels:pairs.map(x=>x[0]),datasets:[{label,data:pairs.map(x=>x[1])}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{y:{beginAtZero:true}}}}}
@@ -944,6 +962,15 @@ function yearTrendChart(){
   countryYearSeries().filter(x=>x.series?.length).forEach((x,i)=>{const m=new Map(x.series.map(v=>[Number(v[0]),Number(v[1])]));datasets.push({label:x.country,data:years.map(y=>m.get(y)||0),borderColor:palette[i%palette.length],backgroundColor:'transparent',borderWidth:2,tension:.25,pointRadius:1.5})});
   return {type:'line',data:{labels:years,datasets},options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},plugins:{legend:{position:'bottom'}},scales:{y:{beginAtZero:true,title:{display:true,text:'申請件數'}},x:{title:{display:true,text:'申請年度'}}}}};
 }
+function grantYearTrendChart(){
+  const years=[...new Set((B.grantYears||[]).map(x=>Number(x[0])))].sort((a,b)=>a-b);
+  const palette=['#106748','#2f7bbd','#c47d20','#7a5bb8','#b84f5f','#278d87'];
+  const totalMap=new Map((B.grantYears||[]).map(x=>[Number(x[0]),Number(x[1])]));
+  const datasets=[{label:'已核准總數',data:years.map(y=>totalMap.get(y)||0),borderColor:'#17221d',backgroundColor:'rgba(23,34,29,.08)',borderWidth:3,tension:.25,pointRadius:2}];
+  (B.grantCountryYears||[]).filter(x=>x.series?.length).forEach((x,i)=>{const m=new Map(x.series.map(v=>[Number(v[0]),Number(v[1])]));datasets.push({label:x.country,data:years.map(y=>m.get(y)||0),borderColor:palette[i%palette.length],backgroundColor:'transparent',borderWidth:2,tension:.25,pointRadius:1.5})});
+  return {type:'line',data:{labels:years,datasets},options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},plugins:{legend:{position:'bottom'}},scales:{y:{beginAtZero:true,title:{display:true,text:'已核准申請案數'}},x:{title:{display:true,text:'申請年度'}}}}};
+}
+function ipcParentLabel(code){const k=normalizeIpc(code).slice(0,4);const item=B.ipc3Titles?.[k]||{};const t=item.title_zh||item.title||item.title_en||'';return k?(t?`隸屬：${k}｜${t}`:`隸屬：${k}`):''}
 function signedPct(v){if(v===null||v===undefined||v==='')return '—';const n=Number(v);return `${n>0?'+':''}${n.toFixed(1)}%`}
 function ipc3Item(code){return B.ipc3Ranking.find(x=>x.ipc3===code)||null}
 function ipc3Title(x){if(!x)return '';return x.title_zh||x.title||B.ipc3Titles?.[x.ipc3]?.title_zh||B.ipc3Titles?.[x.ipc3]?.title||x.title_en||B.ipc3Titles?.[x.ipc3]?.title_en||''}
@@ -996,16 +1023,27 @@ function baseNodes(){
     ['英文法人正規化','統一常見標點、大小寫與公司尾碼（如 Corporation／Corp.、Incorporated／Inc.），並保守修正常見尾碼拼字錯誤。'],
     ['中文法人','不任意刪除「股份有限公司」等法律型態，避免把不同法人誤合併。']
   ];
+  const grantRules=[
+    ['統計單位','以不重複申請號為一件申請案；同一申請案即使有多筆公開／公告公報，也只計一次。'],
+    ['核准判定','依 TW／US 公開／公告號的 kind code 判定是否已有核准／公告公報；A 類公開案不視為已核准。'],
+    ['年度基準','所有「核准趨勢」均按申請年度統計，不是核准年度。'],
+    ['已核准案件占比','已核准申請案數 ÷ 全部專利池；其中可能包含仍在審查中的近期申請，因此不稱為「核准率」。']
+  ];
   const citationRules=[
+    ['資料來源','本頁引用專利數取自經濟部智慧財產局全球專利檢索系統（GPSS）原始資料欄位。不同專利資料庫因來源、收錄範圍與更新時間不同，數值可能不同。'],
+    ['引用方向','本站依 GPSS 欄位值統計，不另行推定該欄位屬向前引用或向後引用。'],
     ['計數單位','每一申請號視為一件專利；同案 A／B 等公報列先彙整。'],
     ['引用去重','同一申請案所有公報列的「引用專利」合併後，以正規化專利號去重。'],
-    ['中位數／平均數','以整個專利池每件專利的引用件數計算；沒有引用資料的案件以 0 件納入分布。'],
+    ['中位數／平均數','中位數是排序後位於中央的數值，較不受少數極高值影響；平均數為全部案件引用件數的算術平均。沒有引用資料的案件以 0 件納入分布。'],
+    ['中間 50% 範圍','Q1～Q3 表示中間一半案件的引用專利數落在此區間。'],
     ['資料覆蓋率','表示原始 GPSS「引用專利」欄至少有一列非空的申請案件比例。']
   ];
   const ipcRules=[
+    ['IPC 定義','IPC（International Patent Classification，國際專利分類）是依技術領域建立的階層式專利分類系統；一件專利可同時具有多個 IPC 分類號。'],
     ['計數單位','每一申請號視為一件專利。'],
     ['IPC 正規化','移除版次文字並保留完整 IPC 碼；同一案件重複的相同 IPC 只計一次。'],
-    ['中位數／平均數','以每件專利擁有的不同完整 IPC 數量計算。'],
+    ['中位數／平均數','中位數是每件專利 IPC 數量排序後位於中央的數值；平均數為全部案件的平均完整 IPC 數。'],
+    ['上位技術領域','完整 IPC 卡片另顯示其所屬 IPC subclass，例如 H04W72/04 隸屬 H04W｜無線通訊網路；涉及專利件數仍是指該完整 IPC 碼本身。'],
     ['主要 IPC','依涉及的不同申請案件數排序。']
   ];
   const ipc3Rules=[
@@ -1026,12 +1064,13 @@ function baseNodes(){
   ];
   return {
     pool:{title:'專利件數',question:`目前 ${D.company} 納入分析的專利共有多少件？`,metrics:[['專利件數',bfmt(B.pool)],['收錄國別',bfmt(countryChildren.length)],['申請法人',bfmt(B.applicant_count)],['查看方式','可依國別查看']],children:countryChildren,chartTitle:'專利來源國',chart:donutChart(B.countryPool.filter(x=>x.included&&Number(x.count||0)>0).map(x=>[x.country,Number(x.count||0)])),recordsLabel:'收錄規則',rules:[['公司篩選','先排除不屬於目標公司的誤收資料'],['計數單位','同一申請號只計為一件專利'],['代表專利','同案有公告／核准專利時，優先保留公告／核准案']]},
-    active:{title:'申請期間',question:'這批專利從何時開始申請？各國別的年度趨勢如何？',metrics:[['最早申請',B.active_min],['最新申請',B.active_max],['涵蓋年度',`${B.years.length} 年`],['最高峰',py[0]?`${py[0]} 年`:'—']],children:[['最高峰年度',String(py[0]||'—'),`${bfmt(py[1])} 件專利`,py[0]?{kind:'year',value:py[0],title:`${py[0]} 年專利`}:null],['近五年度',last?`${r5}–${last}`:'—',`${bfmt(last?sumYearRange(r5,Number(last)):0)} 件專利`,last?{kind:'year_range',start:r5,end:Number(last),title:`近五年度（${r5}–${last}）`}:null],['近十年度',last?`${r10}–${last}`:'—',`${bfmt(last?sumYearRange(r10,Number(last)):0)} 件專利`,last?{kind:'year_range',start:r10,end:Number(last),title:`近十年度（${r10}–${last}）`}:null],['最近申請年度',String(last||'—'),`${bfmt(last?sumYearRange(Number(last),Number(last)):0)} 件專利`,last?{kind:'year',value:Number(last),title:`${last} 年專利`}:null]],chartTitle:'年度申請趨勢：總數與各國別',chart:yearTrendChart(),recordsLabel:'統計方式',rules:[['時間基準','以專利的「申請日」為準'],['計算方式','同一申請案只計一次'],['各國別趨勢','依資料國別（例如 TW、US）分別統計申請年度件數'],['近五／十年度','以資料中的最新申請年度往前計算']]},
-    inventors:{title:'發明人',question:'這批專利涉及多少位不同發明人？主要發明人的活躍年度如何？',metrics:[['發明人數',bfmt(B.inventor_count)],['專利件數',bfmt(B.pool)],['主要用途','觀察研發參與者'],['去重範圍','全部專利池']],children:B.topInventors.slice(0,12).map(x=>[x.name,bfmt(x.patent_count),'參與專利',{kind:'inventor',value:x.name,title:`${x.name} 的專利`}]),chartTitle:'主要發明人與活躍年度',chart:barChart(B.topInventors.slice(0,10).map(x=>[x.name,x.patent_count]),'專利件數'),visualHtml:()=>inventorMatrixHtml(B.inventorYearMatrix),recordsLabel:'統計方式',rules:inventorRules},
+    active:{title:'申請期間',question:'這批專利從何時開始申請？各國別的申請年度趨勢如何？',metrics:[['最早申請日',B.active_min],['最新申請日',B.active_max],['涵蓋申請年度',`${B.years.length} 年`],['申請量最高年度',py[0]?`${py[0]} 年`:'—']],children:[['申請量最高年度',String(py[0]||'—'),`${bfmt(py[1])} 件申請`,py[0]?{kind:'year',value:py[0],title:`${py[0]} 年申請專利`}:null],['近五年申請量',last?`${r5}–${last}`:'—',`${bfmt(last?sumYearRange(r5,Number(last)):0)} 件申請`,last?{kind:'year_range',start:r5,end:Number(last),title:`近五年申請（${r5}–${last}）`}:null],['近十年申請量',last?`${r10}–${last}`:'—',`${bfmt(last?sumYearRange(r10,Number(last)):0)} 件申請`,last?{kind:'year_range',start:r10,end:Number(last),title:`近十年申請（${r10}–${last}）`}:null],['最近申請年度',String(last||'—'),`${bfmt(last?sumYearRange(Number(last),Number(last)):0)} 件申請`,last?{kind:'year',value:Number(last),title:`${last} 年申請專利`}:null]],chartTitle:'年度申請趨勢：總數與各國別',chart:yearTrendChart(),recordsLabel:'統計方式',rules:[['時間基準','以專利的「申請日」為準'],['計算方式','同一申請案只計一次'],['各國別趨勢','依資料國別（例如 TW、US）分別統計申請年度件數'],['近五／十年','以資料中的最新申請年度往前計算']]},
+    grants:{title:'核准概況',question:'這批申請中有多少案件已出現核准／公告公報？各申請年度與國別如何分布？',metrics:[['已核准申請案數',bfmt(B.grantCount)],['已核准案件占比',pct(B.grantShare)],['核准最多申請年度',B.grantPeakYear?`${B.grantPeakYear} 年`:'—'],['主要核准國別',B.grantTopCountry||'—']],summaryNoteHtml:`<div class="note-block"><b>解讀提醒：</b>「已核准案件占比」是目前專利池中已出現核准／公告公報的申請案比例，不等同審查機關的正式核准率；近期申請可能仍在審查中。</div><div class="note-block"><b>年度口徑：</b>下方核准趨勢以「申請年度」排列，用來觀察各年度申請後已有多少案件取得核准／公告狀態。</div>`,children:[['全部已核准申請案',bfmt(B.grantCount),'件已核准申請案',{kind:'granted',value:true,title:'全部已核准申請案'}],['核准最多申請年度',String(B.grantPeakYear||'—'),`${bfmt(B.grantPeakYearCount)} 件已核准`,B.grantPeakYear?{kind:'grant_year',value:Number(B.grantPeakYear),title:`${B.grantPeakYear} 年申請且已核准的專利`}:null],...(B.grantCountries||[]).slice(0,6).map(x=>[x.country,bfmt(x.count),'件已核准申請案',{kind:'grant_country',value:x.country,title:`${x.country} 已核准申請案`}])],chartTitle:'申請年度別核准件數：總數與各國別',chart:grantYearTrendChart(),recordsLabel:'統計方式',rules:grantRules},
+    inventors:{title:'發明人',question:'這批專利涉及多少位不同發明人？主要發明人的活躍年度如何？',metrics:[['不重複發明人數',bfmt(B.inventor_count)],['專利件數',bfmt(B.pool)],['主要用途','觀察研發參與者'],['平均每件發明人數',bfmt(B.inventorMean)]],children:B.topInventors.slice(0,12).map(x=>[x.name,bfmt(x.patent_count),'參與專利',{kind:'inventor',value:x.name,title:`${x.name} 的專利`}]),chartTitle:'主要發明人與活躍年度',chart:barChart(B.topInventors.slice(0,10).map(x=>[x.name,x.patent_count]),'專利件數'),visualHtml:()=>inventorMatrixHtml(B.inventorYearMatrix),recordsLabel:'統計方式',rules:inventorRules},
     applicants:{title:'申請法人',question:'這批專利由哪些法人提出申請？是否存在共同申請合作關係？',metrics:[['申請法人數',bfmt(B.applicant_count)],['主要申請人',B.applicants[0]?.[0]||'—'],['專利件數',bfmt(B.pool)],['共同申請案',bfmt(B.applicantCollaboration.co_application_count||0)]],children:B.applicants.map(x=>[x[0],bfmt(x[1]),'涉及專利',{kind:'applicant',value:x[0],title:`${x[0]} 的專利`}]),chartTitle:'主要申請人與共同申請合作網路',chart:barChart(B.applicants.slice(0,10),'專利件數'),visualHtml:()=>applicantNetworkHtml(B.applicantCollaboration),recordsLabel:'統計方式',rules:applicantRules},
-    citations:{title:'引用專利數',question:'每件專利引用多少件先前專利？整體分布如何？',metrics:[['中位數',bfmt(B.citation_median)],['平均數',bfmt(B.citation_mean)],['Q1～Q3',`${bfmt(B.citation_q1)} ～ ${bfmt(B.citation_q3)}`],['資料覆蓋率',pct(B.citation_coverage)]],children:[['引用最多',`${bfmt(B.citation_max)} 件`,'查看最高引用案件',{kind:'citation_eq',value:B.citation_max,title:'引用專利數最多的案件'}],['高引用案件',`≥ ${bfmt(B.citation_q3)} 件`,'以 Q3 為門檻',{kind:'citation_gte',value:B.citation_q3,title:'高引用案件'}],['有引用資料',bfmt(B.citation_nonempty),'查看有引用資訊的專利',{kind:'citation_has_data',value:true,title:'有引用資料的專利'}]],chartTitle:'引用專利數分布',chart:barChart(citationBuckets(),'專利件數'),recordsLabel:'統計方式',rules:citationRules},
+    citations:{title:'引用專利數',question:'GPSS 原始資料中的「引用專利數」在這批專利中如何分布？',metrics:[['引用專利數中位數',bfmt(B.citation_median)],['引用專利數平均值',bfmt(B.citation_mean)],['中間 50% 範圍',`${bfmt(B.citation_q1)} ～ ${bfmt(B.citation_q3)}`],['引用資料覆蓋率',pct(B.citation_coverage)]],summaryNoteHtml:`<div class="note-block"><b>資料說明：</b>本頁「引用專利數」取自經濟部智慧財產局全球專利檢索系統（Global Patent Search System, GPSS）原始資料欄位。GPSS 為智慧財產局建置的免費專利檢索平台，收錄逾 1.6 億筆國內外專利資料。不同資料庫因資料來源、收錄範圍及更新時間不同，引用數值可能有所差異；本站不另行推定引用方向。</div><div class="note-block"><b>如何解讀：</b>中位數是排序後位於中央的數值，較不易受少數極高值影響；平均值是全部案件的算術平均；「中間 50% 範圍」即 Q1～Q3，表示中間一半案件落在此區間。</div>`,children:[['引用最多',`${bfmt(B.citation_max)} 件`,'查看最高引用案件',{kind:'citation_eq',value:B.citation_max,title:'引用專利數最多的案件'}],['高引用案件',`≥ ${bfmt(B.citation_q3)} 件`,'以 Q3 為門檻',{kind:'citation_gte',value:B.citation_q3,title:'高引用案件'}],['有引用資料',bfmt(B.citation_nonempty),'查看有引用資訊的專利',{kind:'citation_has_data',value:true,title:'有引用資料的專利'}]],chartTitle:'引用專利數分布',chart:barChart(citationBuckets(),'專利件數'),recordsLabel:'統計方式',rules:citationRules},
     ipc3:{title:'IPC 技術領域',question:'企業主要布局在哪些三階 IPC 技術領域？這些領域近年如何變化？',metrics:[['技術領域數',bfmt(B.ipc3Count)],['主要領域',B.ipc3Ranking[0]?ipc3Display(B.ipc3Ranking[0]):'—'],['主要領域占比',B.ipc3Ranking[0]?`${Number(B.ipc3Ranking[0].share_pct||0).toFixed(1)}%`:'—'],['近 5 年成長',B.ipc3Ranking[0]?signedPct(B.ipc3Ranking[0].recent_5y_growth):'—']],children:B.ipc3Ranking.slice(0,12).map(x=>{const title=ipc3Title(x);return [x.ipc3,`${bfmt(x.patent_count)} 件`,`${title?title+'｜':''}占 ${Number(x.share_pct||0).toFixed(1)}%｜近5年 ${bfmt(x.recent_5y_count||0)} 件｜${signedPct(x.recent_5y_growth)}｜${x.peak_year?`${x.peak_year} 年高峰`:'無年度資料'}`,{kind:'ipc3',value:x.ipc3,title:`${ipc3Display(x)} 的專利`,domain_item:x}] }),chartTitle:'主要三階 IPC 年度申請趨勢',chart:ipc3TrendChart(),visualHtml:()=>ipc3LandscapeNote(),recordsLabel:'統計方式',rules:ipc3Rules},
-    ipc:{title:'IPC 分類數',question:'每件專利配置多少個不同的完整 IPC 分類？',metrics:[['中位數',bfmt(B.ipc_median)],['平均數',bfmt(B.ipc_mean)],['完整 IPC 種類',bfmt(B.ipc_unique)],['單件最多',bfmt(B.ipc_max)]],children:B.ipc_top.slice(0,12).map(x=>[x[0],bfmt(x[1]),'涉及專利',{kind:'ipc',value:x[0],title:`IPC ${x[0]} 的專利`}]),chartTitle:'主要完整 IPC 分類',chart:barChart(B.ipc_top.slice(0,10),'專利件數'),recordsLabel:'統計方式',rules:ipcRules},
+    ipc:{title:'IPC 分類數',question:'每件專利配置多少個不同的完整 IPC 分類？主要完整 IPC 屬於哪些上位技術領域？',metrics:[['單件 IPC 數中位數',bfmt(B.ipc_median)],['單件 IPC 數平均值',bfmt(B.ipc_mean)],['本專利池涵蓋 IPC 分類號',`${bfmt(B.ipc_unique)} 種`],['單件最多 IPC 分類號數',bfmt(B.ipc_max)]],summaryNoteHtml:`<div class="note-block"><b>IPC 是什麼？</b> IPC（International Patent Classification，國際專利分類）是依技術領域建立的階層式專利分類系統；一件專利可以同時具有多個 IPC 分類號。</div><div class="note-block"><b>如何解讀：</b>目前中位數為 ${bfmt(B.ipc_median)}，代表一半案件的完整 IPC 數不高於此值、另一半不低於此值；平均每件約有 ${bfmt(B.ipc_mean)} 個不同完整 IPC。下方「隸屬」只用來提供上位技術領域脈絡，涉及專利件數仍是指該完整 IPC 分類號本身。</div>`,children:B.ipc_top.slice(0,12).map(x=>[x[0],bfmt(x[1]),'涉及專利',{kind:'ipc',value:x[0],title:`IPC ${x[0]} 的專利`},ipcParentLabel(x[0])]),chartTitle:'主要完整 IPC 分類',chart:barChart(B.ipc_top.slice(0,10),'專利件數'),recordsLabel:'統計方式',rules:ipcRules},
     priority:{title:'優先權來源',question:'這批專利的優先權紀錄涉及哪些來源？',metrics:[['來源數',bfmt(Number(G.priority_country_count||B.priority.length))],['主要來源',B.priority[0]?.[0]||'—'],['專利件數',bfmt(B.pool)],['解析率',pct(G.priority_source_parse_rate_pct??100)]],children:B.priority.map(x=>[x[0],bfmt(x[1]),'件專利',{kind:'priority_country',value:x[0],title:`優先權來源：${x[0]}`}]),chartTitle:'優先權來源',chart:donutChart(B.priority),recordsLabel:'統計方式',rules:priorityRules}
   };
 }
@@ -1041,6 +1080,7 @@ function renderBaseCards(){
   const cards=[
     ['pool','專利件數',bfmt(B.pool),'目前納入分析的專利數量'],
     ['active','申請期間',`${B.active_min}<br>～ ${B.active_max}`,'從最早到最新的專利申請時間','range'],
+    ['grants','核准概況',bfmt(B.grantCount),'已出現核准／公告公報的不重複申請案數'],
     ['inventors','發明人',bfmt(B.inventor_count),'參與這批專利的不同發明人數'],
     ['applicants','申請法人',bfmt(B.applicant_count),'這批專利涉及的不同申請法人數'],
     ['citations','引用專利數',bfmt(B.citation_median),'每件專利引用件數的中位數'],
@@ -1056,7 +1096,8 @@ function openBaseNode(id){
   const n=BN[id];if(!n)return;
   document.getElementById('baseModalTitle').textContent=n.title;document.getElementById('baseModalQuestion').textContent=n.question;
   document.getElementById('baseMetricGrid').innerHTML=(n.metrics||[]).map(x=>`<div class="base-metric"><div class="k">${esc(x[0])}</div><div class="v">${esc(x[1])}</div></div>`).join('');
-  document.getElementById('baseDrillGrid').innerHTML=(n.children||[]).map((x,i)=>`<div class="base-drill-card" data-drill="${i}"><div class="n">${esc(x[0])}</div><div class="t"><b>${esc(x[1])}</b>｜${esc(x[2])}</div></div>`).join('')||'<div class="empty">目前沒有進階節點。</div>';
+  document.getElementById('baseSummaryNote').innerHTML=n.summaryNoteHtml||'';
+  document.getElementById('baseDrillGrid').innerHTML=(n.children||[]).map((x,i)=>`<div class="base-drill-card" data-drill="${i}"><div class="n">${esc(x[0])}</div>${x[4]?`<div class="s">${esc(x[4])}</div>`:''}<div class="t"><b>${esc(x[1])}</b>｜${esc(x[2])}</div></div>`).join('')||'<div class="empty">目前沒有進階節點。</div>';
   document.querySelectorAll('[data-drill]').forEach(el=>el.onclick=()=>{const x=n.children[Number(el.dataset.drill)],meta=x[3];if(!meta)return;if(meta.kind==='ipc3')openIpc3Domain(meta.value);else openBaseList(meta.title||x[0],filterBaseRecords(meta),'進階探索')});
   document.getElementById('baseChartTitle').textContent=n.chartTitle||'';if(baseChartObj){baseChartObj.destroy();baseChartObj=null}
   const visual=document.getElementById('baseVisualContent');visual.innerHTML='';
@@ -1196,7 +1237,7 @@ function recordHasNormalizedEntity(r,field,value,fallbackFields=[]){
   // 舊版 JSON 相容：沒有正規化欄位時才退回原始文字搜尋。
   return fallbackFields.some(k=>entityKey(r[k]).includes(target));
 }
-function filterBaseRecords(meta){const rs=B.rows;switch(meta.kind){case'country':return rs.filter(r=>r['_資料國別']===meta.value);case'year':return rs.filter(r=>appYear(r)===Number(meta.value));case'year_range':return rs.filter(r=>{const y=appYear(r);return y>=meta.start&&y<=meta.end});case'inventor':return rs.filter(r=>recordHasNormalizedEntity(r,'_發明人正規化',meta.value,['發明人']));case'applicant':return rs.filter(r=>recordHasNormalizedEntity(r,'_申請法人正規化',meta.value,['申請人','第一申請人']));case'citation_eq':return rs.filter(r=>Number(r['_引用專利數'])===Number(meta.value));case'citation_gte':return rs.filter(r=>Number(r['_引用專利數'])>=Number(meta.value));case'citation_has_data':return rs.filter(r=>Boolean(r['_引用欄有資料'])===Boolean(meta.value));case'ipc3':return rs.filter(r=>String(r['_IPC3']||'').split(/[;；]/).map(x=>x.trim()).filter(Boolean).includes(String(meta.value)));case'ipc':return rs.filter(r=>String(r['IPC']).split(/[;；]/).map(normalizeIpc).includes(normalizeIpc(meta.value)));case'priority_country':return rs.filter(r=>priorityCountriesOf(r).includes(meta.value));default:return rs}}
+function filterBaseRecords(meta){const rs=B.rows;switch(meta.kind){case'country':return rs.filter(r=>r['_資料國別']===meta.value);case'year':return rs.filter(r=>appYear(r)===Number(meta.value));case'year_range':return rs.filter(r=>{const y=appYear(r);return y>=meta.start&&y<=meta.end});case'granted':return rs.filter(isGrantedRecord);case'grant_year':return rs.filter(r=>isGrantedRecord(r)&&appYear(r)===Number(meta.value));case'grant_country':return rs.filter(r=>isGrantedRecord(r)&&String(r['_資料國別']||'')===String(meta.value));case'inventor':return rs.filter(r=>recordHasNormalizedEntity(r,'_發明人正規化',meta.value,['發明人']));case'applicant':return rs.filter(r=>recordHasNormalizedEntity(r,'_申請法人正規化',meta.value,['申請人','第一申請人']));case'citation_eq':return rs.filter(r=>Number(r['_引用專利數'])===Number(meta.value));case'citation_gte':return rs.filter(r=>Number(r['_引用專利數'])>=Number(meta.value));case'citation_has_data':return rs.filter(r=>Boolean(r['_引用欄有資料'])===Boolean(meta.value));case'ipc3':return rs.filter(r=>String(r['_IPC3']||'').split(/[;；]/).map(x=>x.trim()).filter(Boolean).includes(String(meta.value)));case'ipc':return rs.filter(r=>String(r['IPC']).split(/[;；]/).map(normalizeIpc).includes(normalizeIpc(meta.value)));case'priority_country':return rs.filter(r=>priorityCountriesOf(r).includes(meta.value));default:return rs}}
 let baseListRows=[],baseListPage=1;const BASE_PAGE=20;
 function openBaseList(title,rows,badge='進階探索'){baseListRows=[...(rows||[])].sort((a,b)=>String(b['公開/公告日']).localeCompare(String(a['公開/公告日'])));baseListPage=1;document.getElementById('baseListBadge').textContent=badge;document.getElementById('baseListTitle').textContent=title;document.getElementById('baseListSub').textContent=`共 ${bfmt(baseListRows.length)} 件專利`;renderBaseList();document.getElementById('baseListOverlay').classList.add('open')}
 function googlePatentId(value){
