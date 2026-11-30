@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generator_version": "patent_html_pipeline_v2.6.8.4",
-  "build_id": "20261130_222248",
+  "generator_version": "patent_html_pipeline_v2.6.8.5",
+  "build_id": "20261201_000120",
   "company": "TSMC",
   "output_mode": "shared-site",
   "status": "PASS",
@@ -27,19 +27,16 @@
           "Taiwan Semiconductor Manufacturing Company",
           "TSMC CHINA COMPANY, LIMITED",
           "TSMC NANJING COMPANY, LIMITED",
-          "Company, Ltd., Taiwan Semiconductor Manufacturing",
           "Ltd., Taiwan Semiconductor Manufacturing Company,",
           "TSMC Solid State Lighting Ltd.",
           "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, L",
           "TSMC Solar Ltd.",
           "TAIWAN SEMICONDUCTOR MANUFACTURING",
-          "Taiwan Semiconductor Manufacturing Company, Ltd., (\"TSMC\")",
           "Taiwan Semiconductor Manufacturing Corporation",
           "Taiwan Semiconductor Manufacturing Co., Inc.",
-          "Taiwan Semiconductor Manufacturing Co., Lid.",
-          "Taiwan Semiconductor Manufacturing Comapny, Ltd.",
           "TSMC Arizona Corporation",
           "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY LI",
+          "Company Limited, Taiwan Semiconductor Manufacturing",
           "Taiwan Semiconductor Manufacturing Compnay, Ltd.",
           "Taiwan Semiconductor Manufacturing, Ltd.",
           "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY LT",
@@ -498,8 +495,8 @@
             "台湾積体電路製造股份有限公司"
           ],
           "anchor": "Taiwan Semiconductor Manufacturing Company, Ltd.",
-          "anchor_application_count": 54157,
-          "confirmed_entity_count": 54,
+          "anchor_application_count": 54212,
+          "confirmed_entity_count": 51,
           "candidate_entity_count": 5,
           "excluded_target_entity_count": 0,
           "group_only_application_count": 0,
@@ -515,7 +512,7 @@
               "entity_type": "organization",
               "status": "CONFIRMED",
               "score": 123.0,
-              "application_count": 54157,
+              "application_count": 54212,
               "year_min": 1987,
               "year_max": 2026,
               "relative_to_anchor_pct": 100.0,
@@ -549,7 +546,7 @@
               "application_count": 17976,
               "year_min": 1998,
               "year_max": 2026,
-              "relative_to_anchor_pct": 33.192,
+              "relative_to_anchor_pct": 33.159,
               "inventor_overlap_pct": 0.43,
               "ipc_jaccard_pct": 57.81,
               "reasons": [
@@ -571,8 +568,8 @@
               "application_count": 2187,
               "year_min": 1990,
               "year_max": 2025,
-              "relative_to_anchor_pct": 4.038,
-              "inventor_overlap_pct": 75.27,
+              "relative_to_anchor_pct": 4.034,
+              "inventor_overlap_pct": 75.32,
               "ipc_jaccard_pct": 36.98,
               "reasons": [
                 "name_match=1.00",
@@ -594,7 +591,7 @@
               "application_count": 236,
               "year_min": 2018,
               "year_max": 2026,
-              "relative_to_anchor_pct": 0.436,
+              "relative_to_anchor_pct": 0.435,
               "inventor_overlap_pct": 100.0,
               "ipc_jaccard_pct": 12.7,
               "reasons": [
@@ -619,28 +616,6 @@
               "relative_to_anchor_pct": 0.347,
               "inventor_overlap_pct": 100.0,
               "ipc_jaccard_pct": 8.14,
-              "reasons": [
-                "name_match=0.90",
-                "organization_marker",
-                "frequency>=0.1%_of_anchor",
-                "inventor_overlap>=25%",
-                "ipc_overlap>=5%",
-                "year_overlap_or_adjacent"
-              ]
-            },
-            {
-              "name": "Company, Ltd., Taiwan Semiconductor Manufacturing",
-              "match_aliases": [],
-              "local_name_available": true,
-              "entity_type": "organization",
-              "status": "CONFIRMED",
-              "score": 83.0,
-              "application_count": 119,
-              "year_min": 2012,
-              "year_max": 2013,
-              "relative_to_anchor_pct": 0.22,
-              "inventor_overlap_pct": 99.13,
-              "ipc_jaccard_pct": 7.49,
               "reasons": [
                 "name_match=0.90",
                 "organization_marker",
@@ -760,26 +735,6 @@
               ]
             },
             {
-              "name": "Taiwan Semiconductor Manufacturing Company, Ltd., (\"TSMC\")",
-              "match_aliases": [],
-              "local_name_available": true,
-              "entity_type": "organization",
-              "status": "CONFIRMED",
-              "score": 76.0,
-              "application_count": 32,
-              "year_min": 2009,
-              "year_max": 2012,
-              "relative_to_anchor_pct": 0.059,
-              "inventor_overlap_pct": 96.52,
-              "ipc_jaccard_pct": 4.23,
-              "reasons": [
-                "name_match=0.90",
-                "organization_marker",
-                "inventor_overlap>=25%",
-                "year_overlap_or_adjacent"
-              ]
-            },
-            {
               "name": "Taiwan Semiconductor Manufacturing Corporation",
               "match_aliases": [],
               "local_name_available": true,
@@ -789,7 +744,7 @@
               "application_count": 29,
               "year_min": 1997,
               "year_max": 2004,
-              "relative_to_anchor_pct": 0.054,
+              "relative_to_anchor_pct": 0.053,
               "inventor_overlap_pct": 67.74,
               "ipc_jaccard_pct": 3.26,
               "reasons": [
@@ -817,46 +772,6 @@
                 "name_match=1.00",
                 "organization_marker",
                 "exact_core_name",
-                "inventor_overlap>=25%",
-                "year_overlap_or_adjacent"
-              ]
-            },
-            {
-              "name": "Taiwan Semiconductor Manufacturing Co., Lid.",
-              "match_aliases": [],
-              "local_name_available": true,
-              "entity_type": "organization",
-              "status": "CONFIRMED",
-              "score": 76.0,
-              "application_count": 14,
-              "year_min": 2021,
-              "year_max": 2025,
-              "relative_to_anchor_pct": 0.026,
-              "inventor_overlap_pct": 98.15,
-              "ipc_jaccard_pct": 3.26,
-              "reasons": [
-                "name_match=0.90",
-                "organization_marker",
-                "inventor_overlap>=25%",
-                "year_overlap_or_adjacent"
-              ]
-            },
-            {
-              "name": "Taiwan Semiconductor Manufacturing Comapny, Ltd.",
-              "match_aliases": [],
-              "local_name_available": true,
-              "entity_type": "organization",
-              "status": "CONFIRMED",
-              "score": 76.0,
-              "application_count": 14,
-              "year_min": 2003,
-              "year_max": 2024,
-              "relative_to_anchor_pct": 0.026,
-              "inventor_overlap_pct": 98.51,
-              "ipc_jaccard_pct": 1.3,
-              "reasons": [
-                "name_match=0.90",
-                "organization_marker",
                 "inventor_overlap>=25%",
                 "year_overlap_or_adjacent"
               ]
@@ -894,6 +809,26 @@
               "relative_to_anchor_pct": 0.02,
               "inventor_overlap_pct": 97.37,
               "ipc_jaccard_pct": 1.63,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Company Limited, Taiwan Semiconductor Manufacturing",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 6,
+              "year_min": 2012,
+              "year_max": 2013,
+              "relative_to_anchor_pct": 0.011,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 1.3,
               "reasons": [
                 "name_match=0.90",
                 "organization_marker",
@@ -1747,10 +1682,10 @@
     {
       "id": "company_entity_resolution",
       "status": "PASS",
-      "message": "企業實體辨識：CONFIRMED 54、CANDIDATE 5、目標字樣排除實體 0",
+      "message": "企業實體辨識：CONFIRMED 51、CANDIDATE 5、目標字樣排除實體 0",
       "metrics": {
         "anchor": "Taiwan Semiconductor Manufacturing Company, Ltd.",
-        "anchor_application_count": 54157,
+        "anchor_application_count": 54212,
         "confirmed_entities": [
           {
             "name": "Taiwan Semiconductor Manufacturing Company, Ltd.",
@@ -1759,7 +1694,7 @@
             "entity_type": "organization",
             "status": "CONFIRMED",
             "score": 123.0,
-            "application_count": 54157,
+            "application_count": 54212,
             "year_min": 1987,
             "year_max": 2026,
             "relative_to_anchor_pct": 100.0,
@@ -1793,7 +1728,7 @@
             "application_count": 17976,
             "year_min": 1998,
             "year_max": 2026,
-            "relative_to_anchor_pct": 33.192,
+            "relative_to_anchor_pct": 33.159,
             "inventor_overlap_pct": 0.43,
             "ipc_jaccard_pct": 57.81,
             "reasons": [
@@ -1815,8 +1750,8 @@
             "application_count": 2187,
             "year_min": 1990,
             "year_max": 2025,
-            "relative_to_anchor_pct": 4.038,
-            "inventor_overlap_pct": 75.27,
+            "relative_to_anchor_pct": 4.034,
+            "inventor_overlap_pct": 75.32,
             "ipc_jaccard_pct": 36.98,
             "reasons": [
               "name_match=1.00",
@@ -1838,7 +1773,7 @@
             "application_count": 236,
             "year_min": 2018,
             "year_max": 2026,
-            "relative_to_anchor_pct": 0.436,
+            "relative_to_anchor_pct": 0.435,
             "inventor_overlap_pct": 100.0,
             "ipc_jaccard_pct": 12.7,
             "reasons": [
@@ -1863,28 +1798,6 @@
             "relative_to_anchor_pct": 0.347,
             "inventor_overlap_pct": 100.0,
             "ipc_jaccard_pct": 8.14,
-            "reasons": [
-              "name_match=0.90",
-              "organization_marker",
-              "frequency>=0.1%_of_anchor",
-              "inventor_overlap>=25%",
-              "ipc_overlap>=5%",
-              "year_overlap_or_adjacent"
-            ]
-          },
-          {
-            "name": "Company, Ltd., Taiwan Semiconductor Manufacturing",
-            "match_aliases": [],
-            "local_name_available": true,
-            "entity_type": "organization",
-            "status": "CONFIRMED",
-            "score": 83.0,
-            "application_count": 119,
-            "year_min": 2012,
-            "year_max": 2013,
-            "relative_to_anchor_pct": 0.22,
-            "inventor_overlap_pct": 99.13,
-            "ipc_jaccard_pct": 7.49,
             "reasons": [
               "name_match=0.90",
               "organization_marker",
@@ -2004,26 +1917,6 @@
             ]
           },
           {
-            "name": "Taiwan Semiconductor Manufacturing Company, Ltd., (\"TSMC\")",
-            "match_aliases": [],
-            "local_name_available": true,
-            "entity_type": "organization",
-            "status": "CONFIRMED",
-            "score": 76.0,
-            "application_count": 32,
-            "year_min": 2009,
-            "year_max": 2012,
-            "relative_to_anchor_pct": 0.059,
-            "inventor_overlap_pct": 96.52,
-            "ipc_jaccard_pct": 4.23,
-            "reasons": [
-              "name_match=0.90",
-              "organization_marker",
-              "inventor_overlap>=25%",
-              "year_overlap_or_adjacent"
-            ]
-          },
-          {
             "name": "Taiwan Semiconductor Manufacturing Corporation",
             "match_aliases": [],
             "local_name_available": true,
@@ -2033,7 +1926,7 @@
             "application_count": 29,
             "year_min": 1997,
             "year_max": 2004,
-            "relative_to_anchor_pct": 0.054,
+            "relative_to_anchor_pct": 0.053,
             "inventor_overlap_pct": 67.74,
             "ipc_jaccard_pct": 3.26,
             "reasons": [
@@ -2061,46 +1954,6 @@
               "name_match=1.00",
               "organization_marker",
               "exact_core_name",
-              "inventor_overlap>=25%",
-              "year_overlap_or_adjacent"
-            ]
-          },
-          {
-            "name": "Taiwan Semiconductor Manufacturing Co., Lid.",
-            "match_aliases": [],
-            "local_name_available": true,
-            "entity_type": "organization",
-            "status": "CONFIRMED",
-            "score": 76.0,
-            "application_count": 14,
-            "year_min": 2021,
-            "year_max": 2025,
-            "relative_to_anchor_pct": 0.026,
-            "inventor_overlap_pct": 98.15,
-            "ipc_jaccard_pct": 3.26,
-            "reasons": [
-              "name_match=0.90",
-              "organization_marker",
-              "inventor_overlap>=25%",
-              "year_overlap_or_adjacent"
-            ]
-          },
-          {
-            "name": "Taiwan Semiconductor Manufacturing Comapny, Ltd.",
-            "match_aliases": [],
-            "local_name_available": true,
-            "entity_type": "organization",
-            "status": "CONFIRMED",
-            "score": 76.0,
-            "application_count": 14,
-            "year_min": 2003,
-            "year_max": 2024,
-            "relative_to_anchor_pct": 0.026,
-            "inventor_overlap_pct": 98.51,
-            "ipc_jaccard_pct": 1.3,
-            "reasons": [
-              "name_match=0.90",
-              "organization_marker",
               "inventor_overlap>=25%",
               "year_overlap_or_adjacent"
             ]
@@ -2138,6 +1991,26 @@
             "relative_to_anchor_pct": 0.02,
             "inventor_overlap_pct": 97.37,
             "ipc_jaccard_pct": 1.63,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Company Limited, Taiwan Semiconductor Manufacturing",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 6,
+            "year_min": 2012,
+            "year_max": 2013,
+            "relative_to_anchor_pct": 0.011,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 1.3,
             "reasons": [
               "name_match=0.90",
               "organization_marker",
@@ -2788,6 +2661,67 @@
               "inventor_overlap>=25%",
               "year_overlap_or_adjacent"
             ]
+          },
+          {
+            "name": "Taiwan Semiconductor Manufacturing Go. Ltd.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2005,
+            "year_max": 2005,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.33,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Taiwan Semiconductor Manufacturing Ltd. Co.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2004,
+            "year_max": 2004,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.33,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Taiwan Semiconductor Manufacturing Xo., Ltd.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2004,
+            "year_max": 2004,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.65,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
           }
         ],
         "candidate_entities": [
@@ -2914,13 +2848,13 @@
     {
       "id": "applicant_normalization",
       "status": "PASS",
-      "message": "正規化後法人實體 96 個（僅 organization）",
+      "message": "正規化後法人實體 86 個（僅 organization）",
       "metrics": {
-        "entity_count": 96,
-        "alias_group_count": 29,
+        "entity_count": 86,
+        "alias_group_count": 20,
         "organization_only": true,
-        "source_entity_count": 109,
-        "organization_entity_count": 96,
+        "source_entity_count": 99,
+        "organization_entity_count": 86,
         "excluded_person_entity_count": 3,
         "excluded_unknown_entity_count": 10,
         "excluded_samples": [
@@ -2981,8 +2915,28 @@
             "entity_type": "unknown"
           }
         ],
-        "typo_correction_count": 1,
+        "typo_correction_count": 15,
         "typo_correction_samples": [
+          {
+            "original": "Taiwan Semiconductor Manufacturing Company, Lid.",
+            "normalized": "Taiwan Semiconductor Manufacturing Company, Ltd.",
+            "corrections": "Lid->ltd"
+          },
+          {
+            "original": "Taiwan Semiconductor Manufacturing Co., Lid.",
+            "normalized": "Taiwan Semiconductor Manufacturing Co., Ltd.",
+            "corrections": "Lid->ltd"
+          },
+          {
+            "original": "Taiwan Semiconductor Manufacturing Comapny, Ltd.",
+            "normalized": "Taiwan Semiconductor Manufacturing Company, Ltd.",
+            "corrections": "Comapny->company"
+          },
+          {
+            "original": "TAIWAN SEMICONDUCTOR MANUFACTURING COMAPNY, LTD.",
+            "normalized": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "corrections": "COMAPNY->company"
+          },
           {
             "original": "Samsung Electonics Co. Ltd.",
             "normalized": "Samsung Electronics Co. Ltd.",
@@ -3056,8 +3010,8 @@
         "registry_output": "C:\\AI專利情報系統_v1\\10_專案資料\\P010_專利情報庫_TSMC\\09_輸出檔\\companies.json",
         "registry_action": "updated",
         "registry_company_count": 6,
-        "summary_bytes": 840535,
-        "records_bytes": 40273342,
+        "summary_bytes": 863521,
+        "records_bytes": 40284839,
         "classification_bytes": 184
       }
     }
