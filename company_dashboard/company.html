@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="zh-Hant">
 <head>
+<!-- v2.6.8.6：申請法人先選資料國別，再選摘要／圖表／統計方式。 -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>醬找專利｜企業專利布局儀表板</title>
@@ -415,8 +416,8 @@ body{
     <div class="base-modal">
       <div class="base-modal-head"><div><div class="eyebrow">專利概況</div><h2 id="baseModalTitle"></h2><p id="baseModalQuestion"></p></div><button class="modal-close" id="baseModalClose">×</button></div>
       <div class="base-modal-body">
-        <div class="base-tabs"><button class="base-tab active" data-base-tab="summary">摘要</button><button class="base-tab" data-base-tab="visual">圖表</button><button class="base-tab" data-base-tab="records" id="baseRecordsTab">專利</button></div>
         <div class="base-context-controls" id="baseContextControls"></div>
+        <div class="base-tabs"><button class="base-tab active" data-base-tab="summary">摘要</button><button class="base-tab" data-base-tab="visual">圖表</button><button class="base-tab" data-base-tab="records" id="baseRecordsTab">專利</button></div>
         <div class="base-panel active" id="basePanelSummary"><div class="base-metric-grid" id="baseMetricGrid"></div><div class="base-summary-note" id="baseSummaryNote"></div><div class="base-panel-card"><h4>進一步查看</h4><div class="base-drill" id="baseDrillGrid"></div></div></div>
         <div class="base-panel" id="basePanelVisual"><div class="base-panel-card"><h4 id="baseChartTitle"></h4><div id="baseVisualContent" class="base-visual-stack"><div class="base-chart-wrap"><canvas id="baseChart"></canvas></div></div></div></div>
         <div class="base-panel" id="basePanelRecords"><div class="base-panel-card"><h4 id="baseRecordsTitle">相關專利</h4><div style="overflow:auto"><table class="base-table" id="baseRecordsTable"></table></div></div></div>
@@ -1060,7 +1061,7 @@ function applicantNodeFor(country='ALL',rules=applicantRulesFor()){
   const controls=countries.length>1?`<span class="applicant-country-label">資料國別</span>${['ALL',...countries].map(c=>`<button class="applicant-country-btn ${c===country?'active':''}" data-applicant-country="${esc(c)}">${c==='ALL'?'全部':esc(c)}</button>`).join('')}`:'';
   const note=all
     ? `<div class="note-block"><b>統計口徑：</b>「全部」模式保留各國別的本地語言法人名稱，不進行跨國語言硬合併；例如 TW 的中文名稱與 US 的英文名稱會分開顯示，國別標籤用來避免誤認為重複資料。</div>`
-    : `<div class="note-block"><b>${esc(country)} 模式：</b>只統計 ${esc(country)} 專利中的本地語言申請法人名稱與共同申請關係。</div>`;
+    : `<div class="note-block"><b>${esc(country)} 模式：</b>\u53ea統計 ${esc(country)} 專利中的本地語言申請法人名稱與共同申請關係。</div>`;
   return {
     title:'申請法人',
     question:all?'這批專利由哪些法人名稱提出申請？是否存在共同申請合作關係？':`${country} 專利由哪些法人名稱提出申請？是否存在共同申請合作關係？`,
