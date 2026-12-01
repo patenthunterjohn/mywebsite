@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generator_version": "patent_html_pipeline_v2.6.8.5",
-  "build_id": "20261201_000120",
+  "generator_version": "patent_html_pipeline_v2.6.8.6",
+  "build_id": "20261201_093246",
   "company": "TSMC",
   "output_mode": "shared-site",
   "status": "PASS",
@@ -2848,13 +2848,13 @@
     {
       "id": "applicant_normalization",
       "status": "PASS",
-      "message": "正規化後法人實體 86 個（僅 organization）",
+      "message": "正規化後法人實體 80 個（僅 organization）",
       "metrics": {
-        "entity_count": 86,
-        "alias_group_count": 20,
+        "entity_count": 80,
+        "alias_group_count": 17,
         "organization_only": true,
-        "source_entity_count": 99,
-        "organization_entity_count": 86,
+        "source_entity_count": 93,
+        "organization_entity_count": 80,
         "excluded_person_entity_count": 3,
         "excluded_unknown_entity_count": 10,
         "excluded_samples": [
@@ -2924,7 +2924,7 @@
           },
           {
             "original": "Taiwan Semiconductor Manufacturing Co., Lid.",
-            "normalized": "Taiwan Semiconductor Manufacturing Co., Ltd.",
+            "normalized": "Taiwan Semiconductor Manufacturing Company, Ltd.",
             "corrections": "Lid->ltd"
           },
           {
@@ -2934,13 +2934,156 @@
           },
           {
             "original": "TAIWAN SEMICONDUCTOR MANUFACTURING COMAPNY, LTD.",
-            "normalized": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "normalized": "Taiwan Semiconductor Manufacturing Company, Ltd.",
             "corrections": "COMAPNY->company"
           },
           {
             "original": "Samsung Electonics Co. Ltd.",
             "normalized": "Samsung Electronics Co. Ltd.",
             "corrections": "Electonics->electronics"
+          }
+        ],
+        "company_local_alias_correction_count": 35481,
+        "company_local_alias_correction_samples": [
+          {
+            "_資料國別": "TW",
+            "申請號": "TW105135670",
+            "original": "國立台灣大學",
+            "normalized": "國立臺灣大學",
+            "correction": "國立台灣大學->國立臺灣大學"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW105142651",
+            "original": "國立台灣大學",
+            "normalized": "國立臺灣大學",
+            "correction": "國立台灣大學->國立臺灣大學"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US18934419",
+            "original": "Taiwan Semiconductor Manufacturing Co., Ltd.",
+            "normalized": "Taiwan Semiconductor Manufacturing Company, Ltd.",
+            "correction": "Taiwan Semiconductor Manufacturing Co., Ltd.->Taiwan Semiconductor Manufacturing Company, Ltd."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US18918870",
+            "original": "Taiwan Semiconductor Manufacturing Co., Ltd.",
+            "normalized": "Taiwan Semiconductor Manufacturing Company, Ltd.",
+            "correction": "Taiwan Semiconductor Manufacturing Co., Ltd.->Taiwan Semiconductor Manufacturing Company, Ltd."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US18926658",
+            "original": "Taiwan Semiconductor Manufacturing Co., Ltd.",
+            "normalized": "Taiwan Semiconductor Manufacturing Company, Ltd.",
+            "correction": "Taiwan Semiconductor Manufacturing Co., Ltd.->Taiwan Semiconductor Manufacturing Company, Ltd."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US18915105",
+            "original": "Taiwan Semiconductor Manufacturing Co., Ltd.",
+            "normalized": "Taiwan Semiconductor Manufacturing Company, Ltd.",
+            "correction": "Taiwan Semiconductor Manufacturing Co., Ltd.->Taiwan Semiconductor Manufacturing Company, Ltd."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US18754208",
+            "original": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY LTD.",
+            "normalized": "Taiwan Semiconductor Manufacturing Company, Ltd.",
+            "correction": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY LTD.->Taiwan Semiconductor Manufacturing Company, Ltd."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US18759581",
+            "original": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "normalized": "Taiwan Semiconductor Manufacturing Company, Ltd.",
+            "correction": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.->Taiwan Semiconductor Manufacturing Company, Ltd."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US18758130",
+            "original": "Taiwan Semiconductor Manufacturing Company Limited",
+            "normalized": "Taiwan Semiconductor Manufacturing Company, Ltd.",
+            "correction": "Taiwan Semiconductor Manufacturing Company Limited->Taiwan Semiconductor Manufacturing Company, Ltd."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US18756142",
+            "original": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "normalized": "Taiwan Semiconductor Manufacturing Company, Ltd.",
+            "correction": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.->Taiwan Semiconductor Manufacturing Company, Ltd."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US18760589",
+            "original": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "normalized": "Taiwan Semiconductor Manufacturing Company, Ltd.",
+            "correction": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.->Taiwan Semiconductor Manufacturing Company, Ltd."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US18758214",
+            "original": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "normalized": "Taiwan Semiconductor Manufacturing Company, Ltd.",
+            "correction": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.->Taiwan Semiconductor Manufacturing Company, Ltd."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US18754393",
+            "original": "Taiwan Semiconductor Manufacturing Company, LTD.",
+            "normalized": "Taiwan Semiconductor Manufacturing Company, Ltd.",
+            "correction": "Taiwan Semiconductor Manufacturing Company, LTD.->Taiwan Semiconductor Manufacturing Company, Ltd."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US18756015",
+            "original": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "normalized": "Taiwan Semiconductor Manufacturing Company, Ltd.",
+            "correction": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.->Taiwan Semiconductor Manufacturing Company, Ltd."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US18916111",
+            "original": "Taiwan semiconductor Manufacturing Co., Ltd.",
+            "normalized": "Taiwan Semiconductor Manufacturing Company, Ltd.",
+            "correction": "Taiwan semiconductor Manufacturing Co., Ltd.->Taiwan Semiconductor Manufacturing Company, Ltd."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US19254434",
+            "original": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "normalized": "Taiwan Semiconductor Manufacturing Company, Ltd.",
+            "correction": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.->Taiwan Semiconductor Manufacturing Company, Ltd."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US18754622",
+            "original": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "normalized": "Taiwan Semiconductor Manufacturing Company, Ltd.",
+            "correction": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.->Taiwan Semiconductor Manufacturing Company, Ltd."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US18754212",
+            "original": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY LTD.",
+            "normalized": "Taiwan Semiconductor Manufacturing Company, Ltd.",
+            "correction": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY LTD.->Taiwan Semiconductor Manufacturing Company, Ltd."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US18755857",
+            "original": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "normalized": "Taiwan Semiconductor Manufacturing Company, Ltd.",
+            "correction": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.->Taiwan Semiconductor Manufacturing Company, Ltd."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US19259554",
+            "original": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.",
+            "normalized": "Taiwan Semiconductor Manufacturing Company, Ltd.",
+            "correction": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.->Taiwan Semiconductor Manufacturing Company, Ltd."
           }
         ]
       }
@@ -3010,8 +3153,8 @@
         "registry_output": "C:\\AI專利情報系統_v1\\10_專案資料\\P010_專利情報庫_TSMC\\09_輸出檔\\companies.json",
         "registry_action": "updated",
         "registry_company_count": 6,
-        "summary_bytes": 863521,
-        "records_bytes": 40284839,
+        "summary_bytes": 860318,
+        "records_bytes": 40284844,
         "classification_bytes": 184
       }
     }
