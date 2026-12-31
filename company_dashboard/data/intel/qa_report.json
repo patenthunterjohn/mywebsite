@@ -1,0 +1,4237 @@
+{
+  "schema_version": "1.0",
+  "generator_version": "patent_html_pipeline_v2.6.8.7",
+  "build_id": "20270101_033237",
+  "company": "Intel",
+  "output_mode": "shared-site",
+  "status": "PASS",
+  "checks": [
+    {
+      "id": "patent_pool",
+      "status": "PASS",
+      "message": "公司專利池 71,165 件",
+      "metrics": {
+        "pool_size": 71165
+      }
+    },
+    {
+      "id": "company_filter",
+      "status": "PASS",
+      "message": "公司過濾後保留 71,165 件申請案",
+      "metrics": {
+        "enabled": true,
+        "company": "Intel",
+        "aliases": [
+          "Intel Corporation",
+          "英特爾公司",
+          "英特爾股份有限公司",
+          "Intel IP Corporation",
+          "美商英特爾股份有限公司",
+          "美商英特爾公司",
+          "Intel Mobile Communications GmbH",
+          "英特爾智財公司",
+          "英特爾IP公司",
+          "Intel Deutschland GmbH",
+          "Intel Products IP LLC",
+          "Intel NDTM US LLC",
+          "Intel Foundry IP LLC",
+          "Intel Corporation (a Delaware corporation)",
+          "Intel-GE Care Innovations LLC",
+          "美商英特爾IP公司",
+          "美商英特爾智財公司",
+          "英特爾行動通訊公司",
+          "英特爾德國公司",
+          "INTEL CORP,US",
+          "INTEL MOBILE COMMUNICATIONS TECHNOLOGY GMBH",
+          "INTEL MOBILE COMMUNICATIONS TECHNOLOGY DRESDEN GMBH",
+          "Intel Corporation, Inc.",
+          "Intel Magnetics, Inc.",
+          "Intel-NE, Inc.",
+          "Intel Corporation and Intel IP Corporation",
+          "Intel Germany GmbH & Co. KG",
+          "Intel Corporation and Analog Devices, Inc.",
+          "The Intel Corporation",
+          "英特爾行動通信有限公司",
+          "HEWLETT-PACKARD COMPANY AND INTEL CORPORATION",
+          "INTEL CORPORATION (a corporation of Delaware)",
+          "英特爾奇異關懷創新有限責任公司",
+          "INTEL MOBILE COMMUNICATION GMBH",
+          "INTEL, INC.",
+          "Intel Mobil Communications GmbH",
+          "Intel Overseas Funding Corporations",
+          "INTEL COPROATION",
+          "INTEL MOBILE COMMUNCIATIONS GMBH",
+          "INTEL PATENT GROUP",
+          "INTEL TECHNOLOGY INDIA PVT LTD",
+          "Intel",
+          "Intel Corporated",
+          "Intel Corporation Science & Technology Corporation @ UNM",
+          "Intel Corporation, California corporation",
+          "Intel Corporation, Delaware corporation",
+          "Intel Corporation, Intel.",
+          "Intel Corporation, a Santa Clara California corporation",
+          "Intel Corporation, a Santa Clara Corporation",
+          "Intel Corproratlon",
+          "Intel Croporation",
+          "Intel Founday IP LLC",
+          "Intel Foundry LP LLC",
+          "Intel IPCorporation",
+          "Intel Network Systems, Inc.",
+          "Intel-GE Care InnovationsLLC",
+          "International Business Machines Corporation and Intel Corporation",
+          "TOKYO OHKA KOGYO CO., LTD. INTEL CORPORATION",
+          "美商英特爾NDTM美國有限責任公司",
+          "美國英特爾公司",
+          "英特爾股份限公司",
+          "英特爾行動通訊有限責任公司"
+        ],
+        "raw_row_count": 102324,
+        "kept_row_count": 102263,
+        "excluded_row_count": 61,
+        "raw_application_count": 71212,
+        "kept_application_count": 71165,
+        "excluded_application_count": 47,
+        "excluded_samples": [
+          {
+            "_資料國別": "TW",
+            "申請號": "TW110132381",
+            "公開/公告號": "TW202308733A",
+            "專利名稱": "布球;FABRIC BALL",
+            "申請人": "綠腳印國際股份有限公司;GREEN FOOTPRINTS INTEL. LTD. CORP",
+            "第一申請人": "綠腳印國際股份有限公司;GREEN FOOTPRINTS INTEL. LTD. CORP"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW094127154",
+            "公開/公告號": "TWI374650B",
+            "專利名稱": "用以增強安全性之指數型資料變換技術;EXPONENTIAL DATA TRANSFORM TO ENHANCE SECURITY",
+            "申請人": "席拉有限公司;CMLA, LLC.",
+            "第一申請人": "席拉有限公司;CMLA, LLC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW094127160",
+            "公開/公告號": "TWI386005B",
+            "專利名稱": "資料變換器、資料安全性元件、產生資料變換之方法及增強資料之安全性之方法;DATA TRANSFORMER, DATA SECURITY DEVICE, METHOD FOR GENERATING DATA TRANSFORM AND METHOD FOR ENHANCING SECURITY OF DATA",
+            "申請人": "席拉有限公司;CMLA, LLC",
+            "第一申請人": "席拉有限公司;CMLA, LLC"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW094127150",
+            "公開/公告號": "TWI406549B",
+            "專利名稱": "用以增強安全性之金鑰導出函數;KEY DERIVATION FUNCTIONS TO ENHANCE SECURITY",
+            "申請人": "席拉有限公司;CMLA, INC.",
+            "第一申請人": "席拉有限公司;CMLA, INC."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US19233989",
+            "公開/公告號": "US20250378152A1",
+            "專利名稱": "SYSTEMS AND METHODS FOR AUTHENTICATING THE PROVENANCE OF GENERATIVE WORK",
+            "申請人": "Human Intel Institute",
+            "第一申請人": "Human Intel Institute"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US19568905",
+            "公開/公告號": "US20260212720A1",
+            "專利名稱": "Access Control System for Electric Vehicle Charging",
+            "申請人": "Urban Intel, Inc.",
+            "第一申請人": "Urban Intel, Inc."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US17049184",
+            "公開/公告號": "US12567024B2",
+            "專利名稱": "RFID based sequencing system and method",
+            "申請人": "REAL TIME INTEL, LLC",
+            "第一申請人": "REAL TIME INTEL, LLC"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US18645010",
+            "公開/公告號": "US12597311B2",
+            "專利名稱": "Access control system for electric vehicle charging",
+            "申請人": "Urban Intel, Inc.",
+            "第一申請人": "Urban Intel, Inc."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US18782347",
+            "公開/公告號": "US12670759B2",
+            "專利名稱": "Digital certificate and reservation",
+            "申請人": "Urban Intel, Inc.",
+            "第一申請人": "Urban Intel, Inc."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US18302826",
+            "公開/公告號": "US20230260348A1",
+            "專利名稱": "Digital Certificate and Reservation",
+            "申請人": "Urban Intel, Inc.",
+            "第一申請人": "Urban Intel, Inc."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US16956076",
+            "公開/公告號": "US11568053B2",
+            "專利名稱": "Automated malware monitoring and data extraction",
+            "申請人": "INTEL 471 INC.",
+            "第一申請人": "INTEL 471 INC."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US17085944",
+            "公開/公告號": "US11663867B2",
+            "專利名稱": "Digital certificate and reservation",
+            "申請人": "Urban Intel, Inc.",
+            "第一申請人": "Urban Intel, Inc."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US16795061",
+            "公開/公告號": "US20200182678A1",
+            "專利名稱": "SENSING DEVICES AND SYSTEMS INCLUDING EXAMPLES OF PAIRING SENSING DEVICES TO CONTAINERS",
+            "申請人": "Beverage Intel, LLC",
+            "第一申請人": "Beverage Intel, LLC"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US16830395",
+            "公開/公告號": "US20200312028A1",
+            "專利名稱": "SYSTEM AND METHOD FOR STRUCTURE INSPECTION",
+            "申請人": "Drone Technology LLC;Rawhide Intel Services Inc.",
+            "第一申請人": "Drone Technology LLC"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US17073829",
+            "公開/公告號": "US20210037385A1",
+            "專利名稱": "Method and Apparatus for Finding and Accessing an Access Station",
+            "申請人": "Urban Intel, Inc.",
+            "第一申請人": "Urban Intel, Inc."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US17646837",
+            "公開/公告號": "US20220122398A1",
+            "專利名稱": "Access Control System and Method for Use by an Access Device",
+            "申請人": "Urban Intel, Inc.",
+            "第一申請人": "Urban Intel, Inc."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US17657752",
+            "公開/公告號": "US20220222994A1",
+            "專利名稱": "Access Control System and Method for Use by an Access Device",
+            "申請人": "Urban Intel, Inc.",
+            "第一申請人": "Urban Intel, Inc."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US15142942",
+            "公開/公告號": "US10578475B2",
+            "專利名稱": "Sensing devices and systems including examples of pairing sensing devices to containers",
+            "申請人": "Beverage Intel, LLC",
+            "第一申請人": "Beverage Intel, LLC"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US15459283",
+            "公開/公告號": "US10791383B2",
+            "專利名稱": "Draft beer supply chain systems and methods",
+            "申請人": "Beverage Intel, LLC",
+            "第一申請人": "Beverage Intel, LLC"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US16872305",
+            "公開/公告號": "US11191395B2",
+            "專利名稱": "Wearable fluid-dispensing apparatus",
+            "申請人": "INTEL Wrist, LLC",
+            "第一申請人": "INTEL Wrist, LLC"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US15932557",
+            "公開/公告號": "US20190281953A1",
+            "專利名稱": "Material dispenser/applicator",
+            "申請人": "Intel Plastics Inc., a corporation of Ontario",
+            "第一申請人": "Intel Plastics Inc., a corporation of Ontario"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US15330500",
+            "公開/公告號": "US10172432B2",
+            "專利名稱": "Applicator for semi-solid materials",
+            "申請人": "Intel Plastics Inc.",
+            "第一申請人": "Intel Plastics Inc."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US14789115",
+            "公開/公告號": "US09230032B2",
+            "專利名稱": "Poll-based networking system",
+            "申請人": "TRINITY INTEL MEDIA, LLC",
+            "第一申請人": "TRINITY INTEL MEDIA, LLC"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US14977075",
+            "公開/公告號": "US09727939B1",
+            "專利名稱": "System for facilitating the execution of law enforcement duties",
+            "申請人": "Intel-Based Solutions, LLC",
+            "第一申請人": "Intel-Based Solutions, LLC"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US14987447",
+            "公開/公告號": "US10019722B2",
+            "專利名稱": "Poll-based networking system",
+            "申請人": "TRINITY INTEL MEDIA, LLC",
+            "第一申請人": "TRINITY INTEL MEDIA, LLC"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US14558373",
+            "公開/公告號": "US20160163170A1",
+            "專利名稱": "RFID warning intel signal-grit system",
+            "申請人": "RFID Associates, Trustee for RFID warning intel signal-grit system CRT Trust",
+            "第一申請人": "RFID Associates, Trustee for RFID warning intel signal-grit system CRT Trust"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US15105253",
+            "公開/公告號": "US20160312457A1",
+            "專利名稱": "FLUSH TOILET",
+            "申請人": "PANASONIC INTEL LECTUAL PROPERTY MANAGEMENT CO.,LTD.",
+            "第一申請人": "PANASONIC INTEL LECTUAL PROPERTY MANAGEMENT CO.,LTD."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US11266051",
+            "公開/公告號": "US20060098767A1",
+            "專利名稱": "Wireless receiver with anti-jamming",
+            "申請人": "Mobilian to Intel",
+            "第一申請人": "Mobilian to Intel"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US11959880",
+            "公開/公告號": "US20080212748A1",
+            "專利名稱": "Voice Communications Menu",
+            "申請人": "AT&T Delaware Intellectual Property, Inc. (fka BellSouth Intel Prop Corporation)",
+            "第一申請人": "AT&T Delaware Intellectual Property, Inc. (fka BellSouth Intel Prop Corporation)"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US11750538",
+            "公開/公告號": "US20080268442A1",
+            "專利名稱": "METHOD AND SYSTEM FOR PREPARING A BLOOD SAMPLE FOR A DISEASE ASSOCIATION GENE TRANSCRIPT TEST",
+            "申請人": "IGD INTEL, LLC",
+            "第一申請人": "IGD INTEL, LLC"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US11756864",
+            "公開/公告號": "US20080268443A1",
+            "專利名稱": "BROAD-BASED DISEASE ASSOCIATION FROM A GENE TRANSCRIPT TEST",
+            "申請人": "IGD INTEL, LLC",
+            "第一申請人": "IGD INTEL, LLC"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US11775660",
+            "公開/公告號": "US20080269063A1",
+            "專利名稱": "METHOD AND SYSTEM FOR PREPARING A MICROARRAY FOR A DISEASE ASSOCIATION GENE TRANSCRIPT TEST",
+            "申請人": "IGD INTEL, LLC",
+            "第一申請人": "IGD INTEL, LLC"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US11937896",
+            "公開/公告號": "US20080270041A1",
+            "專利名稱": "SYSTEM AND METHOD FOR BROAD-BASED MULTIPLE SCLEROSIS ASSOCIATION GENE TRANSCRIPT TEST",
+            "申請人": "IGD INTEL LLC",
+            "第一申請人": "IGD INTEL LLC"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US12280149",
+            "公開/公告號": "US20090084429A1",
+            "專利名稱": "STAND-ALONE, INTERACTIVE MODULAR ENERGY-PRODUCTION SYSTEM",
+            "申請人": "Wattpic Energia Intel.ligent, S.I.",
+            "第一申請人": "Wattpic Energia Intel.ligent, S.I."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US11938029",
+            "公開/公告號": "US20090125244A1",
+            "專利名稱": "BROAD-BASED NEUROTOXIN-RELATED GENE MUTATION ASSOCIATION FROM A GENE TRANSCRIPT TEST",
+            "申請人": "IGD INTEL LLC",
+            "第一申請人": "IGD INTEL LLC"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US11938161",
+            "公開/公告號": "US20090125551A1",
+            "專利名稱": "SYSTEM AND METHOD FOR BROAD-BASED NEUROTOXIN-RELATED GENE MUTATION ASSOCIATION",
+            "申請人": "IGD INTEL LLC",
+            "第一申請人": "IGD INTEL LLC"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US12441250",
+            "公開/公告號": "US20090317574A1",
+            "專利名稱": "FLANGE FOR A BLOW-MOLDING CONTAINER",
+            "申請人": "FUNCI. DRINKS INTEL. EM DESEN. DE PRODUTOS LTDA.",
+            "第一申請人": "FUNCI. DRINKS INTEL. EM DESEN. DE PRODUTOS LTDA."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US12976148",
+            "公開/公告號": "US20110158603A1",
+            "專利名稱": "FLICK INTEL ANNOTATION METHODS AND SYSTEMS",
+            "申請人": "Flick Intel, LLC.",
+            "第一申請人": "Flick Intel, LLC."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US13556837",
+            "公開/公告號": "US20120286434A1",
+            "專利名稱": "BLANK INCLUDING A COMPOSITE PANEL WITH SEMICONDUCTOR CHIPS AND PLASTIC PACKAGE MOLDING COMPOUND AND METHOD AND MOLD FOR PRODUCING THE SAME",
+            "申請人": "INTEL COMMUNICATIONS GMBH",
+            "第一申請人": "INTEL COMMUNICATIONS GMBH"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US13111940",
+            "公開/公告號": "US20120296985A1",
+            "專利名稱": "Apparatus, Method, and a Computer Program for a Form Identification Number",
+            "申請人": "LEAD INTEL, INC.",
+            "第一申請人": "LEAD INTEL, INC."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US10373233",
+            "公開/公告號": "US07397795B2",
+            "專利名稱": "Method and system for label-based packet forwarding among multiple forwarding elements",
+            "申請人": "Intel California",
+            "第一申請人": "Intel California"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US10437715",
+            "公開/公告號": "US07724671B2",
+            "專利名稱": "Architecture for resource management in a telecommunications network",
+            "申請人": "Intel-Tel, Inc.",
+            "第一申請人": "Intel-Tel, Inc."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US13872150",
+            "公開/公告號": "US08742934B1",
+            "專利名稱": "System and method for facilitating the execution of law enforcement duties and enhancing anti-terrorism and counter-terrorism capabilities",
+            "申請人": "Intel-Based Solutions, LLC",
+            "第一申請人": "Intel-Based Solutions, LLC"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US14252734",
+            "公開/公告號": "US09218634B1",
+            "專利名稱": "System and method for facilitating the execution of law enforcement duties",
+            "申請人": "Intel-Based Solutions, LLC",
+            "第一申請人": "Intel-Based Solutions, LLC"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US10724464",
+            "公開/公告號": "US06951457B2",
+            "專利名稱": "Safety lighter",
+            "申請人": "Prime GIL Intel, Inc.",
+            "第一申請人": "Prime GIL Intel, Inc."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US09595804",
+            "公開/公告號": "US07146008B1",
+            "專利名稱": "Conditional access television sound",
+            "申請人": "Intel California",
+            "第一申請人": "Intel California"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US09720711",
+            "公開/公告號": "US06423152B1",
+            "專利名稱": "Method and apparatus for treatment of internal surfaces in a closed-loop fluid system",
+            "申請人": "Intel Sampling AS",
+            "第一申請人": "Intel Sampling AS"
+          }
+        ],
+        "entity_resolution": {
+          "enabled": true,
+          "company": "Intel",
+          "target_names": [
+            "Intel",
+            "Intel Corporation",
+            "英特爾公司",
+            "英特爾智財公司",
+            "英特爾IP公司",
+            "美商英特爾IP公司",
+            "美商英特爾智財公司",
+            "英特爾行動通訊公司",
+            "英特爾行動通信有限公司",
+            "英特爾行動通訊有限責任公司",
+            "英特爾德國公司",
+            "英特爾奇異關懷創新有限責任公司",
+            "美商英特爾NDTM美國有限責任公司",
+            "INTEL CORP,US",
+            "INTEL COPROATION",
+            "Intel Corporated",
+            "Intel Corproratlon",
+            "Intel Croporation",
+            "Intel IPCorporation",
+            "INTEL MOBILE COMMUNCIATIONS GMBH",
+            "Intel-GE Care InnovationsLLC"
+          ],
+          "anchor": "Intel Corporation",
+          "anchor_application_count": 59982,
+          "confirmed_entity_count": 62,
+          "candidate_entity_count": 24,
+          "excluded_target_entity_count": 4,
+          "group_only_application_count": 0,
+          "candidate_application_count": 41,
+          "unresolved_target_text_application_count": 44,
+          "manual_aliases": [
+            "Intel Corporation",
+            "英特爾公司",
+            "英特爾智財公司",
+            "英特爾IP公司",
+            "美商英特爾IP公司",
+            "美商英特爾智財公司",
+            "英特爾行動通訊公司",
+            "英特爾行動通信有限公司",
+            "英特爾行動通訊有限責任公司",
+            "英特爾德國公司",
+            "英特爾奇異關懷創新有限責任公司",
+            "美商英特爾NDTM美國有限責任公司",
+            "INTEL CORP,US",
+            "INTEL COPROATION",
+            "Intel Corporated",
+            "Intel Corproratlon",
+            "Intel Croporation",
+            "Intel IPCorporation",
+            "INTEL MOBILE COMMUNCIATIONS GMBH",
+            "Intel-GE Care InnovationsLLC"
+          ],
+          "manual_excludes": [],
+          "confirmed_entities": [
+            {
+              "name": "Intel Corporation",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 59982,
+              "year_min": 1969,
+              "year_max": 2026,
+              "relative_to_anchor_pct": 100.0,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 100.0,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "英特爾公司",
+              "match_aliases": [
+                "INTEL CORPORATION"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 3406,
+              "year_min": 1998,
+              "year_max": 2017,
+              "relative_to_anchor_pct": 5.678,
+              "inventor_overlap_pct": 0.02,
+              "ipc_jaccard_pct": 34.92,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "英特爾股份有限公司",
+              "match_aliases": [
+                "INTEL CORPORATION"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 3264,
+              "year_min": 2001,
+              "year_max": 2017,
+              "relative_to_anchor_pct": 5.442,
+              "inventor_overlap_pct": 0.07,
+              "ipc_jaccard_pct": 33.83,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "Intel IP Corporation",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 96.0,
+              "application_count": 2786,
+              "year_min": 2012,
+              "year_max": 2023,
+              "relative_to_anchor_pct": 4.645,
+              "inventor_overlap_pct": 62.15,
+              "ipc_jaccard_pct": 23.5,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=2%_of_anchor",
+                "inventor_overlap>=25%",
+                "ipc_overlap>=20%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "美商英特爾股份有限公司",
+              "match_aliases": [
+                "INTEL CORPORATION"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 989,
+              "year_min": 2012,
+              "year_max": 2025,
+              "relative_to_anchor_pct": 1.649,
+              "inventor_overlap_pct": 0.06,
+              "ipc_jaccard_pct": 17.34,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "美商英特爾公司",
+              "match_aliases": [
+                "INTEL CORPORATION"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 554,
+              "year_min": 2010,
+              "year_max": 2026,
+              "relative_to_anchor_pct": 0.924,
+              "inventor_overlap_pct": 2.51,
+              "ipc_jaccard_pct": 19.8,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "Intel Mobile Communications GmbH",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 88.0,
+              "application_count": 301,
+              "year_min": 2003,
+              "year_max": 2017,
+              "relative_to_anchor_pct": 0.502,
+              "inventor_overlap_pct": 36.0,
+              "ipc_jaccard_pct": 10.28,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=0.5%_of_anchor",
+                "inventor_overlap>=25%",
+                "ipc_overlap>=5%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "英特爾智財公司",
+              "match_aliases": [
+                "INTEL IP CORPORATION"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 240,
+              "year_min": 2014,
+              "year_max": 2017,
+              "relative_to_anchor_pct": 0.4,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 6.53,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "英特爾IP公司",
+              "match_aliases": [
+                "INTEL IP CORPORATION"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 206,
+              "year_min": 2014,
+              "year_max": 2017,
+              "relative_to_anchor_pct": 0.343,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 5.03,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "Intel Deutschland GmbH",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 83.0,
+              "application_count": 117,
+              "year_min": 2012,
+              "year_max": 2022,
+              "relative_to_anchor_pct": 0.195,
+              "inventor_overlap_pct": 41.01,
+              "ipc_jaccard_pct": 8.54,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=0.1%_of_anchor",
+                "inventor_overlap>=25%",
+                "ipc_overlap>=5%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Intel Products IP LLC",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 83.0,
+              "application_count": 113,
+              "year_min": 2021,
+              "year_max": 2026,
+              "relative_to_anchor_pct": 0.188,
+              "inventor_overlap_pct": 93.16,
+              "ipc_jaccard_pct": 6.78,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=0.1%_of_anchor",
+                "inventor_overlap>=25%",
+                "ipc_overlap>=5%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Intel NDTM US LLC",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 81.0,
+              "application_count": 103,
+              "year_min": 2019,
+              "year_max": 2026,
+              "relative_to_anchor_pct": 0.172,
+              "inventor_overlap_pct": 77.01,
+              "ipc_jaccard_pct": 2.26,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=0.1%_of_anchor",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Intel Foundry IP LLC",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 44,
+              "year_min": 2021,
+              "year_max": 2026,
+              "relative_to_anchor_pct": 0.073,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 2.76,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Intel Corporation (a Delaware corporation)",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 78.0,
+              "application_count": 37,
+              "year_min": 2000,
+              "year_max": 2008,
+              "relative_to_anchor_pct": 0.062,
+              "inventor_overlap_pct": 93.24,
+              "ipc_jaccard_pct": 7.29,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "ipc_overlap>=5%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Intel-GE Care Innovations LLC",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 78.0,
+              "application_count": 36,
+              "year_min": 2005,
+              "year_max": 2014,
+              "relative_to_anchor_pct": 0.06,
+              "inventor_overlap_pct": 58.7,
+              "ipc_jaccard_pct": 5.53,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "ipc_overlap>=5%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "美商英特爾IP公司",
+              "match_aliases": [
+                "INTEL IP CORPORATION"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 26,
+              "year_min": 2014,
+              "year_max": 2019,
+              "relative_to_anchor_pct": 0.043,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 3.02,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "美商英特爾智財公司",
+              "match_aliases": [
+                "INTEL IP CORPORATION"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 25,
+              "year_min": 2014,
+              "year_max": 2019,
+              "relative_to_anchor_pct": 0.042,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 3.77,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "英特爾行動通訊公司",
+              "match_aliases": [
+                "INTEL MOBILE COMMUNICATIONS GMBH"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 23,
+              "year_min": 2012,
+              "year_max": 2014,
+              "relative_to_anchor_pct": 0.038,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 3.77,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "英特爾德國公司",
+              "match_aliases": [
+                "INTEL DEUTSCHLAND GMBH"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 19,
+              "year_min": 2012,
+              "year_max": 2014,
+              "relative_to_anchor_pct": 0.032,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 3.77,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "INTEL CORP,US",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 15,
+              "year_min": 1971,
+              "year_max": 1973,
+              "relative_to_anchor_pct": 0.025,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 1.51,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "INTEL MOBILE COMMUNICATIONS TECHNOLOGY GMBH",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 11,
+              "year_min": 2008,
+              "year_max": 2015,
+              "relative_to_anchor_pct": 0.018,
+              "inventor_overlap_pct": 78.57,
+              "ipc_jaccard_pct": 2.26,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "INTEL MOBILE COMMUNICATIONS TECHNOLOGY DRESDEN GMBH",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 10,
+              "year_min": 2011,
+              "year_max": 2011,
+              "relative_to_anchor_pct": 0.017,
+              "inventor_overlap_pct": 30.0,
+              "ipc_jaccard_pct": 1.26,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Intel Corporation, Inc.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 8,
+              "year_min": 1990,
+              "year_max": 2015,
+              "relative_to_anchor_pct": 0.013,
+              "inventor_overlap_pct": 88.89,
+              "ipc_jaccard_pct": 2.26,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Intel Magnetics, Inc.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 8,
+              "year_min": 1978,
+              "year_max": 1982,
+              "relative_to_anchor_pct": 0.013,
+              "inventor_overlap_pct": 77.78,
+              "ipc_jaccard_pct": 2.26,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Intel-NE, Inc.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 8,
+              "year_min": 2006,
+              "year_max": 2014,
+              "relative_to_anchor_pct": 0.013,
+              "inventor_overlap_pct": 30.0,
+              "ipc_jaccard_pct": 0.75,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Intel Corporation and Intel IP Corporation",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 7,
+              "year_min": 2016,
+              "year_max": 2018,
+              "relative_to_anchor_pct": 0.012,
+              "inventor_overlap_pct": 91.43,
+              "ipc_jaccard_pct": 0.75,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Intel Germany GmbH & Co. KG",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 7,
+              "year_min": 2020,
+              "year_max": 2022,
+              "relative_to_anchor_pct": 0.012,
+              "inventor_overlap_pct": 54.55,
+              "ipc_jaccard_pct": 1.26,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Intel Corporation and Analog Devices, Inc.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 6,
+              "year_min": 2000,
+              "year_max": 2004,
+              "relative_to_anchor_pct": 0.01,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.5,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "The Intel Corporation",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 4,
+              "year_min": 2022,
+              "year_max": 2022,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 91.67,
+              "ipc_jaccard_pct": 1.01,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "英特爾行動通信有限公司",
+              "match_aliases": [
+                "INTEL MOBILE COMMUNICATIONS GMBH"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 4,
+              "year_min": 2006,
+              "year_max": 2012,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 1.51,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "HEWLETT-PACKARD COMPANY AND INTEL CORPORATION",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 3,
+              "year_min": 1999,
+              "year_max": 2000,
+              "relative_to_anchor_pct": 0.005,
+              "inventor_overlap_pct": 30.0,
+              "ipc_jaccard_pct": 0.5,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "INTEL CORPORATION (a corporation of Delaware)",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 3,
+              "year_min": 2006,
+              "year_max": 2015,
+              "relative_to_anchor_pct": 0.005,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 1.26,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "英特爾奇異關懷創新有限責任公司",
+              "match_aliases": [
+                "INTEL-GE CARE INNOVATIONS LLC"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 3,
+              "year_min": 2014,
+              "year_max": 2014,
+              "relative_to_anchor_pct": 0.005,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.75,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "INTEL MOBILE COMMUNICATION GMBH",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 2,
+              "year_min": 2009,
+              "year_max": 2012,
+              "relative_to_anchor_pct": 0.003,
+              "inventor_overlap_pct": 75.0,
+              "ipc_jaccard_pct": 0.5,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "INTEL, INC.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 2,
+              "year_min": 2010,
+              "year_max": 2010,
+              "relative_to_anchor_pct": 0.003,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.5,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Intel Mobil Communications GmbH",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 2,
+              "year_min": 2013,
+              "year_max": 2015,
+              "relative_to_anchor_pct": 0.003,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.5,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Intel Overseas Funding Corporations",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 2,
+              "year_min": 2026,
+              "year_max": 2026,
+              "relative_to_anchor_pct": 0.003,
+              "inventor_overlap_pct": 33.33,
+              "ipc_jaccard_pct": 0.75,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "INTEL COPROATION",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "unknown",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2015,
+              "year_max": 2015,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.5,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "INTEL MOBILE COMMUNCIATIONS GMBH",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2012,
+              "year_max": 2012,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.25,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "INTEL PATENT GROUP",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2014,
+              "year_max": 2014,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 83.33,
+              "ipc_jaccard_pct": 0.5,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "INTEL TECHNOLOGY INDIA PVT LTD",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2013,
+              "year_max": 2013,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.25,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Intel",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "unknown",
+              "status": "CONFIRMED",
+              "score": 85.0,
+              "application_count": 1,
+              "year_min": 2015,
+              "year_max": 2015,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 50.0,
+              "ipc_jaccard_pct": 0.5,
+              "reasons": [
+                "name_match=1.00",
+                "entity_type_unknown",
+                "exact_core_name",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Intel Corporated",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "unknown",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2023,
+              "year_max": 2023,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.25,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "Intel Corporation Science & Technology Corporation @ UNM",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2003,
+              "year_max": 2003,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.25,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Intel Corporation, California corporation",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2001,
+              "year_max": 2001,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.25,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Intel Corporation, Delaware corporation",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2001,
+              "year_max": 2001,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.25,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Intel Corporation, Intel.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2004,
+              "year_max": 2004,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.75,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Intel Corporation, a Santa Clara California corporation",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2004,
+              "year_max": 2004,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.25,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Intel Corporation, a Santa Clara Corporation",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2003,
+              "year_max": 2003,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.25,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Intel Corproratlon",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "unknown",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2019,
+              "year_max": 2019,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.5,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "Intel Croporation",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "unknown",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2003,
+              "year_max": 2003,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.5,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "Intel Founday IP LLC",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2026,
+              "year_max": 2026,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.25,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Intel Foundry LP LLC",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2026,
+              "year_max": 2026,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.25,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Intel IPCorporation",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "unknown",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2015,
+              "year_max": 2015,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 50.0,
+              "ipc_jaccard_pct": 0.5,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "Intel Network Systems, Inc.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 1997,
+              "year_max": 1997,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.5,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Intel-GE Care InnovationsLLC",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "unknown",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2011,
+              "year_max": 2011,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.25,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "International Business Machines Corporation and Intel Corporation",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2008,
+              "year_max": 2008,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 66.67,
+              "ipc_jaccard_pct": 0.5,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "TOKYO OHKA KOGYO CO., LTD. INTEL CORPORATION",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2004,
+              "year_max": 2004,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.75,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "美商英特爾NDTM美國有限責任公司",
+              "match_aliases": [
+                "INTEL NDTM US LLC"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2021,
+              "year_max": 2021,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.25,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "美國英特爾公司",
+              "match_aliases": [
+                "INTEL CORPORATION"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2016,
+              "year_max": 2016,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.25,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "英特爾股份限公司",
+              "match_aliases": [
+                "INTEL CORPORATION"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2012,
+              "year_max": 2012,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.25,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "英特爾行動通訊有限責任公司",
+              "match_aliases": [
+                "INTEL MOBILE COMMUNICATIONS GMBH"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2013,
+              "year_max": 2013,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.25,
+              "reasons": [
+                "manual_alias"
+              ]
+            }
+          ],
+          "candidate_entities": [
+            {
+              "name": "Urban Intel, Inc.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 8,
+              "year_min": 2020,
+              "year_max": 2026,
+              "relative_to_anchor_pct": 0.013,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 1.76,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "IGD INTEL LLC",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 6,
+              "year_min": 2007,
+              "year_max": 2007,
+              "relative_to_anchor_pct": 0.01,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 1.51,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Beverage Intel, LLC",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 3,
+              "year_min": 2016,
+              "year_max": 2020,
+              "relative_to_anchor_pct": 0.005,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 2.26,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Intel-Based Solutions, LLC",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 3,
+              "year_min": 2013,
+              "year_max": 2015,
+              "relative_to_anchor_pct": 0.005,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.75,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Intel California",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "unknown",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 2,
+              "year_min": 2000,
+              "year_max": 2003,
+              "relative_to_anchor_pct": 0.003,
+              "inventor_overlap_pct": 83.33,
+              "ipc_jaccard_pct": 0.5,
+              "reasons": [
+                "name_match=0.90",
+                "entity_type_unknown",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Intel Plastics Inc.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 2,
+              "year_min": 2015,
+              "year_max": 2018,
+              "relative_to_anchor_pct": 0.003,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.5,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "TRINITY INTEL MEDIA, LLC",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 2,
+              "year_min": 2015,
+              "year_max": 2016,
+              "relative_to_anchor_pct": 0.003,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.75,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "AT&T Delaware Intellectual Property, Inc. (fka BellSouth Intel Prop Corporation)",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2007,
+              "year_max": 2007,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.25,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Flick Intel, LLC.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2010,
+              "year_max": 2010,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.25,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Human Intel Institute",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2025,
+              "year_max": 2025,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.25,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "INTEL 471 INC.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2020,
+              "year_max": 2020,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.5,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "INTEL COMMUNICATIONS GMBH",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2012,
+              "year_max": 2012,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.25,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "INTEL Wrist, LLC",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2020,
+              "year_max": 2020,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.75,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Intel Mission College Boulevard",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "unknown",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2017,
+              "year_max": 2017,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 66.67,
+              "ipc_jaccard_pct": 0.25,
+              "reasons": [
+                "name_match=0.90",
+                "entity_type_unknown",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Intel Plastics Inc., a corporation of Ontario",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2018,
+              "year_max": 2018,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.25,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Intel-Tel, Inc.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2003,
+              "year_max": 2003,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.25,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "LEAD INTEL, INC.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2011,
+              "year_max": 2011,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.5,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Mobilian to Intel",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "unknown",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2005,
+              "year_max": 2005,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 50.0,
+              "ipc_jaccard_pct": 0.75,
+              "reasons": [
+                "name_match=0.90",
+                "entity_type_unknown",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "PANASONIC INTEL LECTUAL PROPERTY MANAGEMENT CO.,LTD.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2014,
+              "year_max": 2014,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.0,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Prime GIL Intel, Inc.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2003,
+              "year_max": 2003,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.25,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "REAL TIME INTEL, LLC",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2019,
+              "year_max": 2019,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.5,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "RFID Associates, Trustee for RFID warning intel signal-grit system CRT Trust",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2014,
+              "year_max": 2014,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.5,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Rawhide Intel Services Inc.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2020,
+              "year_max": 2020,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.5,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "綠腳印國際股份有限公司",
+              "match_aliases": [
+                "GREEN FOOTPRINTS INTEL. LTD. CORP"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2021,
+              "year_max": 2021,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.25,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            }
+          ],
+          "excluded_target_entities": [
+            {
+              "name": "FUNCI. DRINKS INTEL. EM DESEN. DE PRODUTOS LTDA.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "unknown",
+              "status": "EXCLUDED",
+              "score": 46.0,
+              "application_count": 1,
+              "year_min": 2006,
+              "year_max": 2006,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.25,
+              "reasons": [
+                "name_match=0.90",
+                "entity_type_unknown",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Intel Benelux B.V.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "person",
+              "status": "EXCLUDED",
+              "score": 0.0,
+              "application_count": 1,
+              "year_min": 2007,
+              "year_max": 2007,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.5,
+              "reasons": [
+                "natural_person_pattern"
+              ]
+            },
+            {
+              "name": "Intel Sampling AS",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "unknown",
+              "status": "EXCLUDED",
+              "score": 46.0,
+              "application_count": 1,
+              "year_min": 2000,
+              "year_max": 2000,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.5,
+              "reasons": [
+                "name_match=0.90",
+                "entity_type_unknown",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Wattpic Energia Intel.ligent, S.I.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "person",
+              "status": "EXCLUDED",
+              "score": 0.0,
+              "application_count": 1,
+              "year_min": 2007,
+              "year_max": 2007,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.5,
+              "reasons": [
+                "natural_person_pattern"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "company_entity_resolution",
+      "status": "PASS",
+      "message": "企業實體辨識：CONFIRMED 62、CANDIDATE 24、目標字樣排除實體 4",
+      "metrics": {
+        "anchor": "Intel Corporation",
+        "anchor_application_count": 59982,
+        "confirmed_entities": [
+          {
+            "name": "Intel Corporation",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 59982,
+            "year_min": 1969,
+            "year_max": 2026,
+            "relative_to_anchor_pct": 100.0,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 100.0,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "英特爾公司",
+            "match_aliases": [
+              "INTEL CORPORATION"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 3406,
+            "year_min": 1998,
+            "year_max": 2017,
+            "relative_to_anchor_pct": 5.678,
+            "inventor_overlap_pct": 0.02,
+            "ipc_jaccard_pct": 34.92,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "英特爾股份有限公司",
+            "match_aliases": [
+              "INTEL CORPORATION"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 3264,
+            "year_min": 2001,
+            "year_max": 2017,
+            "relative_to_anchor_pct": 5.442,
+            "inventor_overlap_pct": 0.07,
+            "ipc_jaccard_pct": 33.83,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "Intel IP Corporation",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 96.0,
+            "application_count": 2786,
+            "year_min": 2012,
+            "year_max": 2023,
+            "relative_to_anchor_pct": 4.645,
+            "inventor_overlap_pct": 62.15,
+            "ipc_jaccard_pct": 23.5,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=2%_of_anchor",
+              "inventor_overlap>=25%",
+              "ipc_overlap>=20%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "美商英特爾股份有限公司",
+            "match_aliases": [
+              "INTEL CORPORATION"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 989,
+            "year_min": 2012,
+            "year_max": 2025,
+            "relative_to_anchor_pct": 1.649,
+            "inventor_overlap_pct": 0.06,
+            "ipc_jaccard_pct": 17.34,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "美商英特爾公司",
+            "match_aliases": [
+              "INTEL CORPORATION"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 554,
+            "year_min": 2010,
+            "year_max": 2026,
+            "relative_to_anchor_pct": 0.924,
+            "inventor_overlap_pct": 2.51,
+            "ipc_jaccard_pct": 19.8,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "Intel Mobile Communications GmbH",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 88.0,
+            "application_count": 301,
+            "year_min": 2003,
+            "year_max": 2017,
+            "relative_to_anchor_pct": 0.502,
+            "inventor_overlap_pct": 36.0,
+            "ipc_jaccard_pct": 10.28,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=0.5%_of_anchor",
+              "inventor_overlap>=25%",
+              "ipc_overlap>=5%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "英特爾智財公司",
+            "match_aliases": [
+              "INTEL IP CORPORATION"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 240,
+            "year_min": 2014,
+            "year_max": 2017,
+            "relative_to_anchor_pct": 0.4,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 6.53,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "英特爾IP公司",
+            "match_aliases": [
+              "INTEL IP CORPORATION"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 206,
+            "year_min": 2014,
+            "year_max": 2017,
+            "relative_to_anchor_pct": 0.343,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 5.03,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "Intel Deutschland GmbH",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 83.0,
+            "application_count": 117,
+            "year_min": 2012,
+            "year_max": 2022,
+            "relative_to_anchor_pct": 0.195,
+            "inventor_overlap_pct": 41.01,
+            "ipc_jaccard_pct": 8.54,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=0.1%_of_anchor",
+              "inventor_overlap>=25%",
+              "ipc_overlap>=5%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Intel Products IP LLC",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 83.0,
+            "application_count": 113,
+            "year_min": 2021,
+            "year_max": 2026,
+            "relative_to_anchor_pct": 0.188,
+            "inventor_overlap_pct": 93.16,
+            "ipc_jaccard_pct": 6.78,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=0.1%_of_anchor",
+              "inventor_overlap>=25%",
+              "ipc_overlap>=5%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Intel NDTM US LLC",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 81.0,
+            "application_count": 103,
+            "year_min": 2019,
+            "year_max": 2026,
+            "relative_to_anchor_pct": 0.172,
+            "inventor_overlap_pct": 77.01,
+            "ipc_jaccard_pct": 2.26,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=0.1%_of_anchor",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Intel Foundry IP LLC",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 44,
+            "year_min": 2021,
+            "year_max": 2026,
+            "relative_to_anchor_pct": 0.073,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 2.76,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Intel Corporation (a Delaware corporation)",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 78.0,
+            "application_count": 37,
+            "year_min": 2000,
+            "year_max": 2008,
+            "relative_to_anchor_pct": 0.062,
+            "inventor_overlap_pct": 93.24,
+            "ipc_jaccard_pct": 7.29,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "ipc_overlap>=5%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Intel-GE Care Innovations LLC",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 78.0,
+            "application_count": 36,
+            "year_min": 2005,
+            "year_max": 2014,
+            "relative_to_anchor_pct": 0.06,
+            "inventor_overlap_pct": 58.7,
+            "ipc_jaccard_pct": 5.53,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "ipc_overlap>=5%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "美商英特爾IP公司",
+            "match_aliases": [
+              "INTEL IP CORPORATION"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 26,
+            "year_min": 2014,
+            "year_max": 2019,
+            "relative_to_anchor_pct": 0.043,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 3.02,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "美商英特爾智財公司",
+            "match_aliases": [
+              "INTEL IP CORPORATION"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 25,
+            "year_min": 2014,
+            "year_max": 2019,
+            "relative_to_anchor_pct": 0.042,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 3.77,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "英特爾行動通訊公司",
+            "match_aliases": [
+              "INTEL MOBILE COMMUNICATIONS GMBH"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 23,
+            "year_min": 2012,
+            "year_max": 2014,
+            "relative_to_anchor_pct": 0.038,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 3.77,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "英特爾德國公司",
+            "match_aliases": [
+              "INTEL DEUTSCHLAND GMBH"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 19,
+            "year_min": 2012,
+            "year_max": 2014,
+            "relative_to_anchor_pct": 0.032,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 3.77,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "INTEL CORP,US",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 15,
+            "year_min": 1971,
+            "year_max": 1973,
+            "relative_to_anchor_pct": 0.025,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 1.51,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "INTEL MOBILE COMMUNICATIONS TECHNOLOGY GMBH",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 11,
+            "year_min": 2008,
+            "year_max": 2015,
+            "relative_to_anchor_pct": 0.018,
+            "inventor_overlap_pct": 78.57,
+            "ipc_jaccard_pct": 2.26,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "INTEL MOBILE COMMUNICATIONS TECHNOLOGY DRESDEN GMBH",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 10,
+            "year_min": 2011,
+            "year_max": 2011,
+            "relative_to_anchor_pct": 0.017,
+            "inventor_overlap_pct": 30.0,
+            "ipc_jaccard_pct": 1.26,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Intel Corporation, Inc.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 8,
+            "year_min": 1990,
+            "year_max": 2015,
+            "relative_to_anchor_pct": 0.013,
+            "inventor_overlap_pct": 88.89,
+            "ipc_jaccard_pct": 2.26,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Intel Magnetics, Inc.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 8,
+            "year_min": 1978,
+            "year_max": 1982,
+            "relative_to_anchor_pct": 0.013,
+            "inventor_overlap_pct": 77.78,
+            "ipc_jaccard_pct": 2.26,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Intel-NE, Inc.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 8,
+            "year_min": 2006,
+            "year_max": 2014,
+            "relative_to_anchor_pct": 0.013,
+            "inventor_overlap_pct": 30.0,
+            "ipc_jaccard_pct": 0.75,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Intel Corporation and Intel IP Corporation",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 7,
+            "year_min": 2016,
+            "year_max": 2018,
+            "relative_to_anchor_pct": 0.012,
+            "inventor_overlap_pct": 91.43,
+            "ipc_jaccard_pct": 0.75,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Intel Germany GmbH & Co. KG",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 7,
+            "year_min": 2020,
+            "year_max": 2022,
+            "relative_to_anchor_pct": 0.012,
+            "inventor_overlap_pct": 54.55,
+            "ipc_jaccard_pct": 1.26,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Intel Corporation and Analog Devices, Inc.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 6,
+            "year_min": 2000,
+            "year_max": 2004,
+            "relative_to_anchor_pct": 0.01,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.5,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "The Intel Corporation",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 4,
+            "year_min": 2022,
+            "year_max": 2022,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 91.67,
+            "ipc_jaccard_pct": 1.01,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "英特爾行動通信有限公司",
+            "match_aliases": [
+              "INTEL MOBILE COMMUNICATIONS GMBH"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 4,
+            "year_min": 2006,
+            "year_max": 2012,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 1.51,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "HEWLETT-PACKARD COMPANY AND INTEL CORPORATION",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 3,
+            "year_min": 1999,
+            "year_max": 2000,
+            "relative_to_anchor_pct": 0.005,
+            "inventor_overlap_pct": 30.0,
+            "ipc_jaccard_pct": 0.5,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "INTEL CORPORATION (a corporation of Delaware)",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 3,
+            "year_min": 2006,
+            "year_max": 2015,
+            "relative_to_anchor_pct": 0.005,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 1.26,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "英特爾奇異關懷創新有限責任公司",
+            "match_aliases": [
+              "INTEL-GE CARE INNOVATIONS LLC"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 3,
+            "year_min": 2014,
+            "year_max": 2014,
+            "relative_to_anchor_pct": 0.005,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.75,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "INTEL MOBILE COMMUNICATION GMBH",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 2,
+            "year_min": 2009,
+            "year_max": 2012,
+            "relative_to_anchor_pct": 0.003,
+            "inventor_overlap_pct": 75.0,
+            "ipc_jaccard_pct": 0.5,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "INTEL, INC.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 2,
+            "year_min": 2010,
+            "year_max": 2010,
+            "relative_to_anchor_pct": 0.003,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.5,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Intel Mobil Communications GmbH",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 2,
+            "year_min": 2013,
+            "year_max": 2015,
+            "relative_to_anchor_pct": 0.003,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.5,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Intel Overseas Funding Corporations",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 2,
+            "year_min": 2026,
+            "year_max": 2026,
+            "relative_to_anchor_pct": 0.003,
+            "inventor_overlap_pct": 33.33,
+            "ipc_jaccard_pct": 0.75,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "INTEL COPROATION",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "unknown",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2015,
+            "year_max": 2015,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.5,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "INTEL MOBILE COMMUNCIATIONS GMBH",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2012,
+            "year_max": 2012,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.25,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "INTEL PATENT GROUP",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2014,
+            "year_max": 2014,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 83.33,
+            "ipc_jaccard_pct": 0.5,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "INTEL TECHNOLOGY INDIA PVT LTD",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2013,
+            "year_max": 2013,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.25,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Intel",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "unknown",
+            "status": "CONFIRMED",
+            "score": 85.0,
+            "application_count": 1,
+            "year_min": 2015,
+            "year_max": 2015,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 50.0,
+            "ipc_jaccard_pct": 0.5,
+            "reasons": [
+              "name_match=1.00",
+              "entity_type_unknown",
+              "exact_core_name",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Intel Corporated",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "unknown",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2023,
+            "year_max": 2023,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.25,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "Intel Corporation Science & Technology Corporation @ UNM",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2003,
+            "year_max": 2003,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.25,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Intel Corporation, California corporation",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2001,
+            "year_max": 2001,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.25,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Intel Corporation, Delaware corporation",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2001,
+            "year_max": 2001,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.25,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Intel Corporation, Intel.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2004,
+            "year_max": 2004,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.75,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Intel Corporation, a Santa Clara California corporation",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2004,
+            "year_max": 2004,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.25,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Intel Corporation, a Santa Clara Corporation",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2003,
+            "year_max": 2003,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.25,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Intel Corproratlon",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "unknown",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2019,
+            "year_max": 2019,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.5,
+            "reasons": [
+              "manual_alias"
+            ]
+          }
+        ],
+        "candidate_entities": [
+          {
+            "name": "Urban Intel, Inc.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 8,
+            "year_min": 2020,
+            "year_max": 2026,
+            "relative_to_anchor_pct": 0.013,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 1.76,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "IGD INTEL LLC",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 6,
+            "year_min": 2007,
+            "year_max": 2007,
+            "relative_to_anchor_pct": 0.01,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 1.51,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Beverage Intel, LLC",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 3,
+            "year_min": 2016,
+            "year_max": 2020,
+            "relative_to_anchor_pct": 0.005,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 2.26,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Intel-Based Solutions, LLC",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 3,
+            "year_min": 2013,
+            "year_max": 2015,
+            "relative_to_anchor_pct": 0.005,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.75,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Intel California",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "unknown",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 2,
+            "year_min": 2000,
+            "year_max": 2003,
+            "relative_to_anchor_pct": 0.003,
+            "inventor_overlap_pct": 83.33,
+            "ipc_jaccard_pct": 0.5,
+            "reasons": [
+              "name_match=0.90",
+              "entity_type_unknown",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Intel Plastics Inc.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 2,
+            "year_min": 2015,
+            "year_max": 2018,
+            "relative_to_anchor_pct": 0.003,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.5,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "TRINITY INTEL MEDIA, LLC",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 2,
+            "year_min": 2015,
+            "year_max": 2016,
+            "relative_to_anchor_pct": 0.003,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.75,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "AT&T Delaware Intellectual Property, Inc. (fka BellSouth Intel Prop Corporation)",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2007,
+            "year_max": 2007,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.25,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Flick Intel, LLC.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2010,
+            "year_max": 2010,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.25,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Human Intel Institute",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2025,
+            "year_max": 2025,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.25,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "INTEL 471 INC.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2020,
+            "year_max": 2020,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.5,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "INTEL COMMUNICATIONS GMBH",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2012,
+            "year_max": 2012,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.25,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "INTEL Wrist, LLC",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2020,
+            "year_max": 2020,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.75,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Intel Mission College Boulevard",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "unknown",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2017,
+            "year_max": 2017,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 66.67,
+            "ipc_jaccard_pct": 0.25,
+            "reasons": [
+              "name_match=0.90",
+              "entity_type_unknown",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Intel Plastics Inc., a corporation of Ontario",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2018,
+            "year_max": 2018,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.25,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Intel-Tel, Inc.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2003,
+            "year_max": 2003,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.25,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "LEAD INTEL, INC.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2011,
+            "year_max": 2011,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.5,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Mobilian to Intel",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "unknown",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2005,
+            "year_max": 2005,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 50.0,
+            "ipc_jaccard_pct": 0.75,
+            "reasons": [
+              "name_match=0.90",
+              "entity_type_unknown",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "PANASONIC INTEL LECTUAL PROPERTY MANAGEMENT CO.,LTD.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2014,
+            "year_max": 2014,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.0,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Prime GIL Intel, Inc.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2003,
+            "year_max": 2003,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.25,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "REAL TIME INTEL, LLC",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2019,
+            "year_max": 2019,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.5,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "RFID Associates, Trustee for RFID warning intel signal-grit system CRT Trust",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2014,
+            "year_max": 2014,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.5,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Rawhide Intel Services Inc.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2020,
+            "year_max": 2020,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.5,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "綠腳印國際股份有限公司",
+            "match_aliases": [
+              "GREEN FOOTPRINTS INTEL. LTD. CORP"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2021,
+            "year_max": 2021,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.25,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          }
+        ],
+        "excluded_target_entities": [
+          {
+            "name": "FUNCI. DRINKS INTEL. EM DESEN. DE PRODUTOS LTDA.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "unknown",
+            "status": "EXCLUDED",
+            "score": 46.0,
+            "application_count": 1,
+            "year_min": 2006,
+            "year_max": 2006,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.25,
+            "reasons": [
+              "name_match=0.90",
+              "entity_type_unknown",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Intel Benelux B.V.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "person",
+            "status": "EXCLUDED",
+            "score": 0.0,
+            "application_count": 1,
+            "year_min": 2007,
+            "year_max": 2007,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.5,
+            "reasons": [
+              "natural_person_pattern"
+            ]
+          },
+          {
+            "name": "Intel Sampling AS",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "unknown",
+            "status": "EXCLUDED",
+            "score": 46.0,
+            "application_count": 1,
+            "year_min": 2000,
+            "year_max": 2000,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.5,
+            "reasons": [
+              "name_match=0.90",
+              "entity_type_unknown",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Wattpic Energia Intel.ligent, S.I.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "person",
+            "status": "EXCLUDED",
+            "score": 0.0,
+            "application_count": 1,
+            "year_min": 2007,
+            "year_max": 2007,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.5,
+            "reasons": [
+              "natural_person_pattern"
+            ]
+          }
+        ],
+        "candidate_application_count": 41,
+        "unresolved_target_text_application_count": 44,
+        "group_only_application_count": 0,
+        "candidate_share_pct": 0.058,
+        "manual_aliases": [
+          "Intel Corporation",
+          "英特爾公司",
+          "英特爾智財公司",
+          "英特爾IP公司",
+          "美商英特爾IP公司",
+          "美商英特爾智財公司",
+          "英特爾行動通訊公司",
+          "英特爾行動通信有限公司",
+          "英特爾行動通訊有限責任公司",
+          "英特爾德國公司",
+          "英特爾奇異關懷創新有限責任公司",
+          "美商英特爾NDTM美國有限責任公司",
+          "INTEL CORP,US",
+          "INTEL COPROATION",
+          "Intel Corporated",
+          "Intel Corproratlon",
+          "Intel Croporation",
+          "Intel IPCorporation",
+          "INTEL MOBILE COMMUNCIATIONS GMBH",
+          "Intel-GE Care InnovationsLLC"
+        ],
+        "manual_excludes": []
+      }
+    },
+    {
+      "id": "applicant_normalization",
+      "status": "PASS",
+      "message": "正規化後法人實體 122 個（僅 organization）",
+      "metrics": {
+        "entity_count": 122,
+        "alias_group_count": 26,
+        "organization_only": true,
+        "source_entity_count": 439,
+        "organization_entity_count": 122,
+        "excluded_person_entity_count": 305,
+        "excluded_unknown_entity_count": 12,
+        "excluded_samples": [
+          {
+            "name": "Tan, Soo Jin",
+            "entity_type": "person"
+          },
+          {
+            "name": "Zhang, Meng",
+            "entity_type": "person"
+          },
+          {
+            "name": "Chervyakov, Andrey",
+            "entity_type": "person"
+          },
+          {
+            "name": "Huang, Rui",
+            "entity_type": "person"
+          },
+          {
+            "name": "Li, Hua",
+            "entity_type": "person"
+          },
+          {
+            "name": "Bolotin, Ilya",
+            "entity_type": "person"
+          },
+          {
+            "name": "Fraunhofer-Gesellschaft zur Foerderung der angewandten Forschung e.V.",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "Madajczak, Tomasz",
+            "entity_type": "person"
+          },
+          {
+            "name": "SZYMANSKI, Pawel",
+            "entity_type": "person"
+          },
+          {
+            "name": "DIAZ, Raul",
+            "entity_type": "person"
+          },
+          {
+            "name": "Koucheryavy, Yevgeni",
+            "entity_type": "person"
+          },
+          {
+            "name": "Zhiqiang, LI",
+            "entity_type": "person"
+          },
+          {
+            "name": "MIDDLETON, Daniel",
+            "entity_type": "person"
+          },
+          {
+            "name": "HE, Dan",
+            "entity_type": "person"
+          },
+          {
+            "name": "CHEN, Yiqi",
+            "entity_type": "person"
+          }
+        ],
+        "typo_correction_count": 39,
+        "typo_correction_samples": [
+          {
+            "original": "Intel Corportation",
+            "normalized": "Intel Corporation",
+            "corrections": "Corportation->corporation"
+          },
+          {
+            "original": "Intel Corpoation",
+            "normalized": "Intel Corporation",
+            "corrections": "Corpoation->corporation"
+          },
+          {
+            "original": "Intel Overseas Funding Corporations",
+            "normalized": "Intel Overseas Funding Corporation",
+            "corrections": "Corporations->corporation"
+          },
+          {
+            "original": "Intel Corpration",
+            "normalized": "Intel Corporation",
+            "corrections": "Corpration->corporation"
+          },
+          {
+            "original": "Intel IP Corporations",
+            "normalized": "Intel IP Corporation",
+            "corrections": "Corporations->corporation"
+          },
+          {
+            "original": "Intel IP Corportion",
+            "normalized": "Intel IP Corporation",
+            "corrections": "Corportion->corporation"
+          },
+          {
+            "original": "Intel Corporaation",
+            "normalized": "Intel Corporation",
+            "corrections": "Corporaation->corporation"
+          },
+          {
+            "original": "INTEL CORPORTATION",
+            "normalized": "INTEL CORPORATION",
+            "corrections": "CORPORTATION->corporation"
+          },
+          {
+            "original": "Intel Corproration",
+            "normalized": "Intel Corporation",
+            "corrections": "Corproration->corporation"
+          },
+          {
+            "original": "INTEL CORPORATIOON",
+            "normalized": "INTEL CORPORATION",
+            "corrections": "CORPORATIOON->corporation"
+          },
+          {
+            "original": "Intel IP Corpration",
+            "normalized": "Intel IP Corporation",
+            "corrections": "Corpration->corporation"
+          },
+          {
+            "original": "Intel Mobile Communictions GmbH",
+            "normalized": "Intel Mobile Communications GmbH",
+            "corrections": "Communictions->communications"
+          },
+          {
+            "original": "INTEL CORPORATON",
+            "normalized": "INTEL CORPORATION",
+            "corrections": "CORPORATON->corporation"
+          },
+          {
+            "original": "Intel Corporattion",
+            "normalized": "Intel Corporation",
+            "corrections": "Corporattion->corporation"
+          },
+          {
+            "original": "Intel Corportion",
+            "normalized": "Intel Corporation",
+            "corrections": "Corportion->corporation"
+          },
+          {
+            "original": "INTEL Coreporation",
+            "normalized": "INTEL Corporation",
+            "corrections": "Coreporation->corporation"
+          },
+          {
+            "original": "Intel Corporatioon",
+            "normalized": "Intel Corporation",
+            "corrections": "Corporatioon->corporation"
+          },
+          {
+            "original": "Intel Corporationn",
+            "normalized": "Intel Corporation",
+            "corrections": "Corporationn->corporation"
+          },
+          {
+            "original": "Intel Corporatioin",
+            "normalized": "Intel Corporation",
+            "corrections": "Corporatioin->corporation"
+          },
+          {
+            "original": "Intel Corporatio",
+            "normalized": "Intel Corporation",
+            "corrections": "Corporatio->corporation"
+          }
+        ],
+        "company_local_alias_correction_count": 4707,
+        "company_local_alias_correction_samples": [],
+        "stat_refinement": {
+          "english_anchor_merges": [],
+          "bilingual_pair_merges": [
+            {
+              "country": "TW",
+              "original": "英特爾股份有限公司",
+              "normalized": "英特爾公司",
+              "source_application_count": 2956,
+              "evidence": {
+                "english_pair_key": "intel corp",
+                "source_pair_applications": 2939,
+                "target_pair_applications": 2989
+              }
+            },
+            {
+              "country": "TW",
+              "original": "美商英特爾公司",
+              "normalized": "英特爾公司",
+              "source_application_count": 547,
+              "evidence": {
+                "english_pair_key": "intel corp",
+                "source_pair_applications": 547,
+                "target_pair_applications": 2989
+              }
+            },
+            {
+              "country": "TW",
+              "original": "美商英特爾股份有限公司",
+              "normalized": "英特爾公司",
+              "source_application_count": 989,
+              "evidence": {
+                "english_pair_key": "intel corp",
+                "source_pair_applications": 988,
+                "target_pair_applications": 2989
+              }
+            },
+            {
+              "country": "TW",
+              "original": "英特爾IP公司",
+              "normalized": "英特爾智財公司",
+              "source_application_count": 176,
+              "evidence": {
+                "english_pair_key": "intel ip corp",
+                "source_pair_applications": 173,
+                "target_pair_applications": 219
+              }
+            },
+            {
+              "country": "TW",
+              "original": "美商英特爾智財公司",
+              "normalized": "英特爾智財公司",
+              "source_application_count": 19,
+              "evidence": {
+                "english_pair_key": "intel ip corp",
+                "source_pair_applications": 17,
+                "target_pair_applications": 219
+              }
+            },
+            {
+              "country": "TW",
+              "original": "美商英特爾IP公司",
+              "normalized": "英特爾智財公司",
+              "source_application_count": 23,
+              "evidence": {
+                "english_pair_key": "intel ip corp",
+                "source_pair_applications": 23,
+                "target_pair_applications": 219
+              }
+            }
+          ],
+          "retained_candidates": [
+            {
+              "source": "Analog Devices",
+              "candidates": [
+                "Analog Devices, Inc."
+              ],
+              "reason": "missing_organization_marker"
+            },
+            {
+              "source": "Cornell Research Foundation",
+              "candidates": [
+                "Cornell Research Foundation, Inc."
+              ],
+              "reason": "ambiguous_or_insufficient_suffix_anchor"
+            },
+            {
+              "source": "亞拿羅設計公司",
+              "candidates": [
+                "類比裝置股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "類比裝置股份有限公司",
+              "candidates": [
+                "亞拿羅設計公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "英特爾股份限公司",
+              "candidates": [
+                "英特爾公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "美國英特爾公司",
+              "candidates": [
+                "英特爾公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "英特爾行動通訊公司",
+              "candidates": [
+                "英特爾行動通信有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "英特爾行動通信有限公司",
+              "candidates": [
+                "英特爾行動通訊公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            }
+          ],
+          "english_anchor_merge_count": 0,
+          "bilingual_pair_merge_count": 6,
+          "retained_candidate_count": 8,
+          "affected_application_count": 4707,
+          "minimum_pair_applications_per_name": 2
+        },
+        "invalid_legal_fragment_application_count": 0,
+        "invalid_legal_fragment_samples": []
+      }
+    },
+    {
+      "id": "grant_summary",
+      "status": "PASS",
+      "message": "已核准／公告申請案 54,237 件（占專利池 76.21%）",
+      "metrics": {
+        "grant_count": 54237,
+        "grant_share_pct": 76.21,
+        "peak_application_year": 2016,
+        "peak_application_year_count": 4096,
+        "top_country": "US",
+        "top_country_count": 47126,
+        "counting_basis": "application",
+        "trend_basis": "application_year"
+      }
+    },
+    {
+      "id": "priority_normalization",
+      "status": "PASS",
+      "message": "優先權來源解析率 99.55%",
+      "metrics": {
+        "item_count": 113110,
+        "unknown_item_count": 508,
+        "parse_rate_pct": 99.55,
+        "unknown_samples": [
+          "馬來西亞 PI 2011004734 20111003",
+          "馬來西亞 PI2011006164 20111219",
+          "馬來西亞 PI 2010006130 20101222",
+          "馬來西亞 PI 2011006291 20111227",
+          "馬來西亞 PI 2012005686 20121228",
+          "馬來西亞 PI2011006360 20111229",
+          "馬來西亞 PI 2012005687 20121228",
+          "馬來西亞 PI 2011006135 20111216",
+          "馬來西亞 PI 2011004735 20111003",
+          "馬來西亞 PI 2011006342 20111228"
+        ]
+      }
+    },
+    {
+      "id": "classification_match",
+      "status": "PASS",
+      "message": "未指定分類檔；IPC Domain 僅顯示專利清單",
+      "metrics": {
+        "enabled": false
+      }
+    },
+    {
+      "id": "payload_optimization",
+      "status": "PASS",
+      "message": "compact records 71,165 筆；raw_records 已移除",
+      "metrics": {
+        "record_count": 71165,
+        "raw_records_present": false
+      }
+    },
+    {
+      "id": "shared_site_bundle",
+      "status": "PASS",
+      "message": "shared-site 公司資料已新增：data/intel/；輸出 companies.json 已同步",
+      "metrics": {
+        "slug": "intel",
+        "output_root": "C:\\AI專利情報系統_v1\\10_專案資料\\P012_專利情報庫_Intel\\09_輸出檔",
+        "registry_source": "C:\\mywebsite\\company_dashboard\\companies.json",
+        "registry_output": "C:\\AI專利情報系統_v1\\10_專案資料\\P012_專利情報庫_Intel\\09_輸出檔\\companies.json",
+        "registry_action": "added",
+        "registry_company_count": 7,
+        "summary_bytes": 1211850,
+        "records_bytes": 31869669,
+        "classification_bytes": 185
+      }
+    }
+  ],
+  "shared_site": {
+    "output_root": "C:\\AI專利情報系統_v1\\10_專案資料\\P012_專利情報庫_Intel\\09_輸出檔",
+    "slug": "intel",
+    "company_url": "company.html?c=intel",
+    "data_path": "data/intel",
+    "registry_source": "C:\\mywebsite\\company_dashboard\\companies.json",
+    "registry_output": "C:\\AI專利情報系統_v1\\10_專案資料\\P012_專利情報庫_Intel\\09_輸出檔\\companies.json"
+  }
+}
