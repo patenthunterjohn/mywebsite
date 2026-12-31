@@ -1,0 +1,2917 @@
+{
+  "schema_version": "1.0",
+  "generator_version": "patent_html_pipeline_v2.6.8.7",
+  "build_id": "20261231_234158",
+  "company": "AMD",
+  "output_mode": "shared-site",
+  "status": "PASS",
+  "checks": [
+    {
+      "id": "patent_pool",
+      "status": "PASS",
+      "message": "公司專利池 15,144 件",
+      "metrics": {
+        "pool_size": 15144
+      }
+    },
+    {
+      "id": "company_filter",
+      "status": "PASS",
+      "message": "公司過濾後保留 15,144 件申請案",
+      "metrics": {
+        "enabled": true,
+        "company": "AMD",
+        "aliases": [
+          "Advanced Micro Devices, Inc.",
+          "高級微裝置公司",
+          "Advanced Micro Devices",
+          "AMD Design, LLC",
+          "FUJITSU AMD SEMICONDUCTOR LIMITED",
+          "ADVANCED MICRO DEVICES (SHANGHAI) CO., LTD.",
+          "AMD, Inc.",
+          "富士通AMD半導體股份有限公司",
+          "AMD",
+          "ADVANCED MICRO DEVICES CORPORATION",
+          "AMD (SHANGHAI) CO., LTD.",
+          "Spansion LLC, Advanced Micro Devices, Inc.",
+          "美商先進微裝置股份有限公司",
+          "ADVANCED MICRO DEVICES PRODUCTS (CHINA) CO., LTD.",
+          "AMD Products (China) Co., Ltd.",
+          "Advanced Micro Devices, In.",
+          "ADVANCED MICRO DEVICES (AMD)",
+          "ADVANCED MICRO DEVICES INC,US",
+          "AMD CORPORATION",
+          "AMD, Inc. (Advanced Micro Devices)",
+          "Advanced Micro Devices (s) PTE LTD",
+          "Advanced Micro Devices Co., Ltd (Shanghai)",
+          "Advanced Micro Devices PTE Ltd.",
+          "Advanced Micro Devices, I nc.",
+          "Advanced Micro Devices, Inc. and Fujitsu Limited",
+          "Advanced Micro Devices, Inc. and Spansion LLC",
+          "Advanced Micro Devices, Incs.",
+          "Advanced Micro Devices, Ind",
+          "Advanced Micro Devices, Ins.",
+          "Advanced Micro Devices, LLP",
+          "Advanced Micro Devices, Ltd.",
+          "Advanced Micro Devices, Sinc.",
+          "Compaq Computer Corporation and Advanced Micro Devices, Inc.",
+          "FUJITSU LIMITED, ADVANCED MICRO DEVICES, INC.",
+          "SUZHOU TF-AMD SEMICONDUCTOR CO. LTD.",
+          "Uzodinma Okoroanyanwu to Advanced Micro Devices, Inc.",
+          "先進微裝置股份有限公司",
+          "美商高級微裝置公司",
+          "艾得凡微電子儀器有限公司",
+          "超微半導體股份有限公司",
+          "超微新加坡有限公司"
+        ],
+        "raw_row_count": 18431,
+        "kept_row_count": 18392,
+        "excluded_row_count": 39,
+        "raw_application_count": 15176,
+        "kept_application_count": 15144,
+        "excluded_application_count": 32,
+        "excluded_samples": [
+          {
+            "_資料國別": "TW",
+            "申請號": "TW106123970",
+            "公開/公告號": "TW201805223A",
+            "專利名稱": "導引滾輪與包含多個滾輪的輸送裝置;GUIDING ROLLER AND CONVEYING DEVICE COMPRISING SEVERAL ROLLERS",
+            "申請人": "巴柏斯特麥克斯合資公司;BOBST MEX SA",
+            "第一申請人": "巴柏斯特麥克斯合資公司;BOBST MEX SA"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW112146580",
+            "公開/公告號": "TW202523286A",
+            "專利名稱": "立汎黴素（ｒｉｆａｍｙｃｉｎ）的眼用組成物及其用途;RIFAMYCIN OPHTHALMIC COMPOSITION AND USE THEREOF",
+            "申請人": "美商ＡＭＤ醫療責任有限公司;AMD THERAPEUTICS LLC;南韓商ＢＮＣ韓國股份有限公司;BNC KOREA CO., LTD.;日商特一華製藥股份有限公司;TEIKA PHARMACEUTICAL CO., LTD.",
+            "第一申請人": "美商ＡＭＤ醫療責任有限公司;AMD THERAPEUTICS LLC"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US12127341",
+            "公開/公告號": "US20090112852A1",
+            "專利名稱": "USER MANUAL SUPPORTING METHOD AND APPARATUS USING ERROR PATTERN ANALYSIS",
+            "申請人": "Electronics amd Telecommunications Research Institute",
+            "第一申請人": "Electronics amd Telecommunications Research Institute"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US13099615",
+            "公開/公告號": "US20110270631A1",
+            "專利名稱": "REMOTE HEALTHCARE DATA-GATHERING AND VIEWING SYSTEM AND METHOD",
+            "申請人": "AMD Global Telemedicine, Inc.",
+            "第一申請人": "AMD Global Telemedicine, Inc."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US13896907",
+            "公開/公告號": "US20130313473A1",
+            "專利名稱": "CARBON DIOXIDE SORBENTS",
+            "申請人": "ExxonMobil Research amd Engineering Company",
+            "第一申請人": "ExxonMobil Research amd Engineering Company"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US14390848",
+            "公開/公告號": "US20150060642A1",
+            "專利名稱": "PHOTOVOLTAIC SENSOR ARRAYS",
+            "申請人": "BIO AMD HOLDINGS LIMITED",
+            "第一申請人": "BIO AMD HOLDINGS LIMITED"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US14394729",
+            "公開/公告號": "US20150094646A1",
+            "專利名稱": "OXYGEN DISTRIBUTOR",
+            "申請人": "Inotec AMD Limited",
+            "第一申請人": "Inotec AMD Limited"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US14714932",
+            "公開/公告號": "US20150324526A1",
+            "專利名稱": "REMOTE HEALTHCARE DATA-GATHERING AND VIEWING SYSTEM AND METHOD",
+            "申請人": "AMD Global Telemedicine, Inc.",
+            "第一申請人": "AMD Global Telemedicine, Inc."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US14817620",
+            "公開/公告號": "US20170035506A1",
+            "專利名稱": "Laser Diode Package Arrangement with Interchangable Tip",
+            "申請人": "AMD Lasers",
+            "第一申請人": "AMD Lasers"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US14817673",
+            "公開/公告號": "US20170040768A1",
+            "專利名稱": "Multi-Wavelength Laser Diode Package Arrangement",
+            "申請人": "AMD Lasers",
+            "第一申請人": "AMD Lasers"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US15766340",
+            "公開/公告號": "US20180289701A1",
+            "專利名稱": "TREATMENT OF SKIN DISORDERS BY TOPICAL ADMINISTRATION OF VEGF INHIBITORS",
+            "申請人": "AMD THERAPEUTICS LLC",
+            "第一申請人": "AMD THERAPEUTICS LLC"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US16138840",
+            "公開/公告號": "US20190030307A1",
+            "專利名稱": "OXYGEN DISTRIBUTOR",
+            "申請人": "Inotec AMD Limited",
+            "第一申請人": "Inotec AMD Limited"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US16624674",
+            "公開/公告號": "US20200206077A1",
+            "專利名稱": "AUTOLOGOUS STEM CELL THERAPIES FOR TREATMENT OF EYE DISEASE",
+            "申請人": "AMD-OPTI, LLC",
+            "第一申請人": "AMD-OPTI, LLC"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US16912058",
+            "公開/公告號": "US20210145826A1",
+            "專利名稱": "TREATMENT OF SKIN DISORDERS BY TOPICAL ADMINISTRATION OF VEGF INHIBITORS",
+            "申請人": "AMD THERAPEUTICS LLC",
+            "第一申請人": "AMD THERAPEUTICS LLC"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US17280085",
+            "公開/公告號": "US20210338228A1",
+            "專利名稱": "SURGICAL LINE FIXATION DEVICE AND METHODS OF USE THEREOF",
+            "申請人": "The Board of Supervisors of Louisiana State Universityand Agricultual amd Mechanical Colleg",
+            "第一申請人": "The Board of Supervisors of Louisiana State Universityand Agricultual amd Mechanical Colleg"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US17295834",
+            "公開/公告號": "US20220014749A1",
+            "專利名稱": "IMAGE ENCODING/DECODING METHOD AND APPARATUS, AND RECORDING MEDIUM STORING BITSTREAM",
+            "申請人": "Electronics amd Telecommunications Research Institute;CHIPS&MEDIA, INC",
+            "第一申請人": "Electronics amd Telecommunications Research Institute"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US17674648",
+            "公開/公告號": "US20220249470A1",
+            "專利名稱": "TREATMENT OF SKIN DISORDERS BY TOPICAL ADMINISTRATION OF VEGF INHIBITORS",
+            "申請人": "AMD THERAPEUTICS LLC",
+            "第一申請人": "AMD THERAPEUTICS LLC"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US17635388",
+            "公開/公告號": "US20220273579A1",
+            "專利名稱": "ADHESIVE DRUG DELIVERY FILM AND A MICROPARTICLE COMPRISING THEREOF",
+            "申請人": "AMD PHARMA LTD.",
+            "第一申請人": "AMD PHARMA LTD."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US17635390",
+            "公開/公告號": "US20220287981A1",
+            "專利名稱": "ADHESIVE DRUG DELIVERY MICROPARTICLES AND A PRODUCT COMPRISING THEREOF",
+            "申請人": "AMD PHARMA LTD.",
+            "第一申請人": "AMD PHARMA LTD."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US18267715",
+            "公開/公告號": "US20240058329A1",
+            "專利名稱": "OPHTHALMIC COMPOSITION OF RIFAMYCIN, AND USE THEREOF",
+            "申請人": "BNC KOREA CO., LTD.;TEIKA PHARMACEUTICAL CO., LTD.;AMD THERAPEUTICS LLC",
+            "第一申請人": "BNC KOREA CO., LTD."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US18276464",
+            "公開/公告號": "US20240115509A1",
+            "專利名稱": "A PROBIOTIC GRANULE HAVING A UNIFIED STABILIZING COATING AND A METHOD FOR THE PRODUCTION THEREOF",
+            "申請人": "AMD PHARMA LTD",
+            "第一申請人": "AMD PHARMA LTD"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US18507906",
+            "公開/公告號": "US20240156830A1",
+            "專利名稱": "OPHTHALMIC COMPOSITIONS OF RIFAMYCINS AND USES THEREOF",
+            "申請人": "AMD THERAPEUTICS LLC",
+            "第一申請人": "AMD THERAPEUTICS LLC"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US18691888",
+            "公開/公告號": "US20240359230A1",
+            "專利名稱": "METHOD FOR MANUFACTURNING A BUNK FOR A VEHICLE",
+            "申請人": "AMD Plastics, LLC",
+            "第一申請人": "AMD Plastics, LLC"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US18966037",
+            "公開/公告號": "US20250120943A1",
+            "專利名稱": "RIFAMYCIN OPHTHALMIC COMPOSITION AND USE THEREOF",
+            "申請人": "AMD THERAPEUTICS LLC;BNC KOREA, INC.;TEIKA PHARMACEUTICAL CO., LTD.",
+            "第一申請人": "AMD THERAPEUTICS LLC"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US19240928",
+            "公開/公告號": "US20250312839A1",
+            "專利名稱": "METHOD FOR MANUFACTURING A BUNK FOR A VEHICLE",
+            "申請人": "AMD Plastics, LLC",
+            "第一申請人": "AMD Plastics, LLC"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US09069886",
+            "公開/公告號": "US06132724A",
+            "專利名稱": "Allelic polygene diagnosis of reward deficiency syndrome and treatment",
+            "申請人": "City of Hope National Medical Center;The University of Texas System AMD Board of Regents",
+            "第一申請人": "City of Hope National Medical Center"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US09348847",
+            "公開/公告號": "US06542171B1",
+            "專利名稱": "Scheme for graphical user interface using polygonal-shaped slider",
+            "申請人": "Nippon Telegraph amd Telephone Corporation",
+            "第一申請人": "Nippon Telegraph amd Telephone Corporation"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US17098272",
+            "公開/公告號": "US11850213B2",
+            "專利名稱": "Ophthalmic compositions of rifamycins and uses thereof",
+            "申請人": "AMD THERAPEUTICS LLC",
+            "第一申請人": "AMD THERAPEUTICS LLC"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US19190309218",
+            "公開/公告號": "US1330303A",
+            "專利名稱": "Automobile-rack",
+            "申請人": "UNIVERSAL PAINT REMOVER AMD MOTOR CLEANING COMPANY",
+            "第一申請人": "UNIVERSAL PAINT REMOVER AMD MOTOR CLEANING COMPANY"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US06556074",
+            "公開/公告號": "US04531691A",
+            "專利名稱": "Method and means for protecting an aircraft against disturbances of electrostatic origin",
+            "申請人": "Office National d'Etudes et de Recherche Aerospatiales (ONERA);Avions Marcel Dassault - Breguet Aviation (AMD-BA)",
+            "第一申請人": "Office National d'Etudes et de Recherche Aerospatiales (ONERA)"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US07535498",
+            "公開/公告號": "US05086274A",
+            "專利名稱": "Variable frequency magnetic field device employing multiple antennae for measuring the surface impedance of a material",
+            "申請人": "Office National d'Etudes et de Recherches Aerospatiales;Avions Marcel Dassault-Breguet Aviation (AMD/BA)",
+            "第一申請人": "Office National d'Etudes et de Recherches Aerospatiales"
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US08763321",
+            "公開/公告號": "US05946296A",
+            "專利名稱": "Rare probability connection call registration method for asynchronous transfer mode switching system",
+            "申請人": "Electronics amd Telecommunications Research Institute;Korea Telecommunication Authority",
+            "第一申請人": "Electronics amd Telecommunications Research Institute"
+          }
+        ],
+        "entity_resolution": {
+          "enabled": true,
+          "company": "AMD",
+          "target_names": [
+            "AMD",
+            "Advanced Micro Devices, Inc.",
+            "高級微裝置公司",
+            "AMD Design, LLC",
+            "超微新加坡有限公司",
+            "Advanced Micro Devices (Singapore) Pte Ltd.",
+            "Advanced Micro Devices, In.",
+            "Advanced Micro Devices, I nc.",
+            "Advanced Micro Devices, Incs.",
+            "Advanced Micro Devices, Ind",
+            "Advanced Micro Devices, Ins.",
+            "Advanced Micro Devices, Sinc.",
+            "ADVANCED MICRO DEVICES (AMD)",
+            "ADVANCED MICRO DEVICES INC,US",
+            "Advanced Micro Devices (s) PTE LTD"
+          ],
+          "anchor": "Advanced Micro Devices, Inc.",
+          "anchor_application_count": 14018,
+          "confirmed_entity_count": 41,
+          "candidate_entity_count": 11,
+          "excluded_target_entity_count": 5,
+          "group_only_application_count": 0,
+          "candidate_application_count": 18,
+          "unresolved_target_text_application_count": 31,
+          "manual_aliases": [
+            "Advanced Micro Devices, Inc.",
+            "高級微裝置公司",
+            "AMD Design, LLC",
+            "超微新加坡有限公司",
+            "Advanced Micro Devices (Singapore) Pte Ltd.",
+            "Advanced Micro Devices, In.",
+            "Advanced Micro Devices, I nc.",
+            "Advanced Micro Devices, Incs.",
+            "Advanced Micro Devices, Ind",
+            "Advanced Micro Devices, Ins.",
+            "Advanced Micro Devices, Sinc.",
+            "ADVANCED MICRO DEVICES (AMD)",
+            "ADVANCED MICRO DEVICES INC,US",
+            "Advanced Micro Devices (s) PTE LTD"
+          ],
+          "manual_excludes": [
+            "美商AMD醫療責任有限公司",
+            "AMD THERAPEUTICS LLC"
+          ],
+          "confirmed_entities": [
+            {
+              "name": "Advanced Micro Devices, Inc.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 14018,
+              "year_min": 1973,
+              "year_max": 2026,
+              "relative_to_anchor_pct": 100.0,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 100.0,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "高級微裝置公司",
+              "match_aliases": [
+                "ADVANCED MICRO DEVICES, INC",
+                "ADVANCED MICRO DEVICES, INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 680,
+              "year_min": 1999,
+              "year_max": 2017,
+              "relative_to_anchor_pct": 4.851,
+              "inventor_overlap_pct": 0.27,
+              "ipc_jaccard_pct": 21.15,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "Advanced Micro Devices",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "unknown",
+              "status": "CONFIRMED",
+              "score": 105.0,
+              "application_count": 336,
+              "year_min": 1986,
+              "year_max": 2016,
+              "relative_to_anchor_pct": 2.397,
+              "inventor_overlap_pct": 82.45,
+              "ipc_jaccard_pct": 22.91,
+              "reasons": [
+                "name_match=1.00",
+                "entity_type_unknown",
+                "exact_core_name",
+                "frequency>=2%_of_anchor",
+                "inventor_overlap>=25%",
+                "ipc_overlap>=20%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "AMD Design, LLC",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 44,
+              "year_min": 2022,
+              "year_max": 2026,
+              "relative_to_anchor_pct": 0.314,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 9.13,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "FUJITSU AMD SEMICONDUCTOR LIMITED",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 81.0,
+              "application_count": 16,
+              "year_min": 1997,
+              "year_max": 2007,
+              "relative_to_anchor_pct": 0.114,
+              "inventor_overlap_pct": 72.5,
+              "ipc_jaccard_pct": 1.32,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=0.1%_of_anchor",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "ADVANCED MICRO DEVICES (SHANGHAI) CO., LTD.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 12,
+              "year_min": 2014,
+              "year_max": 2022,
+              "relative_to_anchor_pct": 0.086,
+              "inventor_overlap_pct": 70.83,
+              "ipc_jaccard_pct": 3.54,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "AMD, Inc.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 8,
+              "year_min": 1996,
+              "year_max": 2005,
+              "relative_to_anchor_pct": 0.057,
+              "inventor_overlap_pct": 47.83,
+              "ipc_jaccard_pct": 1.33,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "富士通AMD半導體股份有限公司",
+              "match_aliases": [
+                "FUJITSU AMD SEMICONDUCTOR LIMITED"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 90.0,
+              "application_count": 6,
+              "year_min": 1999,
+              "year_max": 2003,
+              "relative_to_anchor_pct": 0.043,
+              "inventor_overlap_pct": 7.69,
+              "ipc_jaccard_pct": 1.33,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "inventor_overlap>=2%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "AMD",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "unknown",
+              "status": "CONFIRMED",
+              "score": 85.0,
+              "application_count": 5,
+              "year_min": 1994,
+              "year_max": 2009,
+              "relative_to_anchor_pct": 0.036,
+              "inventor_overlap_pct": 75.0,
+              "ipc_jaccard_pct": 2.65,
+              "reasons": [
+                "name_match=1.00",
+                "entity_type_unknown",
+                "exact_core_name",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "ADVANCED MICRO DEVICES CORPORATION",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 95.0,
+              "application_count": 3,
+              "year_min": 2007,
+              "year_max": 2010,
+              "relative_to_anchor_pct": 0.021,
+              "inventor_overlap_pct": 13.33,
+              "ipc_jaccard_pct": 0.44,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "inventor_overlap>=8%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "AMD (SHANGHAI) CO., LTD.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 3,
+              "year_min": 2010,
+              "year_max": 2019,
+              "relative_to_anchor_pct": 0.021,
+              "inventor_overlap_pct": 88.89,
+              "ipc_jaccard_pct": 2.21,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Spansion LLC, Advanced Micro Devices, Inc.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 3,
+              "year_min": 2004,
+              "year_max": 2007,
+              "relative_to_anchor_pct": 0.021,
+              "inventor_overlap_pct": 75.0,
+              "ipc_jaccard_pct": 1.33,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "美商先進微裝置股份有限公司",
+              "match_aliases": [
+                "ADVANCED MICRO DEVICES, INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 3,
+              "year_min": 2024,
+              "year_max": 2025,
+              "relative_to_anchor_pct": 0.021,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.44,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "ADVANCED MICRO DEVICES PRODUCTS (CHINA) CO., LTD.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 2,
+              "year_min": 2014,
+              "year_max": 2021,
+              "relative_to_anchor_pct": 0.014,
+              "inventor_overlap_pct": 50.0,
+              "ipc_jaccard_pct": 0.88,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "AMD Products (China) Co., Ltd.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 2,
+              "year_min": 2014,
+              "year_max": 2015,
+              "relative_to_anchor_pct": 0.014,
+              "inventor_overlap_pct": 25.0,
+              "ipc_jaccard_pct": 0.44,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Advanced Micro Devices, In.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "person",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 2,
+              "year_min": 2001,
+              "year_max": 2002,
+              "relative_to_anchor_pct": 0.014,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.88,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "ADVANCED MICRO DEVICES (AMD)",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "unknown",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2005,
+              "year_max": 2005,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.44,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "ADVANCED MICRO DEVICES INC,US",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 1973,
+              "year_max": 1973,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.44,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "AMD CORPORATION",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2008,
+              "year_max": 2008,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.44,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "AMD, Inc. (Advanced Micro Devices)",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 1999,
+              "year_max": 1999,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.44,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Advanced Micro Devices (s) PTE LTD",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2002,
+              "year_max": 2002,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.44,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "Advanced Micro Devices Co., Ltd (Shanghai)",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2014,
+              "year_max": 2014,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 50.0,
+              "ipc_jaccard_pct": 0.44,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Advanced Micro Devices PTE Ltd.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 95.0,
+              "application_count": 1,
+              "year_min": 2002,
+              "year_max": 2002,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 16.67,
+              "ipc_jaccard_pct": 0.88,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "inventor_overlap>=8%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Advanced Micro Devices, I nc.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "person",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 1997,
+              "year_max": 1997,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 3.1,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "Advanced Micro Devices, Inc. and Fujitsu Limited",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2001,
+              "year_max": 2001,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.44,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Advanced Micro Devices, Inc. and Spansion LLC",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2006,
+              "year_max": 2006,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.44,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Advanced Micro Devices, Incs.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "person",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 1997,
+              "year_max": 1997,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.44,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "Advanced Micro Devices, Ind",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "person",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 1997,
+              "year_max": 1997,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 1.77,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "Advanced Micro Devices, Ins.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "person",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2000,
+              "year_max": 2000,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.44,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "Advanced Micro Devices, LLP",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2003,
+              "year_max": 2003,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.88,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Advanced Micro Devices, Ltd.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2001,
+              "year_max": 2001,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 83.33,
+              "ipc_jaccard_pct": 0.88,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Advanced Micro Devices, Sinc.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "person",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2001,
+              "year_max": 2001,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 2.21,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "Compaq Computer Corporation and Advanced Micro Devices, Inc.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 1996,
+              "year_max": 1996,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.44,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "FUJITSU LIMITED, ADVANCED MICRO DEVICES, INC.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2000,
+              "year_max": 2000,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.44,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "SUZHOU TF-AMD SEMICONDUCTOR CO. LTD.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2020,
+              "year_max": 2020,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 25.0,
+              "ipc_jaccard_pct": 0.88,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Uzodinma Okoroanyanwu to Advanced Micro Devices, Inc.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2001,
+              "year_max": 2001,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.44,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "先進微裝置股份有限公司",
+              "match_aliases": [
+                "ADVANCED MICRO DEVICES, INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2005,
+              "year_max": 2005,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.0,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "美商高級微裝置公司",
+              "match_aliases": [
+                "ADVANCED MICRO DEVICES, INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2017,
+              "year_max": 2017,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.44,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "艾得凡微電子儀器有限公司",
+              "match_aliases": [
+                "ADVANCED MICRO DEVICES, INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2008,
+              "year_max": 2008,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.44,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "超微半導體股份有限公司",
+              "match_aliases": [
+                "ADVANCED MICRO DEVICES, INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2004,
+              "year_max": 2004,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 87.5,
+              "ipc_jaccard_pct": 0.44,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "超微新加坡有限公司",
+              "match_aliases": [
+                "ADVANCED MICRO DEVICES (SINGAPORE) PTE LTD."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2001,
+              "year_max": 2001,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.44,
+              "reasons": [
+                "manual_alias"
+              ]
+            }
+          ],
+          "candidate_entities": [
+            {
+              "name": "AMD PHARMA LTD.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 3,
+              "year_min": 2020,
+              "year_max": 2022,
+              "relative_to_anchor_pct": 0.021,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.44,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Electronics amd Telecommunications Research Institute",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 3,
+              "year_min": 1996,
+              "year_max": 2019,
+              "relative_to_anchor_pct": 0.021,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 1.77,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "AMD Global Telemedicine, Inc.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 2,
+              "year_min": 2011,
+              "year_max": 2015,
+              "relative_to_anchor_pct": 0.014,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.88,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "AMD Plastics, LLC",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 2,
+              "year_min": 2022,
+              "year_max": 2025,
+              "relative_to_anchor_pct": 0.014,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.0,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Inotec AMD Limited",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 2,
+              "year_min": 2013,
+              "year_max": 2018,
+              "relative_to_anchor_pct": 0.014,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.88,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "AMD-OPTI, LLC",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2018,
+              "year_max": 2018,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.44,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "BIO AMD HOLDINGS LIMITED",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2013,
+              "year_max": 2013,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 1.77,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "ExxonMobil Research amd Engineering Company",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2013,
+              "year_max": 2013,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.88,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Nippon Telegraph amd Telephone Corporation",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 1999,
+              "year_max": 1999,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.88,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "The University of Texas System AMD Board of Regents",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 1998,
+              "year_max": 1998,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.44,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "UNIVERSAL PAINT REMOVER AMD MOTOR CLEANING COMPANY",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 56.0,
+              "application_count": 1,
+              "year_min": 1919,
+              "year_max": 1919,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.0,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker"
+              ]
+            }
+          ],
+          "excluded_target_entities": [
+            {
+              "name": "AMD THERAPEUTICS LLC",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "EXCLUDED",
+              "score": 0.0,
+              "application_count": 7,
+              "year_min": 2016,
+              "year_max": 2024,
+              "relative_to_anchor_pct": 0.05,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.44,
+              "reasons": [
+                "manual_exclude"
+              ]
+            },
+            {
+              "name": "AMD Lasers",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "unknown",
+              "status": "EXCLUDED",
+              "score": 46.0,
+              "application_count": 2,
+              "year_min": 2015,
+              "year_max": 2015,
+              "relative_to_anchor_pct": 0.014,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.44,
+              "reasons": [
+                "name_match=0.90",
+                "entity_type_unknown",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Avions Marcel Dassault - Breguet Aviation (AMD-BA)",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "unknown",
+              "status": "EXCLUDED",
+              "score": 46.0,
+              "application_count": 2,
+              "year_min": 1983,
+              "year_max": 1990,
+              "relative_to_anchor_pct": 0.014,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 1.32,
+              "reasons": [
+                "name_match=0.90",
+                "entity_type_unknown",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "The Board of Supervisors of Louisiana State Universityand Agricultual amd Mechanical Colleg",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "unknown",
+              "status": "EXCLUDED",
+              "score": 46.0,
+              "application_count": 1,
+              "year_min": 2019,
+              "year_max": 2019,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.88,
+              "reasons": [
+                "name_match=0.90",
+                "entity_type_unknown",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "美商AMD醫療責任有限公司",
+              "match_aliases": [
+                "AMD THERAPEUTICS LLC"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "EXCLUDED",
+              "score": 0.0,
+              "application_count": 1,
+              "year_min": 2023,
+              "year_max": 2023,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.44,
+              "reasons": [
+                "manual_exclude"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "company_entity_resolution",
+      "status": "PASS",
+      "message": "企業實體辨識：CONFIRMED 41、CANDIDATE 11、目標字樣排除實體 5",
+      "metrics": {
+        "anchor": "Advanced Micro Devices, Inc.",
+        "anchor_application_count": 14018,
+        "confirmed_entities": [
+          {
+            "name": "Advanced Micro Devices, Inc.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 14018,
+            "year_min": 1973,
+            "year_max": 2026,
+            "relative_to_anchor_pct": 100.0,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 100.0,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "高級微裝置公司",
+            "match_aliases": [
+              "ADVANCED MICRO DEVICES, INC",
+              "ADVANCED MICRO DEVICES, INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 680,
+            "year_min": 1999,
+            "year_max": 2017,
+            "relative_to_anchor_pct": 4.851,
+            "inventor_overlap_pct": 0.27,
+            "ipc_jaccard_pct": 21.15,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "Advanced Micro Devices",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "unknown",
+            "status": "CONFIRMED",
+            "score": 105.0,
+            "application_count": 336,
+            "year_min": 1986,
+            "year_max": 2016,
+            "relative_to_anchor_pct": 2.397,
+            "inventor_overlap_pct": 82.45,
+            "ipc_jaccard_pct": 22.91,
+            "reasons": [
+              "name_match=1.00",
+              "entity_type_unknown",
+              "exact_core_name",
+              "frequency>=2%_of_anchor",
+              "inventor_overlap>=25%",
+              "ipc_overlap>=20%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "AMD Design, LLC",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 44,
+            "year_min": 2022,
+            "year_max": 2026,
+            "relative_to_anchor_pct": 0.314,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 9.13,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "FUJITSU AMD SEMICONDUCTOR LIMITED",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 81.0,
+            "application_count": 16,
+            "year_min": 1997,
+            "year_max": 2007,
+            "relative_to_anchor_pct": 0.114,
+            "inventor_overlap_pct": 72.5,
+            "ipc_jaccard_pct": 1.32,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=0.1%_of_anchor",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "ADVANCED MICRO DEVICES (SHANGHAI) CO., LTD.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 12,
+            "year_min": 2014,
+            "year_max": 2022,
+            "relative_to_anchor_pct": 0.086,
+            "inventor_overlap_pct": 70.83,
+            "ipc_jaccard_pct": 3.54,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "AMD, Inc.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 8,
+            "year_min": 1996,
+            "year_max": 2005,
+            "relative_to_anchor_pct": 0.057,
+            "inventor_overlap_pct": 47.83,
+            "ipc_jaccard_pct": 1.33,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "富士通AMD半導體股份有限公司",
+            "match_aliases": [
+              "FUJITSU AMD SEMICONDUCTOR LIMITED"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 90.0,
+            "application_count": 6,
+            "year_min": 1999,
+            "year_max": 2003,
+            "relative_to_anchor_pct": 0.043,
+            "inventor_overlap_pct": 7.69,
+            "ipc_jaccard_pct": 1.33,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "inventor_overlap>=2%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "AMD",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "unknown",
+            "status": "CONFIRMED",
+            "score": 85.0,
+            "application_count": 5,
+            "year_min": 1994,
+            "year_max": 2009,
+            "relative_to_anchor_pct": 0.036,
+            "inventor_overlap_pct": 75.0,
+            "ipc_jaccard_pct": 2.65,
+            "reasons": [
+              "name_match=1.00",
+              "entity_type_unknown",
+              "exact_core_name",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "ADVANCED MICRO DEVICES CORPORATION",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 95.0,
+            "application_count": 3,
+            "year_min": 2007,
+            "year_max": 2010,
+            "relative_to_anchor_pct": 0.021,
+            "inventor_overlap_pct": 13.33,
+            "ipc_jaccard_pct": 0.44,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "inventor_overlap>=8%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "AMD (SHANGHAI) CO., LTD.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 3,
+            "year_min": 2010,
+            "year_max": 2019,
+            "relative_to_anchor_pct": 0.021,
+            "inventor_overlap_pct": 88.89,
+            "ipc_jaccard_pct": 2.21,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Spansion LLC, Advanced Micro Devices, Inc.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 3,
+            "year_min": 2004,
+            "year_max": 2007,
+            "relative_to_anchor_pct": 0.021,
+            "inventor_overlap_pct": 75.0,
+            "ipc_jaccard_pct": 1.33,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "美商先進微裝置股份有限公司",
+            "match_aliases": [
+              "ADVANCED MICRO DEVICES, INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 3,
+            "year_min": 2024,
+            "year_max": 2025,
+            "relative_to_anchor_pct": 0.021,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.44,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "ADVANCED MICRO DEVICES PRODUCTS (CHINA) CO., LTD.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 2,
+            "year_min": 2014,
+            "year_max": 2021,
+            "relative_to_anchor_pct": 0.014,
+            "inventor_overlap_pct": 50.0,
+            "ipc_jaccard_pct": 0.88,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "AMD Products (China) Co., Ltd.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 2,
+            "year_min": 2014,
+            "year_max": 2015,
+            "relative_to_anchor_pct": 0.014,
+            "inventor_overlap_pct": 25.0,
+            "ipc_jaccard_pct": 0.44,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Advanced Micro Devices, In.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "person",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 2,
+            "year_min": 2001,
+            "year_max": 2002,
+            "relative_to_anchor_pct": 0.014,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.88,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "ADVANCED MICRO DEVICES (AMD)",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "unknown",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2005,
+            "year_max": 2005,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.44,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "ADVANCED MICRO DEVICES INC,US",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 1973,
+            "year_max": 1973,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.44,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "AMD CORPORATION",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2008,
+            "year_max": 2008,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.44,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "AMD, Inc. (Advanced Micro Devices)",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 1999,
+            "year_max": 1999,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.44,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Advanced Micro Devices (s) PTE LTD",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2002,
+            "year_max": 2002,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.44,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "Advanced Micro Devices Co., Ltd (Shanghai)",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2014,
+            "year_max": 2014,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 50.0,
+            "ipc_jaccard_pct": 0.44,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Advanced Micro Devices PTE Ltd.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 95.0,
+            "application_count": 1,
+            "year_min": 2002,
+            "year_max": 2002,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 16.67,
+            "ipc_jaccard_pct": 0.88,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "inventor_overlap>=8%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Advanced Micro Devices, I nc.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "person",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 1997,
+            "year_max": 1997,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 3.1,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "Advanced Micro Devices, Inc. and Fujitsu Limited",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2001,
+            "year_max": 2001,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.44,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Advanced Micro Devices, Inc. and Spansion LLC",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2006,
+            "year_max": 2006,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.44,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Advanced Micro Devices, Incs.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "person",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 1997,
+            "year_max": 1997,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.44,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "Advanced Micro Devices, Ind",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "person",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 1997,
+            "year_max": 1997,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 1.77,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "Advanced Micro Devices, Ins.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "person",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2000,
+            "year_max": 2000,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.44,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "Advanced Micro Devices, LLP",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2003,
+            "year_max": 2003,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.88,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Advanced Micro Devices, Ltd.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2001,
+            "year_max": 2001,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 83.33,
+            "ipc_jaccard_pct": 0.88,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Advanced Micro Devices, Sinc.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "person",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2001,
+            "year_max": 2001,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 2.21,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "Compaq Computer Corporation and Advanced Micro Devices, Inc.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 1996,
+            "year_max": 1996,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.44,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "FUJITSU LIMITED, ADVANCED MICRO DEVICES, INC.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2000,
+            "year_max": 2000,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.44,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "SUZHOU TF-AMD SEMICONDUCTOR CO. LTD.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2020,
+            "year_max": 2020,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 25.0,
+            "ipc_jaccard_pct": 0.88,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Uzodinma Okoroanyanwu to Advanced Micro Devices, Inc.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2001,
+            "year_max": 2001,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.44,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "先進微裝置股份有限公司",
+            "match_aliases": [
+              "ADVANCED MICRO DEVICES, INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2005,
+            "year_max": 2005,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.0,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "美商高級微裝置公司",
+            "match_aliases": [
+              "ADVANCED MICRO DEVICES, INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2017,
+            "year_max": 2017,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.44,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "艾得凡微電子儀器有限公司",
+            "match_aliases": [
+              "ADVANCED MICRO DEVICES, INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2008,
+            "year_max": 2008,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.44,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "超微半導體股份有限公司",
+            "match_aliases": [
+              "ADVANCED MICRO DEVICES, INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2004,
+            "year_max": 2004,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 87.5,
+            "ipc_jaccard_pct": 0.44,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "超微新加坡有限公司",
+            "match_aliases": [
+              "ADVANCED MICRO DEVICES (SINGAPORE) PTE LTD."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2001,
+            "year_max": 2001,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.44,
+            "reasons": [
+              "manual_alias"
+            ]
+          }
+        ],
+        "candidate_entities": [
+          {
+            "name": "AMD PHARMA LTD.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 3,
+            "year_min": 2020,
+            "year_max": 2022,
+            "relative_to_anchor_pct": 0.021,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.44,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Electronics amd Telecommunications Research Institute",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 3,
+            "year_min": 1996,
+            "year_max": 2019,
+            "relative_to_anchor_pct": 0.021,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 1.77,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "AMD Global Telemedicine, Inc.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 2,
+            "year_min": 2011,
+            "year_max": 2015,
+            "relative_to_anchor_pct": 0.014,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.88,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "AMD Plastics, LLC",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 2,
+            "year_min": 2022,
+            "year_max": 2025,
+            "relative_to_anchor_pct": 0.014,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.0,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Inotec AMD Limited",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 2,
+            "year_min": 2013,
+            "year_max": 2018,
+            "relative_to_anchor_pct": 0.014,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.88,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "AMD-OPTI, LLC",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2018,
+            "year_max": 2018,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.44,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "BIO AMD HOLDINGS LIMITED",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2013,
+            "year_max": 2013,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 1.77,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "ExxonMobil Research amd Engineering Company",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2013,
+            "year_max": 2013,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.88,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Nippon Telegraph amd Telephone Corporation",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 1999,
+            "year_max": 1999,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.88,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "The University of Texas System AMD Board of Regents",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 1998,
+            "year_max": 1998,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.44,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "UNIVERSAL PAINT REMOVER AMD MOTOR CLEANING COMPANY",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 56.0,
+            "application_count": 1,
+            "year_min": 1919,
+            "year_max": 1919,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.0,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker"
+            ]
+          }
+        ],
+        "excluded_target_entities": [
+          {
+            "name": "AMD THERAPEUTICS LLC",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "EXCLUDED",
+            "score": 0.0,
+            "application_count": 7,
+            "year_min": 2016,
+            "year_max": 2024,
+            "relative_to_anchor_pct": 0.05,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.44,
+            "reasons": [
+              "manual_exclude"
+            ]
+          },
+          {
+            "name": "AMD Lasers",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "unknown",
+            "status": "EXCLUDED",
+            "score": 46.0,
+            "application_count": 2,
+            "year_min": 2015,
+            "year_max": 2015,
+            "relative_to_anchor_pct": 0.014,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.44,
+            "reasons": [
+              "name_match=0.90",
+              "entity_type_unknown",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Avions Marcel Dassault - Breguet Aviation (AMD-BA)",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "unknown",
+            "status": "EXCLUDED",
+            "score": 46.0,
+            "application_count": 2,
+            "year_min": 1983,
+            "year_max": 1990,
+            "relative_to_anchor_pct": 0.014,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 1.32,
+            "reasons": [
+              "name_match=0.90",
+              "entity_type_unknown",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "The Board of Supervisors of Louisiana State Universityand Agricultual amd Mechanical Colleg",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "unknown",
+            "status": "EXCLUDED",
+            "score": 46.0,
+            "application_count": 1,
+            "year_min": 2019,
+            "year_max": 2019,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.88,
+            "reasons": [
+              "name_match=0.90",
+              "entity_type_unknown",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "美商AMD醫療責任有限公司",
+            "match_aliases": [
+              "AMD THERAPEUTICS LLC"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "EXCLUDED",
+            "score": 0.0,
+            "application_count": 1,
+            "year_min": 2023,
+            "year_max": 2023,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.44,
+            "reasons": [
+              "manual_exclude"
+            ]
+          }
+        ],
+        "candidate_application_count": 18,
+        "unresolved_target_text_application_count": 31,
+        "group_only_application_count": 0,
+        "candidate_share_pct": 0.119,
+        "manual_aliases": [
+          "Advanced Micro Devices, Inc.",
+          "高級微裝置公司",
+          "AMD Design, LLC",
+          "超微新加坡有限公司",
+          "Advanced Micro Devices (Singapore) Pte Ltd.",
+          "Advanced Micro Devices, In.",
+          "Advanced Micro Devices, I nc.",
+          "Advanced Micro Devices, Incs.",
+          "Advanced Micro Devices, Ind",
+          "Advanced Micro Devices, Ins.",
+          "Advanced Micro Devices, Sinc.",
+          "ADVANCED MICRO DEVICES (AMD)",
+          "ADVANCED MICRO DEVICES INC,US",
+          "Advanced Micro Devices (s) PTE LTD"
+        ],
+        "manual_excludes": [
+          "美商AMD醫療責任有限公司",
+          "AMD THERAPEUTICS LLC"
+        ]
+      }
+    },
+    {
+      "id": "applicant_normalization",
+      "status": "PASS",
+      "message": "正規化後法人實體 87 個（僅 organization）",
+      "metrics": {
+        "entity_count": 87,
+        "alias_group_count": 23,
+        "organization_only": true,
+        "source_entity_count": 96,
+        "organization_entity_count": 87,
+        "excluded_person_entity_count": 7,
+        "excluded_unknown_entity_count": 4,
+        "excluded_samples": [
+          {
+            "name": "International Business Machines Corproation",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "Xilinx AB",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "Advanced Micro Devices, Incs.",
+            "entity_type": "person"
+          },
+          {
+            "name": "Advanced Micro Devices, I nc.",
+            "entity_type": "person"
+          },
+          {
+            "name": "Advanced Micro Devices, In.",
+            "entity_type": "person"
+          },
+          {
+            "name": "Advanced Micro Devices, Ins.",
+            "entity_type": "person"
+          },
+          {
+            "name": "Advanced Micro Devices, Sinc.",
+            "entity_type": "person"
+          },
+          {
+            "name": "International Business Machines",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "Spansion L.L.C.",
+            "entity_type": "person"
+          },
+          {
+            "name": "Siemens Aktiengesellschaft",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "Advanced Micro Devices, Ind",
+            "entity_type": "person"
+          }
+        ],
+        "typo_correction_count": 0,
+        "typo_correction_samples": [],
+        "company_local_alias_correction_count": 7,
+        "company_local_alias_correction_samples": [],
+        "stat_refinement": {
+          "english_anchor_merges": [],
+          "bilingual_pair_merges": [
+            {
+              "country": "TW",
+              "original": "史班遜股份有限公司",
+              "normalized": "史班遜有限公司",
+              "source_application_count": 5,
+              "evidence": {
+                "english_pair_key": "spansion llc",
+                "source_pair_applications": 4,
+                "target_pair_applications": 7
+              }
+            },
+            {
+              "country": "TW",
+              "original": "東京威力科創股份有限公司",
+              "normalized": "日商東京威力科創股份有限公司",
+              "source_application_count": 2,
+              "evidence": {
+                "english_pair_key": "tokyo electron ltd",
+                "source_pair_applications": 2,
+                "target_pair_applications": 3
+              }
+            }
+          ],
+          "retained_candidates": [
+            {
+              "source": "Advanced Micro Devices",
+              "candidates": [
+                "Advanced Micro Devices Co., Ltd",
+                "ADVANCED MICRO DEVICES CORPORATION",
+                "Advanced Micro Devices, Inc.",
+                "Advanced Micro Devices, LLP",
+                "Advanced Micro Devices, Ltd.",
+                "Advanced Micro Devices PTE Ltd."
+              ],
+              "reason": "ambiguous_or_insufficient_suffix_anchor"
+            },
+            {
+              "source": "AMD",
+              "candidates": [
+                "AMD CORPORATION",
+                "AMD, Inc."
+              ],
+              "reason": "ambiguous_or_insufficient_suffix_anchor"
+            },
+            {
+              "source": "International Business Machines",
+              "candidates": [
+                "INTERNATIONAL BUSINESS MACHINES CORPORATION"
+              ],
+              "reason": "missing_organization_marker"
+            },
+            {
+              "source": "ATI科技ULC公司",
+              "candidates": [
+                "加拿大商ATI科技ULC公司",
+                "資料儲存公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "加拿大商ATI科技ULC公司",
+              "candidates": [
+                "ATI科技ULC公司",
+                "資料儲存公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "資料儲存公司",
+              "candidates": [
+                "ATI科技ULC公司",
+                "加拿大商ATI科技ULC公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "高級微裝置公司",
+              "candidates": [
+                "超微半導體股份有限公司",
+                "先進微裝置股份有限公司",
+                "艾得凡微電子儀器有限公司",
+                "美商高級微裝置公司",
+                "美商先進微裝置股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "超微半導體股份有限公司",
+              "candidates": [
+                "高級微裝置公司",
+                "先進微裝置股份有限公司",
+                "艾得凡微電子儀器有限公司",
+                "美商高級微裝置公司",
+                "美商先進微裝置股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "先進微裝置股份有限公司",
+              "candidates": [
+                "高級微裝置公司",
+                "超微半導體股份有限公司",
+                "艾得凡微電子儀器有限公司",
+                "美商高級微裝置公司",
+                "美商先進微裝置股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "艾得凡微電子儀器有限公司",
+              "candidates": [
+                "高級微裝置公司",
+                "超微半導體股份有限公司",
+                "先進微裝置股份有限公司",
+                "美商高級微裝置公司",
+                "美商先進微裝置股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "美商高級微裝置公司",
+              "candidates": [
+                "高級微裝置公司",
+                "超微半導體股份有限公司",
+                "先進微裝置股份有限公司",
+                "艾得凡微電子儀器有限公司",
+                "美商先進微裝置股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "美商先進微裝置股份有限公司",
+              "candidates": [
+                "高級微裝置公司",
+                "超微半導體股份有限公司",
+                "先進微裝置股份有限公司",
+                "艾得凡微電子儀器有限公司",
+                "美商高級微裝置公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            }
+          ],
+          "english_anchor_merge_count": 0,
+          "bilingual_pair_merge_count": 2,
+          "retained_candidate_count": 12,
+          "affected_application_count": 7,
+          "minimum_pair_applications_per_name": 2
+        },
+        "invalid_legal_fragment_application_count": 0,
+        "invalid_legal_fragment_samples": []
+      }
+    },
+    {
+      "id": "grant_summary",
+      "status": "PASS",
+      "message": "已核准／公告申請案 9,244 件（占專利池 61.04%）",
+      "metrics": {
+        "grant_count": 9244,
+        "grant_share_pct": 61.04,
+        "peak_application_year": 2000,
+        "peak_application_year_count": 1215,
+        "top_country": "US",
+        "top_country_count": 8900,
+        "counting_basis": "application",
+        "trend_basis": "application_year"
+      }
+    },
+    {
+      "id": "priority_normalization",
+      "status": "PASS",
+      "message": "優先權來源解析率 99.93%",
+      "metrics": {
+        "item_count": 19431,
+        "unknown_item_count": 13,
+        "parse_rate_pct": 99.93,
+        "unknown_samples": [
+          "10/200,539 20020722",
+          "10/200,540 20020722",
+          "10/200,543 20020722",
+          "10/200,544 20020722",
+          "RU 2001RU00334 20010813",
+          "RU 2001RU00334 20010813",
+          "RU 2001RU00334 20010813",
+          "RU 2001RU00334 20010813",
+          "RU 2001RU00334 20010813",
+          "RU 2001RU00334 20010813"
+        ]
+      }
+    },
+    {
+      "id": "classification_match",
+      "status": "PASS",
+      "message": "未指定分類檔；IPC Domain 僅顯示專利清單",
+      "metrics": {
+        "enabled": false
+      }
+    },
+    {
+      "id": "payload_optimization",
+      "status": "PASS",
+      "message": "compact records 15,144 筆；raw_records 已移除",
+      "metrics": {
+        "record_count": 15144,
+        "raw_records_present": false
+      }
+    },
+    {
+      "id": "shared_site_bundle",
+      "status": "PASS",
+      "message": "shared-site 公司資料已新增：data/amd/；輸出 companies.json 已同步",
+      "metrics": {
+        "slug": "amd",
+        "output_root": "C:\\AI專利情報系統_v1\\10_專案資料\\P011_專利情報庫_AMD\\09_輸出檔",
+        "registry_source": "C:\\mywebsite\\company_dashboard\\companies.json",
+        "registry_output": "C:\\AI專利情報系統_v1\\10_專案資料\\P011_專利情報庫_AMD\\09_輸出檔\\companies.json",
+        "registry_action": "added",
+        "registry_company_count": 7,
+        "summary_bytes": 742933,
+        "records_bytes": 6527106,
+        "classification_bytes": 183
+      }
+    }
+  ],
+  "shared_site": {
+    "output_root": "C:\\AI專利情報系統_v1\\10_專案資料\\P011_專利情報庫_AMD\\09_輸出檔",
+    "slug": "amd",
+    "company_url": "company.html?c=amd",
+    "data_path": "data/amd",
+    "registry_source": "C:\\mywebsite\\company_dashboard\\companies.json",
+    "registry_output": "C:\\AI專利情報系統_v1\\10_專案資料\\P011_專利情報庫_AMD\\09_輸出檔\\companies.json"
+  }
+}
