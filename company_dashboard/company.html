@@ -252,6 +252,44 @@ body{
 #baseListOverlay,#matrixPatentOverlay{z-index:160}
 @media(max-width:820px){.domain-tree-grid{grid-template-columns:1fr}.domain-quality-grid{grid-template-columns:repeat(2,1fr)}}
 
+/* v2.6.8.7 · 企業情報分析維度增補 */
+.intel-card h5{font-size:15px;line-height:1.5;margin:0 0 6px}
+.intel-card .intel-meta{font-size:12px;color:var(--muted);line-height:1.6;margin:0 0 12px}
+.intel-controls{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin:8px 0 12px}
+.intel-controls label{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--muted);flex-wrap:wrap}
+.intel-controls select{max-width:100%;border:1px solid var(--line);border-radius:9px;background:#fff;padding:7px 9px;font:inherit;color:var(--ink)}
+.intel-choice{border:1px solid var(--line);border-radius:9px;background:#fff;padding:6px 9px;color:var(--ink);font-size:12px;text-align:left;line-height:1.45;cursor:pointer;max-width:100%;overflow-wrap:anywhere}
+.intel-choice[aria-pressed="true"]{border-color:#9bc8b4;background:#edf7f1;font-weight:750}
+.intel-choice:focus-visible,.intel-cell:focus-visible,.intel-rank-row:focus-visible{outline:2px solid #18865f;outline-offset:2px}
+.intel-swatch{display:inline-block;width:10px;height:10px;border-radius:3px;vertical-align:baseline;margin-right:5px}
+.intel-choice[aria-pressed="false"] .intel-swatch{opacity:.35}
+.intel-plot-scroll{overflow-x:auto;max-width:100%;overscroll-behavior-x:contain}
+.intel-plot{display:block;min-width:640px;width:100%;height:auto;background:#fff}
+.intel-heat-wrap{overflow:auto;max-width:100%;overscroll-behavior-x:contain}
+.intel-heat{border-collapse:separate;border-spacing:4px;width:max-content;min-width:100%;font-size:12px}
+.intel-heat th{text-align:center;color:var(--muted);white-space:nowrap;padding:6px}
+.intel-heat th:first-child{text-align:left;position:sticky;left:0;z-index:2;background:#fff;min-width:160px;max-width:260px;white-space:normal;overflow-wrap:anywhere;color:var(--ink)}
+.intel-heat th:first-child small{display:block;color:var(--muted);font-weight:400;margin-top:4px}
+.intel-heat td{padding:0;min-width:68px}
+.intel-cell{display:block;width:100%;min-height:38px;border:0;border-radius:6px;padding:7px 5px;font:inherit;font-weight:750;cursor:pointer;text-align:center}
+.intel-cell:disabled{cursor:default}
+.intel-rank-scroll{max-width:100%;overflow-x:auto}
+.intel-rank-grid{display:grid;grid-template-columns:minmax(240px,1fr) minmax(90px,0.52fr) minmax(240px,1fr);min-width:650px;gap:6px;align-items:start}
+.intel-rank-side{display:grid;grid-template-rows:36px repeat(var(--rank-n),62px);gap:0}
+.intel-rank-heading{font-size:12px;font-weight:800;padding:5px;color:var(--muted)}
+.intel-rank-row{display:grid;grid-template-columns:22px 1fr auto;align-items:center;gap:6px;text-align:left;padding:4px 6px;background:#fff;border:0;border-bottom:1px solid #e8eeea;min-width:0;cursor:pointer;font:inherit;color:var(--ink);height:62px;line-height:1.3}
+.intel-rank-row:hover{background:var(--green-pale)}
+.intel-rank-row b{font-size:13px}
+.intel-rank-row small{display:block;font-size:11px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}
+.intel-rank-row .rank-value{text-align:right;white-space:nowrap}
+.intel-rank-row .rank-name{min-width:0}
+.intel-rank-svg{display:block;width:100%;height:auto;margin-top:36px}
+.intel-rank-delta{font-size:11px;font-weight:750;display:block;margin-top:3px}
+.intel-rank-delta.up{color:#08754e}.intel-rank-delta.down{color:#a4502f}.intel-rank-delta.same{color:#68786f}
+.intel-legend{display:flex;flex-wrap:wrap;gap:12px;font-size:11px;color:var(--muted);margin:8px 0}
+.intel-legend i{display:inline-block;width:11px;height:3px;vertical-align:middle;margin-right:4px}
+@media(max-width:640px){.intel-card{padding:10px}.intel-controls{gap:5px}.intel-choice{font-size:11px}.intel-heat th:first-child{min-width:140px;max-width:180px}.intel-rank-grid{min-width:620px}}
+
 </style>
 </head>
 <body>
@@ -1040,13 +1078,175 @@ function applicantCountries(){
   const keys=Object.keys(B.applicantByCountry||{}).filter(k=>(B.applicantByCountry[k]||[]).length);
   return keys.sort((a,b)=>{const ia=preferred.indexOf(a),ib=preferred.indexOf(b);return (ia<0?999:ia)-(ib<0?999:ib)||a.localeCompare(b)});
 }
+/* ===== 企業情報分析維度：以 records.json 的 Python 正規化欄位建立國別安全的交叉統計 ===== */
+const intelPalette=['#0e775b','#bd5c35','#286cb5','#8257aa','#bc882a','#228d91','#8a6170','#587644','#9b6627','#50657c'];
+const intelCache=new Map();
+let intelCases=null;
+const intelSplit=v=>[...new Set(String(v??'').split(/[;；]/).map(x=>x.trim()).filter(Boolean))];
+const intelYear=v=>{const y=Number(String(v??'').replace(/\D/g,'').slice(0,4));return y>=1800&&y<=2200?y:null;};
+const intelScopeLabel=c=>c==='ALL'?'全部':c;
+function intelPrepare(){
+  if(intelCases)return intelCases;
+  const byApp=new Map();
+  B.rows.forEach(r=>{
+    const country=String(r['_資料國別']??'').trim();
+    const app=String(r['申請號']??'').trim();
+    if(!country||!app)return;
+    const key=JSON.stringify([country,app]),nameField=Object.prototype.hasOwnProperty.call(r,'_申請法人正規化'),ipcField=Object.prototype.hasOwnProperty.call(r,'_IPC3');
+    let item=byApp.get(key);
+    if(!item){item={country,app,year:intelYear(r['申請日']),pubYear:intelYear(r['公開/公告日']),names:new Set(),ipc:new Set(),nameField,ipcField,record:r};byApp.set(key,item);}
+    if(item.year===null)item.year=intelYear(r['申請日']);
+    item.pubYear=Math.max(item.pubYear||0,intelYear(r['公開/公告日'])||0)||null;
+    item.nameField=item.nameField||nameField;item.ipcField=item.ipcField||ipcField;
+    for(const name of intelSplit(r['_申請法人正規化']))item.names.add(name);
+    for(const code of intelSplit(r['_IPC3'])){const c=code.toUpperCase();if(/^[A-HY][0-9]{2}[A-Z]$/.test(c))item.ipc.add(c);}
+  });
+  intelCases=[...byApp.values()];return intelCases;
+}
+function intelScope(country){
+  if(intelCache.has(country))return intelCache.get(country);
+  const cases=intelPrepare().filter(r=>country==='ALL'||r.country===country);
+  const apps=new Map(),ipc=new Map(),yearCounts=new Map(),lastPub=cases.reduce((m,r)=>Math.max(m,r.pubYear||0),0);
+  let nameFields=0,ipcFields=0;
+  for(const r of cases){
+    if(r.nameField)nameFields++;if(r.ipcField)ipcFields++;
+    if(r.year)yearCounts.set(r.year,(yearCounts.get(r.year)||0)+1);
+    for(const c of r.ipc)ipc.set(c,(ipc.get(c)||0)+1);
+    for(const name of r.names){
+      const key=JSON.stringify([r.country,name]);
+      if(!apps.has(key))apps.set(key,{key,country:r.country,name,count:0,years:new Map(),ipc:new Map()});
+      const a=apps.get(key);a.count++;
+      if(r.year)a.years.set(r.year,(a.years.get(r.year)||0)+1);
+      for(const c of r.ipc)a.ipc.set(c,(a.ipc.get(c)||0)+1);
+    }
+  }
+  const rank=(a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]);
+  const appList=[...apps.values()].sort((a,b)=>b.count-a.count||a.country.localeCompare(b.country)||a.name.localeCompare(b.name,'zh-Hant'));
+  const years=[...yearCounts.keys()].sort((a,b)=>a-b);
+  const result={country,cases,appList,ipcRank:[...ipc.entries()].sort(rank),years,yearCounts,lastPub,nameFields,ipcFields};
+  intelCache.set(country,result);return result;
+}
+function intelAppLabel(a,country){return country==='ALL'?a.country+'｜'+a.name:a.name}
+function intelIpcTitle(code){const a=ipc3Item(code);const t=B.ipc3Titles?.[code]||{};return a?ipc3Title(a):(t.title_zh||t.title||t.title_en||'')}
+function intelOpen(title,items){openBaseList(title,items.map(r=>r.record),'圖表延伸查看')}
+function intelNum(n){return Number(n||0).toLocaleString('zh-TW')}
+function intelWarn(msg){return '<div class="empty">'+esc(msg)+'</div>'}
+function intelAppPanels(country){
+  return '<div class="base-visual-subcard intel-card" id="intelApplicantYears" data-scope="'+esc(country)+'"></div><div class="base-visual-subcard intel-card" id="intelApplicantIpc" data-scope="'+esc(country)+'"></div>';
+}
+function intelLinePlot(scope,selected){
+  const active=scope.appList.slice(0,10).filter(a=>selected.has(a.key));
+  const years=scope.years;
+  if(!active.length)return intelWarn('請至少選擇一個申請法人。');
+  if(!years.length)return intelWarn('目前沒有可用的申請年度。');
+  const min=years[0],max=years[years.length-1],xs=Array.from({length:max-min+1},(_,i)=>min+i);
+  const W=950,H=305,left=64,right=24,top=20,bottom=48,pw=W-left-right,ph=H-top-bottom;
+  const peak=Math.max(1,...active.flatMap(a=>xs.map(y=>a.years.get(y)||0)));
+  const raw=peak/4,base=Math.pow(10,Math.floor(Math.log10(raw))),step=Math.max(1,[1,2,2.5,5,10].map(x=>x*base).find(x=>x>=raw)||10*base);
+  const ymax=Math.ceil(peak/step)*step;
+  const X=y=>left+(max===min?pw/2:(y-min)/(max-min)*pw),Y=n=>top+ph-(n/ymax)*ph;
+  let grid='';
+  for(let v=0;v<=ymax+step*.001;v+=step){grid+=`<line x1="${left}" y1="${Y(v)}" x2="${W-right}" y2="${Y(v)}" stroke="#dfe8e2"/><text x="${left-8}" y="${Y(v)+4}" text-anchor="end" fill="#6e8075" font-size="12">${intelNum(v)}</text>`;}
+  const jump=Math.max(1,Math.ceil((max-min)/8)),ticks=xs.filter(y=>(y-min)%jump===0&&max-y>=jump*.55);
+  if(!ticks.includes(max))ticks.push(max);
+  ticks.forEach(y=>grid+=`<text x="${X(y)}" y="${H-19}" text-anchor="middle" font-size="12" fill="#6e8075">${y}</text>`);
+  let lines='';
+  active.forEach(a=>{
+    const i=scope.appList.findIndex(x=>x.key===a.key),color=intelPalette[i%intelPalette.length];
+    lines+=`<polyline points="${xs.map(y=>X(y)+','+Y(a.years.get(y)||0)).join(' ')}" fill="none" stroke="${color}" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>`;
+    xs.forEach(y=>{const n=a.years.get(y)||0;if(!n)return;lines+=`<circle cx="${X(y)}" cy="${Y(n)}" r="3.2" fill="${color}" stroke="#fff" stroke-width="1" tabindex="0" role="button" data-intel-point="${i}" data-year="${y}" style="cursor:pointer"><title>${esc(intelAppLabel(a,scope.country))}｜${y} 年：${intelNum(n)} 件</title></circle>`;});
+  });
+  return `<div class="intel-plot-scroll"><svg class="intel-plot" viewBox="0 0 ${W} ${H}" role="img" aria-label="主要申請法人年度申請件數"><text x="8" y="13" font-size="11" fill="#6e8075">件數</text>${grid}${lines}</svg></div>`;
+}
+function intelRenderAppYears(el,country){
+  const scope=intelScope(country);
+  if(!scope.cases.length||scope.nameFields!==scope.cases.length||!scope.appList.length){el.innerHTML='<h5>主要申請法人年度變化</h5>'+intelWarn('現有 records.json 未完整提供正規化法人資料，暫不產生此圖。');return;}
+  const selected=new Set(scope.appList.slice(0,3).map(x=>x.key)),top=scope.appList.slice(0,10);
+  el.innerHTML=`<h5>主要申請法人年度變化</h5><p class="intel-meta">${esc(intelScopeLabel(country))}｜依申請年度統計。可選擇最多前 10 個法人名稱比較；同一案件、同一法人名稱僅計一次。</p><div class="intel-controls" data-intel-line-controls></div><div data-intel-line-body></div><p class="network-note">法人名稱及國別保持獨立。圖中點選非零年度可查看對應專利；近期申請可能尚未公開，不能直接視為研發量下降。</p>`;
+  const controls=el.querySelector('[data-intel-line-controls]'),plot=el.querySelector('[data-intel-line-body]');
+  function draw(){
+    controls.innerHTML=top.map((a,i)=>`<button type="button" class="intel-choice" data-intel-select="${i}" aria-pressed="${selected.has(a.key)}"><span class="intel-swatch" style="background:${intelPalette[i]}"></span>${esc(intelAppLabel(a,country))}</button>`).join('');
+    plot.innerHTML=intelLinePlot(scope,selected);
+    controls.querySelectorAll('[data-intel-select]').forEach(btn=>btn.onclick=()=>{const a=top[Number(btn.dataset.intelSelect)];selected.has(a.key)?selected.delete(a.key):selected.add(a.key);draw();});
+    plot.querySelectorAll('[data-intel-point]').forEach(p=>{const go=()=>{const a=top[Number(p.dataset.intelPoint)],y=Number(p.dataset.year);intelOpen(`${intelAppLabel(a,country)}｜${y} 年申請專利`,scope.cases.filter(r=>r.country===a.country&&r.year===y&&r.names.has(a.name)));};p.onclick=go;p.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go();}};});
+  }
+  draw();
+}
+function intelRenderHeat(el,country){
+  const scope=intelScope(country);
+  if(!scope.cases.length||scope.nameFields!==scope.cases.length||scope.ipcFields!==scope.cases.length||!scope.appList.length||!scope.ipcRank.length){el.innerHTML='<h5>主要法人 × 主要 IPC 次類</h5>'+intelWarn('現有 records.json 未完整提供正規化法人或 IPC 次類欄位，暫不產生此圖。');return;}
+  const apps=scope.appList.slice(0,10),codes=scope.ipcRank.slice(0,10).map(x=>x[0]);let mode='count';
+  const mx=Math.max(1,...apps.flatMap(a=>codes.map(c=>a.ipc.get(c)||0)));
+  el.innerHTML=`<h5>主要法人 × 主要 IPC 次類</h5><p class="intel-meta">${esc(intelScopeLabel(country))}｜前 10 個法人名稱 × 前 10 個 IPC 次類。點選非零儲存格可查看對應專利。</p><div class="intel-controls"><button type="button" data-heat-mode="count" class="intel-choice" aria-pressed="true">件數</button><button type="button" data-heat-mode="share" class="intel-choice" aria-pressed="false">法人內占比</button></div><div class="intel-heat-wrap" data-intel-heat></div><p class="network-note" data-intel-heat-note></p>`;
+  function draw(){
+    el.querySelectorAll('[data-heat-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.heatMode===mode)));
+    const head='<thead><tr><th scope="col">申請法人／涉及專利</th>'+codes.map(c=>`<th scope="col" title="${esc(intelIpcTitle(c))}">${esc(c)}</th>`).join('')+'</tr></thead>';
+    const body=apps.map((a,i)=>`<tr><th scope="row">${esc(intelAppLabel(a,country))}<small>${intelNum(a.count)} 件</small></th>`+codes.map((c,j)=>{
+      const n=a.ipc.get(c)||0,share=a.count?n/a.count*100:0,z=mode==='count'?Math.sqrt(n/mx):share/100,alpha=n ? .13+.76*z : 0;
+      const value=mode==='count'?intelNum(n):share.toFixed(1)+'%';
+      return `<td><button type="button" class="intel-cell" ${n?'':'disabled'} data-heat-app="${i}" data-heat-ipc="${j}" title="${esc(intelAppLabel(a,country)+'｜'+c+'｜'+intelNum(n)+' 件｜'+share.toFixed(1)+'%')}" style="background:${n?'rgba(17,117,91,'+alpha.toFixed(3)+')':'#f1f4f2'};color:${alpha>.59?'#fff':'#233b31'}">${value}</button></td>`;
+    }).join('')+'</tr>').join('');
+    el.querySelector('[data-intel-heat]').innerHTML='<table class="intel-heat">'+head+'<tbody>'+body+'</tbody></table>';
+    el.querySelector('[data-intel-heat-note]').textContent=mode==='count'?'顏色表示相對件數，採平方根色階以便辨識較小數量。共同申請或多 IPC 會重疊，儲存格不可直接加總。':'法人內占比＝該法人涉及此 IPC 的不同申請案數 ÷ 該法人全部涉及申請案數。單案可有多個 IPC，占比合計可超過 100%。';
+    el.querySelectorAll('[data-heat-app]:not(:disabled)').forEach(b=>b.onclick=()=>{const a=apps[Number(b.dataset.heatApp)],c=codes[Number(b.dataset.heatIpc)];intelOpen(`${intelAppLabel(a,country)} × ${c} 專利`,scope.cases.filter(r=>r.country===a.country&&r.names.has(a.name)&&r.ipc.has(c)));});
+  }
+  el.querySelectorAll('[data-heat-mode]').forEach(b=>b.onclick=()=>{mode=b.dataset.heatMode;draw();});draw();
+}
+function intelPeriod(scope,preset){
+  if(!scope.years.length)return null;
+  const recent=preset.endsWith('latest'),len=preset.startsWith('5')?5:3,latest=scope.years.at(-1);
+  const end=recent?latest:Math.min(latest,(scope.lastPub||latest)-2);
+  if(end<scope.years[0])return null;
+  return {start:Math.max(scope.years[0],end-len+1),end};
+}
+function intelIpcComparePanel(){return '<div class="base-visual-subcard intel-card" id="intelIpcCompare"></div>'}
+function intelRenderIpcCompare(el){
+  const countries=[...new Set(intelPrepare().map(r=>r.country))];
+  const order=['TW','US','JP','CN','KR','WO'];countries.sort((a,b)=>(order.indexOf(a)<0?99:order.indexOf(a))-(order.indexOf(b)<0?99:order.indexOf(b))||a.localeCompare(b));
+  el.innerHTML=`<h5>IPC 次類：全期與近期排名比較</h5><p class="intel-meta">觀察技術布局在不同申請年度的組合變化。全期與近期分別依涉及申請案數排序。</p><div class="intel-controls"><label>圖表國別 <select data-intel-rank-scope><option value="ALL">全部</option>${countries.map(c=>`<option value="${esc(c)}">${esc(c)}</option>`).join('')}</select></label><label>近期口徑 <select data-intel-period><option value="3complete">近期 3 年（避開最新兩年）</option><option value="5complete">近期 5 年（避開最新兩年）</option><option value="3latest">近期 3 年（含最新申請年）</option><option value="5latest">近期 5 年（含最新申請年）</option></select></label></div><p class="intel-meta" data-intel-rank-meta></p><div data-intel-rank-body></div><p class="network-note">以申請年度為準，IPC 次類在同一申請案只計一次。選擇避開最新兩年時，以資料最新公開／公告年度往前兩年為截止，僅降低公開落後影響，不代表資料已完全收錄；同件數按 IPC 代碼排列。連線僅連接兩側均入前 8 名的 IPC。</p>`;
+  const pick=el.querySelector('[data-intel-rank-scope]'),periodPick=el.querySelector('[data-intel-period]'),body=el.querySelector('[data-intel-rank-body]'),meta=el.querySelector('[data-intel-rank-meta]');
+  function draw(){
+    const country=pick.value,scope=intelScope(country),p=intelPeriod(scope,periodPick.value);
+    meta.textContent='';
+    if(!scope.cases.length||scope.ipcFields!==scope.cases.length||!scope.ipcRank.length){body.innerHTML=intelWarn('現有 records.json 未完整提供 IPC 次類欄位，暫不產生此圖。');return;}
+    if(!p){body.innerHTML=intelWarn('此口徑沒有可用申請年度，請改選含最新申請年度的區間。');return;}
+    const recent=scope.cases.filter(r=>r.year&&r.year>=p.start&&r.year<=p.end),counts=new Map();
+    for(const r of recent)for(const c of r.ipc)counts.set(c,(counts.get(c)||0)+1);
+    const full=scope.ipcRank,recentRank=[...counts.entries()].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])),L=full.slice(0,8),R=recentRank.slice(0,8);
+    meta.textContent=`${intelScopeLabel(country)}｜全期 ${intelNum(scope.cases.length)} 件｜近期 ${p.start}–${p.end} 年 ${intelNum(recent.length)} 件`;
+    if(!R.length){body.innerHTML=intelWarn('選定期間沒有可比較的 IPC 資料，請改選其他區間。');return;}
+    const h=Math.max(L.length,R.length),fullPos=new Map(full.map((x,i)=>[x[0],i+1])),recPos=new Map(recentRank.map((x,i)=>[x[0],i+1])),cellH=62;
+    const codeIndex=(k,arr)=>arr.findIndex(x=>x[0]===k),delta=(k,side)=>{
+      const f=fullPos.get(k),r=recPos.get(k);if(!r)return ['down','近期無命中'];
+      if(side==='full')return r>8?['down','近期第 '+r+' 名']:['same',''];
+      if(f>8)return ['up','全期第 '+f+' 名'];
+      const d=f-r;return d>0?['up','↑ '+d+' 名']:d<0?['down','↓ '+(-d)+' 名']:['same','排名不變'];
+    };
+    const rows=(arr,side,den)=>Array.from({length:h},(_,i)=>{
+      if(!arr[i])return '<div></div>';
+      const [c,n]=arr[i],d=delta(c,side),t=intelIpcTitle(c),share=den?n/den*100:0;
+      return `<button type="button" class="intel-rank-row" data-rank-side="${side}" data-rank-index="${i}" title="${esc(c+' '+t+'｜'+intelNum(n)+' 件｜占 '+share.toFixed(1)+'%')}"><span>${i+1}</span><span class="rank-name"><b>${esc(c)}</b><small>${esc(t)}</small></span><span class="rank-value"><b>${intelNum(n)}</b><small>${share.toFixed(1)}%</small>${d[1]?`<span class="intel-rank-delta ${d[0]}">${esc(d[1])}</span>`:''}</span></button>`;
+    }).join('');
+    let lines='';
+    L.forEach(([c],i)=>{const j=codeIndex(c,R);if(j<0)return;const color=i>j?'#118663':i<j?'#b9724b':'#a6b3ad',y1=cellH*(i+.5),y2=cellH*(j+.5);lines+=`<line x1="6" y1="${y1}" x2="114" y2="${y2}" stroke="${color}" stroke-width="2.4" vector-effect="non-scaling-stroke"/><circle cx="6" cy="${y1}" r="3" fill="${color}"/><circle cx="114" cy="${y2}" r="3" fill="${color}"/>`;});
+    body.innerHTML=`<div class="intel-legend"><span><i style="background:#118663"></i>排名上升</span><span><i style="background:#b9724b"></i>排名下降</span><span><i style="background:#a6b3ad"></i>排名不變</span></div><div class="intel-rank-scroll"><div class="intel-rank-grid" style="--rank-n:${h}"><div class="intel-rank-side"><div class="intel-rank-heading">全期排名／件數</div>${rows(L,'full',scope.cases.length)}</div><svg class="intel-rank-svg" viewBox="0 0 120 ${h*cellH}" preserveAspectRatio="none" style="height:${h*cellH}px" role="img" aria-label="同一 IPC 次類的全期和近期排名變化">${lines}</svg><div class="intel-rank-side"><div class="intel-rank-heading">近期排名／件數</div>${rows(R,'recent',recent.length)}</div></div></div>`;
+    body.querySelectorAll('[data-rank-side]').forEach(b=>b.onclick=()=>{const isRecent=b.dataset.rankSide==='recent',c=(isRecent?R:L)[Number(b.dataset.rankIndex)][0];intelOpen(`${intelScopeLabel(country)}｜${c}｜${isRecent?p.start+'–'+p.end+' 年':'全期'}專利`,(isRecent?recent:scope.cases).filter(r=>r.ipc.has(c)));});
+  }
+  pick.onchange=draw;periodPick.onchange=draw;draw();
+}
+function initIntelPanels(root){
+  const y=root.querySelector('#intelApplicantYears'),h=root.querySelector('#intelApplicantIpc'),i=root.querySelector('#intelIpcCompare');
+  if(y)intelRenderAppYears(y,y.dataset.scope);if(h)intelRenderHeat(h,h.dataset.scope);if(i)intelRenderIpcCompare(i);
+}
+
 function applicantRulesFor(){
   return [
     ['統計主體','法人統計採「資料國別 × 該國本地語言名稱」；TW/CN 以中文、US 以英文、JP 以日文、KR 以韓文為主。'],
     ['其他語言名稱','同一筆資料附帶的其他語言名稱只供公司歸屬辨識，不進申請法人排行、共同申請網路或年度矩陣。'],
     ['跨國別處理','「全部」模式不把不同國別的中文／英文／日文名稱硬合併為單一全球法律實體，因此此處稱為「申請法人名稱數」。'],
     ['同國別正規化','同一國別、同一語言內會統一標點、大小寫、常見法人尾碼、倒裝、括號縮寫、地址污染及高可信拼字錯誤；已人工確認的特定名稱變體可定向合併。'],
-    ['共同申請','合作網路只在同一申請案同時出現兩個以上正規化法人時建立連線。']
+    ['共同申請','合作網路只在同一申請案同時出現兩個以上正規化法人時建立連線。'],
+    ['年度與技術矩陣','以 records.json 已正規化的資料國別、法人及 IPC 次類欄位，依申請號去重；同案涉及多個法人與 IPC 時，可同時命中各儲存格。法人內占比以該法人涉及的申請案數為分母。']
   ];
 }
 function applicantNodeFor(country='ALL',rules=applicantRulesFor()){
@@ -1061,7 +1261,7 @@ function applicantNodeFor(country='ALL',rules=applicantRulesFor()){
   const controls=countries.length>1?`<span class="applicant-country-label">資料國別</span>${['ALL',...countries].map(c=>`<button class="applicant-country-btn ${c===country?'active':''}" data-applicant-country="${esc(c)}">${c==='ALL'?'全部':esc(c)}</button>`).join('')}`:'';
   const note=all
     ? `<div class="note-block"><b>統計口徑：</b>「全部」模式保留各國別的本地語言法人名稱，不進行跨國語言硬合併；例如 TW 的中文名稱與 US 的英文名稱會分開顯示，國別標籤用來避免誤認為重複資料。</div>`
-    : `<div class="note-block"><b>${esc(country)} 模式：</b>\u53ea統計 ${esc(country)} 專利中的本地語言申請法人名稱與共同申請關係。</div>`;
+    : `<div class="note-block"><b>${esc(country)} 模式：</b>只統計 ${esc(country)} 專利中的本地語言申請法人名稱與共同申請關係。</div>`;
   return {
     title:'申請法人',
     question:all?'這批專利由哪些法人名稱提出申請？是否存在共同申請合作關係？':`${country} 專利由哪些法人名稱提出申請？是否存在共同申請合作關係？`,
@@ -1071,7 +1271,7 @@ function applicantNodeFor(country='ALL',rules=applicantRulesFor()){
     children:details.map(x=>[x.name,bfmt(x.patent_count),'涉及專利',{kind:'applicant',value:x.name,country:x.country||country,title:`${x.name}${x.country?` [${x.country}]`:''} 的專利`},all?(x.country||''):'']),
     chartTitle:all?'主要申請法人名稱（依國別分列）與共同申請合作網路':`${country} 主要申請法人與共同申請合作網路`,
     chart:barChart(details.slice(0,10).map(x=>[all&&x.country?`${x.name} [${x.country}]`:x.name,x.patent_count]),'專利件數'),
-    visualHtml:()=>applicantNetworkHtml(collab,all),
+    visualHtml:()=>intelAppPanels(country)+applicantNetworkHtml(collab,all),
     recordsLabel:'統計方式',
     rules
   };
@@ -1118,6 +1318,7 @@ function baseNodes(){
     ['近 5 年成長','最近 5 年合計相對於緊接之前 5 年合計；若前 5 年為 0，顯示「—」。'],
     ['高峰年度','該 IPC3 年度申請件數最高的年度；若並列最高，取較新的年度。'],
     ['技術名稱',`IPC 三階技術名稱由 Python 隨統計資料輸出；目前版本 ${B.ipc3TitleVersion}，來源標示為 ${B.ipc3TitleSource}。`],
+    ['全期／近期比較','使用 records.json 已由 Python 正規化的 _IPC3 欄位及申請年度；不重新推測分類。近期可切換口徑，預設以資料最晚公開／公告年度往前兩年為截止，比較三個申請年度。占比以各期間全部申請案數為分母。'],
     ['Domain 入口','點選任一 IPC3 會先進入該 IPC 的專利清單；只有載入對應分類 Excel 時，才出現「技術×功效分析」頁籤。']
   ];
   const priorityRules=[
@@ -1133,7 +1334,7 @@ function baseNodes(){
     inventors:{title:'發明人',question:'這批專利涉及多少位不同發明人？主要發明人的活躍年度如何？',metrics:[['不重複發明人數',bfmt(B.inventor_count)],['專利件數',bfmt(B.pool)],['主要用途','觀察研發參與者'],['平均每件發明人數',bfmt(B.inventorMean)]],children:B.topInventors.slice(0,12).map(x=>[x.name,bfmt(x.patent_count),'參與專利',{kind:'inventor',value:x.name,title:`${x.name} 的專利`}]),chartTitle:'主要發明人與活躍年度',chart:barChart(B.topInventors.slice(0,10).map(x=>[x.name,x.patent_count]),'專利件數'),visualHtml:()=>inventorMatrixHtml(B.inventorYearMatrix),recordsLabel:'統計方式',rules:inventorRules},
     applicants:applicantNodeFor('ALL',applicantRules),
     citations:{title:'引用專利數',question:'GPSS 原始資料中的「引用專利數」在這批專利中如何分布？',metrics:[['引用專利數中位數',bfmt(B.citation_median)],['引用專利數平均值',bfmt(B.citation_mean)],['中間 50% 範圍',`${bfmt(B.citation_q1)} ～ ${bfmt(B.citation_q3)}`],['引用資料覆蓋率',pct(B.citation_coverage)]],summaryNoteHtml:`<div class="note-block"><b>資料說明：</b>本頁「引用專利數」取自經濟部智慧財產局全球專利檢索系統（Global Patent Search System, GPSS）原始資料欄位。GPSS 為智慧財產局建置的免費專利檢索平台，收錄逾 1.6 億筆國內外專利資料。不同資料庫因資料來源、收錄範圍及更新時間不同，引用數值可能有所差異；本站不另行推定引用方向。</div><div class="note-block"><b>如何解讀：</b>中位數是排序後位於中央的數值，較不易受少數極高值影響；平均值是全部案件的算術平均；「中間 50% 範圍」即 Q1～Q3，表示中間一半案件落在此區間。</div>`,children:[['引用最多',`${bfmt(B.citation_max)} 件`,'查看最高引用案件',{kind:'citation_eq',value:B.citation_max,title:'引用專利數最多的案件'}],['高引用案件',`≥ ${bfmt(B.citation_q3)} 件`,'以 Q3 為門檻',{kind:'citation_gte',value:B.citation_q3,title:'高引用案件'}],['有引用資料',bfmt(B.citation_nonempty),'查看有引用資訊的專利',{kind:'citation_has_data',value:true,title:'有引用資料的專利'}]],chartTitle:'引用專利數分布',chart:barChart(citationBuckets(),'專利件數'),recordsLabel:'統計方式',rules:citationRules},
-    ipc3:{title:'IPC 技術領域',question:'企業主要布局在哪些三階 IPC 技術領域？這些領域近年如何變化？',metrics:[['技術領域數',bfmt(B.ipc3Count)],['主要領域',B.ipc3Ranking[0]?ipc3Display(B.ipc3Ranking[0]):'—'],['主要領域占比',B.ipc3Ranking[0]?`${Number(B.ipc3Ranking[0].share_pct||0).toFixed(1)}%`:'—'],['近 5 年成長',B.ipc3Ranking[0]?signedPct(B.ipc3Ranking[0].recent_5y_growth):'—']],children:B.ipc3Ranking.slice(0,12).map(x=>{const title=ipc3Title(x);return [x.ipc3,`${bfmt(x.patent_count)} 件`,`${title?title+'｜':''}占 ${Number(x.share_pct||0).toFixed(1)}%｜近5年 ${bfmt(x.recent_5y_count||0)} 件｜${signedPct(x.recent_5y_growth)}｜${x.peak_year?`${x.peak_year} 年高峰`:'無年度資料'}`,{kind:'ipc3',value:x.ipc3,title:`${ipc3Display(x)} 的專利`,domain_item:x}] }),chartTitle:'主要三階 IPC 年度申請趨勢',chart:ipc3TrendChart(),visualHtml:()=>ipc3LandscapeNote(),recordsLabel:'統計方式',rules:ipc3Rules},
+    ipc3:{title:'IPC 技術領域',question:'企業主要布局在哪些三階 IPC 技術領域？這些領域近年如何變化？',metrics:[['技術領域數',bfmt(B.ipc3Count)],['主要領域',B.ipc3Ranking[0]?ipc3Display(B.ipc3Ranking[0]):'—'],['主要領域占比',B.ipc3Ranking[0]?`${Number(B.ipc3Ranking[0].share_pct||0).toFixed(1)}%`:'—'],['近 5 年成長',B.ipc3Ranking[0]?signedPct(B.ipc3Ranking[0].recent_5y_growth):'—']],children:B.ipc3Ranking.slice(0,12).map(x=>{const title=ipc3Title(x);return [x.ipc3,`${bfmt(x.patent_count)} 件`,`${title?title+'｜':''}占 ${Number(x.share_pct||0).toFixed(1)}%｜近5年 ${bfmt(x.recent_5y_count||0)} 件｜${signedPct(x.recent_5y_growth)}｜${x.peak_year?`${x.peak_year} 年高峰`:'無年度資料'}`,{kind:'ipc3',value:x.ipc3,title:`${ipc3Display(x)} 的專利`,domain_item:x}] }),chartTitle:'主要三階 IPC 年度申請趨勢',chart:ipc3TrendChart(),visualHtml:()=>ipc3LandscapeNote()+intelIpcComparePanel(),recordsLabel:'統計方式',rules:ipc3Rules},
     ipc:{title:'IPC 分類數',question:'每件專利配置多少個不同的完整 IPC 分類？主要完整 IPC 屬於哪些上位技術領域？',metrics:[['單件 IPC 數中位數',bfmt(B.ipc_median)],['單件 IPC 數平均值',bfmt(B.ipc_mean)],['本專利池涵蓋 IPC 分類號',`${bfmt(B.ipc_unique)} 種`],['單件最多 IPC 分類號數',bfmt(B.ipc_max)]],summaryNoteHtml:`<div class="note-block"><b>IPC 是什麼？</b> IPC（International Patent Classification，國際專利分類）是依技術領域建立的階層式專利分類系統；一件專利可以同時具有多個 IPC 分類號。</div><div class="note-block"><b>如何解讀：</b>目前中位數為 ${bfmt(B.ipc_median)}，代表一半案件的完整 IPC 數不高於此值、另一半不低於此值；平均每件約有 ${bfmt(B.ipc_mean)} 個不同完整 IPC。下方「隸屬」只用來提供上位技術領域脈絡，涉及專利件數仍是指該完整 IPC 分類號本身。</div>`,children:B.ipc_top.slice(0,12).map(x=>[x[0],bfmt(x[1]),'涉及專利',{kind:'ipc',value:x[0],title:`IPC ${x[0]} 的專利`},ipcParentLabel(x[0])]),chartTitle:'主要完整 IPC 分類',chart:barChart(B.ipc_top.slice(0,10),'專利件數'),recordsLabel:'統計方式',rules:ipcRules},
     priority:{title:'優先權來源',question:'這批專利的優先權紀錄涉及哪些來源？',metrics:[['來源數',bfmt(Number(G.priority_country_count||B.priority.length))],['主要來源',B.priority[0]?.[0]||'—'],['專利件數',bfmt(B.pool)],['解析率',pct(G.priority_source_parse_rate_pct??100)]],children:B.priority.map(x=>[x[0],bfmt(x[1]),'件專利',{kind:'priority_country',value:x[0],title:`優先權來源：${x[0]}`}]),chartTitle:'優先權來源',chart:donutChart(B.priority),recordsLabel:'統計方式',rules:priorityRules}
   };
@@ -1156,25 +1357,25 @@ function renderBaseCards(){
   document.querySelectorAll('[data-base-node]').forEach(el=>el.onclick=()=>openBaseNode(el.dataset.baseNode));
 }
 let baseChartObj=null;
-function openBaseNode(id,applicantCountry='ALL'){
+function openBaseNode(id,applicantCountry='ALL',activeTab='summary'){
   const n=id==='applicants'?applicantNodeFor(applicantCountry,applicantRulesFor()):BN[id];if(!n)return;
   document.getElementById('baseModalTitle').textContent=n.title;document.getElementById('baseModalQuestion').textContent=n.question;
-  const controls=document.getElementById('baseContextControls');controls.innerHTML=n.contextControlsHtml||'';controls.querySelectorAll('[data-applicant-country]').forEach(b=>b.onclick=()=>openBaseNode('applicants',b.dataset.applicantCountry));
+  const controls=document.getElementById('baseContextControls');controls.innerHTML=n.contextControlsHtml||'';controls.querySelectorAll('[data-applicant-country]').forEach(b=>b.onclick=()=>openBaseNode('applicants',b.dataset.applicantCountry,document.querySelector('.base-tab.active')?.dataset.baseTab||'summary'));
   document.getElementById('baseMetricGrid').innerHTML=(n.metrics||[]).map(x=>`<div class="base-metric"><div class="k">${esc(x[0])}</div><div class="v">${esc(x[1])}</div></div>`).join('');
   document.getElementById('baseSummaryNote').innerHTML=n.summaryNoteHtml||'';
   document.getElementById('baseDrillGrid').innerHTML=(n.children||[]).map((x,i)=>`<div class="base-drill-card" data-drill="${i}"><div class="n">${esc(x[0])}</div>${x[4]?`<div class="s">${esc(x[4])}</div>`:''}<div class="t"><b>${esc(x[1])}</b>｜${esc(x[2])}</div></div>`).join('')||'<div class="empty">目前沒有進階節點。</div>';
   document.querySelectorAll('[data-drill]').forEach(el=>el.onclick=()=>{const x=n.children[Number(el.dataset.drill)],meta=x[3];if(!meta)return;if(meta.kind==='ipc3')openIpc3Domain(meta.value);else openBaseList(meta.title||x[0],filterBaseRecords(meta),'進階探索')});
   document.getElementById('baseChartTitle').textContent=n.chartTitle||'';if(baseChartObj){baseChartObj.destroy();baseChartObj=null}
-  const visual=document.getElementById('baseVisualContent');visual.innerHTML='';
+  const visual=document.getElementById('baseVisualContent');visual.innerHTML='';delete visual.dataset.intelReady;
   if(n.chart&&window.Chart){const wrap=document.createElement('div');wrap.className='base-chart-wrap';wrap.innerHTML='<canvas id="baseChart"></canvas>';visual.appendChild(wrap);baseChartObj=new Chart(wrap.querySelector('canvas'),n.chart)}
   const extra=typeof n.visualHtml==='function'?n.visualHtml():n.visualHtml;if(extra){const box=document.createElement('div');box.innerHTML=extra;while(box.firstChild)visual.appendChild(box.firstChild)}
   if(!visual.children.length)visual.innerHTML='<div class="empty">目前沒有可顯示的圖表資料。</div>';
   const tab=document.getElementById('baseRecordsTab'),title=document.getElementById('baseRecordsTitle');tab.textContent=n.recordsLabel||'相關專利';title.textContent=n.recordsLabel||'相關專利';
   if(n.rules){document.getElementById('baseRecordsTable').innerHTML='<thead><tr><th>項目</th><th>說明</th></tr></thead><tbody>'+n.rules.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join('')+'</tbody>'}
   else{const rs=n.records||[];document.getElementById('baseRecordsTable').innerHTML='<thead><tr><th>申請號</th><th>申請日</th><th>公開/公告號</th><th>專利名稱</th><th>第一申請人</th><th>IPC</th></tr></thead><tbody>'+rs.slice(0,50).map(r=>`<tr><td>${esc(r['申請號'])}</td><td>${esc(r['申請日'])}</td><td>${patentLink(r['公開/公告號'],r['公開/公告日'])}</td><td>${esc(r['專利名稱'])}</td><td>${esc(r['第一申請人'])}</td><td>${esc(r['IPC'])}</td></tr>`).join('')+'</tbody>'}
-  switchBaseTab('summary');document.getElementById('baseNodeOverlay').classList.add('open');
+  switchBaseTab(activeTab);document.getElementById('baseNodeOverlay').classList.add('open');
 }
-function switchBaseTab(name){document.querySelectorAll('.base-tab').forEach(b=>b.classList.toggle('active',b.dataset.baseTab===name));['summary','visual','records'].forEach(x=>document.getElementById('basePanel'+x[0].toUpperCase()+x.slice(1)).classList.toggle('active',x===name))}
+function switchBaseTab(name){document.querySelectorAll('.base-tab').forEach(b=>b.classList.toggle('active',b.dataset.baseTab===name));['summary','visual','records'].forEach(x=>document.getElementById('basePanel'+x[0].toUpperCase()+x.slice(1)).classList.toggle('active',x===name));if(name==='visual'){const v=document.getElementById('baseVisualContent');if(v.dataset.intelReady!=='1'){v.dataset.intelReady='1';initIntelPanels(v);}}}
 document.querySelectorAll('.base-tab').forEach(b=>b.onclick=()=>switchBaseTab(b.dataset.baseTab));
 let currentDomainIpc3='';
 let currentDomainSchemeId='';
