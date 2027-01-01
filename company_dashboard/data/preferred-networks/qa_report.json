@@ -1,0 +1,329 @@
+{
+  "schema_version": "1.0",
+  "generator_version": "patent_html_pipeline_v2.6.8.7",
+  "build_id": "20270101_122021",
+  "company": "Preferred Networks",
+  "output_mode": "shared-site",
+  "status": "PASS",
+  "checks": [
+    {
+      "id": "patent_pool",
+      "status": "PASS",
+      "message": "公司專利池 369 件",
+      "metrics": {
+        "pool_size": 369
+      }
+    },
+    {
+      "id": "company_filter",
+      "status": "PASS",
+      "message": "公司過濾後保留 369 件申請案",
+      "metrics": {
+        "enabled": true,
+        "company": "Preferred Networks",
+        "aliases": [
+          "株式会社Preferred Networks",
+          "日商首選網絡股份有限公司",
+          "NIPPON TELEGR & TELEPH CORP <NTT>株式会社Preferred Networks"
+        ],
+        "raw_row_count": 499,
+        "kept_row_count": 499,
+        "excluded_row_count": 0,
+        "raw_application_count": 369,
+        "kept_application_count": 369,
+        "excluded_application_count": 0,
+        "excluded_samples": [],
+        "entity_resolution": {
+          "enabled": true,
+          "company": "Preferred Networks",
+          "target_names": [
+            "Preferred Networks"
+          ],
+          "anchor": "株式会社Preferred Networks",
+          "anchor_application_count": 363,
+          "confirmed_entity_count": 3,
+          "candidate_entity_count": 0,
+          "excluded_target_entity_count": 0,
+          "group_only_application_count": 0,
+          "candidate_application_count": 0,
+          "unresolved_target_text_application_count": 0,
+          "manual_aliases": [
+            "Preferred Networks"
+          ],
+          "manual_excludes": [],
+          "confirmed_entities": [
+            {
+              "name": "株式会社Preferred Networks",
+              "match_aliases": [
+                "PREFERRED NETWORKS INC"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 123.0,
+              "application_count": 363,
+              "year_min": 2013,
+              "year_max": 2026,
+              "relative_to_anchor_pct": 100.0,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 100.0,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "frequency>=2%_of_anchor",
+                "inventor_overlap>=25%",
+                "ipc_overlap>=50%",
+                "year_overlap_or_adjacent",
+                "primary_anchor"
+              ]
+            },
+            {
+              "name": "日商首選網絡股份有限公司",
+              "match_aliases": [
+                "PREFERRED NETWORKS, INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 97.0,
+              "application_count": 6,
+              "year_min": 2019,
+              "year_max": 2023,
+              "relative_to_anchor_pct": 1.653,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 11.76,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "frequency>=0.5%_of_anchor",
+                "ipc_overlap>=5%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "NIPPON TELEGR & TELEPH CORP <NTT>株式会社Preferred Networks",
+              "match_aliases": [
+                "PREFERRED NETWORKS INC"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 105.0,
+              "application_count": 1,
+              "year_min": 2017,
+              "year_max": 2017,
+              "relative_to_anchor_pct": 0.275,
+              "inventor_overlap_pct": 66.67,
+              "ipc_jaccard_pct": 2.0,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "frequency>=0.1%_of_anchor",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            }
+          ],
+          "candidate_entities": [],
+          "excluded_target_entities": []
+        }
+      }
+    },
+    {
+      "id": "company_entity_resolution",
+      "status": "PASS",
+      "message": "企業實體辨識：CONFIRMED 3、CANDIDATE 0、目標字樣排除實體 0",
+      "metrics": {
+        "anchor": "株式会社Preferred Networks",
+        "anchor_application_count": 363,
+        "confirmed_entities": [
+          {
+            "name": "株式会社Preferred Networks",
+            "match_aliases": [
+              "PREFERRED NETWORKS INC"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 123.0,
+            "application_count": 363,
+            "year_min": 2013,
+            "year_max": 2026,
+            "relative_to_anchor_pct": 100.0,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 100.0,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "frequency>=2%_of_anchor",
+              "inventor_overlap>=25%",
+              "ipc_overlap>=50%",
+              "year_overlap_or_adjacent",
+              "primary_anchor"
+            ]
+          },
+          {
+            "name": "日商首選網絡股份有限公司",
+            "match_aliases": [
+              "PREFERRED NETWORKS, INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 97.0,
+            "application_count": 6,
+            "year_min": 2019,
+            "year_max": 2023,
+            "relative_to_anchor_pct": 1.653,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 11.76,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "frequency>=0.5%_of_anchor",
+              "ipc_overlap>=5%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "NIPPON TELEGR & TELEPH CORP <NTT>株式会社Preferred Networks",
+            "match_aliases": [
+              "PREFERRED NETWORKS INC"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 105.0,
+            "application_count": 1,
+            "year_min": 2017,
+            "year_max": 2017,
+            "relative_to_anchor_pct": 0.275,
+            "inventor_overlap_pct": 66.67,
+            "ipc_jaccard_pct": 2.0,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "frequency>=0.1%_of_anchor",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          }
+        ],
+        "candidate_entities": [],
+        "excluded_target_entities": [],
+        "candidate_application_count": 0,
+        "unresolved_target_text_application_count": 0,
+        "group_only_application_count": 0,
+        "candidate_share_pct": 0.0,
+        "manual_aliases": [
+          "Preferred Networks"
+        ],
+        "manual_excludes": []
+      }
+    },
+    {
+      "id": "applicant_normalization",
+      "status": "PASS",
+      "message": "正規化後法人實體 22 個（僅 organization）",
+      "metrics": {
+        "entity_count": 22,
+        "alias_group_count": 0,
+        "organization_only": true,
+        "source_entity_count": 22,
+        "organization_entity_count": 22,
+        "excluded_person_entity_count": 0,
+        "excluded_unknown_entity_count": 0,
+        "excluded_samples": [],
+        "typo_correction_count": 0,
+        "typo_correction_samples": [],
+        "company_local_alias_correction_count": 0,
+        "company_local_alias_correction_samples": [],
+        "stat_refinement": {
+          "english_anchor_merges": [],
+          "bilingual_pair_merges": [],
+          "retained_candidates": [],
+          "english_anchor_merge_count": 0,
+          "bilingual_pair_merge_count": 0,
+          "retained_candidate_count": 0,
+          "affected_application_count": 0,
+          "minimum_pair_applications_per_name": 2
+        },
+        "invalid_legal_fragment_application_count": 0,
+        "invalid_legal_fragment_samples": []
+      }
+    },
+    {
+      "id": "grant_summary",
+      "status": "PASS",
+      "message": "已核准／公告申請案 158 件（占專利池 42.82%）",
+      "metrics": {
+        "grant_count": 158,
+        "grant_share_pct": 42.82,
+        "peak_application_year": 2017,
+        "peak_application_year_count": 24,
+        "top_country": "JP",
+        "top_country_count": 156,
+        "counting_basis": "application",
+        "trend_basis": "application_year"
+      }
+    },
+    {
+      "id": "priority_normalization",
+      "status": "PASS",
+      "message": "優先權來源解析率 100.00%",
+      "metrics": {
+        "item_count": 426,
+        "unknown_item_count": 0,
+        "parse_rate_pct": 100.0,
+        "unknown_samples": []
+      }
+    },
+    {
+      "id": "classification_match",
+      "status": "PASS",
+      "message": "未指定分類檔；IPC Domain 僅顯示專利清單",
+      "metrics": {
+        "enabled": false
+      }
+    },
+    {
+      "id": "payload_optimization",
+      "status": "PASS",
+      "message": "compact records 369 筆；raw_records 已移除",
+      "metrics": {
+        "record_count": 369,
+        "raw_records_present": false
+      }
+    },
+    {
+      "id": "shared_site_bundle",
+      "status": "PASS",
+      "message": "shared-site 公司資料已新增：data/preferred-networks/；輸出 companies.json 已同步",
+      "metrics": {
+        "slug": "preferred-networks",
+        "output_root": "C:\\AI專利情報系統_v1\\10_專案資料\\P013_專利情報庫_Preferred_Networks\\09_輸出檔",
+        "registry_source": "C:\\mywebsite\\company_dashboard\\companies.json",
+        "registry_output": "C:\\AI專利情報系統_v1\\10_專案資料\\P013_專利情報庫_Preferred_Networks\\09_輸出檔\\companies.json",
+        "registry_action": "added",
+        "registry_company_count": 9,
+        "summary_bytes": 122795,
+        "records_bytes": 205931,
+        "classification_bytes": 198
+      }
+    }
+  ],
+  "shared_site": {
+    "output_root": "C:\\AI專利情報系統_v1\\10_專案資料\\P013_專利情報庫_Preferred_Networks\\09_輸出檔",
+    "slug": "preferred-networks",
+    "company_url": "company.html?c=preferred-networks",
+    "data_path": "data/preferred-networks",
+    "registry_source": "C:\\mywebsite\\company_dashboard\\companies.json",
+    "registry_output": "C:\\AI專利情報系統_v1\\10_專案資料\\P013_專利情報庫_Preferred_Networks\\09_輸出檔\\companies.json"
+  }
+}
