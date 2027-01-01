@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "generator_version": "patent_html_pipeline_v2.6.8.7",
-  "build_id": "20270101_130004",
-  "company": "MediaTek",
+  "build_id": "20270101_131228",
+  "company": "聯發科",
   "output_mode": "shared-site",
   "status": "PASS",
   "checks": [
@@ -20,7 +20,7 @@
       "message": "公司過濾後保留 15,640 件申請案",
       "metrics": {
         "enabled": true,
-        "company": "MediaTek",
+        "company": "聯發科",
         "aliases": [
           "MEDIATEK INC.",
           "聯發科技股份有限公司",
@@ -68,9 +68,9 @@
         ],
         "entity_resolution": {
           "enabled": true,
-          "company": "MediaTek",
+          "company": "聯發科",
           "target_names": [
-            "MediaTek",
+            "聯發科",
             "MediaTek Inc.",
             "聯發科技股份有限公司",
             "聯發科技(合肥)有限公司",
@@ -86,10 +86,10 @@
           "anchor_application_count": 7934,
           "confirmed_entity_count": 27,
           "candidate_entity_count": 3,
-          "excluded_target_entity_count": 0,
+          "excluded_target_entity_count": 1,
           "group_only_application_count": 0,
           "candidate_application_count": 0,
-          "unresolved_target_text_application_count": 0,
+          "unresolved_target_text_application_count": 1,
           "manual_aliases": [
             "MediaTek Inc.",
             "聯發科技股份有限公司",
@@ -719,14 +719,32 @@
               ]
             }
           ],
-          "excluded_target_entities": []
+          "excluded_target_entities": [
+            {
+              "name": "創聯發科技有限公司",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "EXCLUDED",
+              "score": 0.0,
+              "application_count": 1,
+              "year_min": 2016,
+              "year_max": 2016,
+              "relative_to_anchor_pct": 0.013,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.0,
+              "reasons": [
+                "manual_exclude"
+              ]
+            }
+          ]
         }
       }
     },
     {
       "id": "company_entity_resolution",
       "status": "PASS",
-      "message": "企業實體辨識：CONFIRMED 27、CANDIDATE 3、目標字樣排除實體 0",
+      "message": "企業實體辨識：CONFIRMED 27、CANDIDATE 3、目標字樣排除實體 1",
       "metrics": {
         "anchor": "MEDIATEK INC.",
         "anchor_application_count": 7934,
@@ -1343,9 +1361,27 @@
             ]
           }
         ],
-        "excluded_target_entities": [],
+        "excluded_target_entities": [
+          {
+            "name": "創聯發科技有限公司",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "EXCLUDED",
+            "score": 0.0,
+            "application_count": 1,
+            "year_min": 2016,
+            "year_max": 2016,
+            "relative_to_anchor_pct": 0.013,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.0,
+            "reasons": [
+              "manual_exclude"
+            ]
+          }
+        ],
         "candidate_application_count": 0,
-        "unresolved_target_text_application_count": 0,
+        "unresolved_target_text_application_count": 1,
         "group_only_application_count": 0,
         "candidate_share_pct": 0.0,
         "manual_aliases": [
@@ -1713,17 +1749,17 @@
     {
       "id": "shared_site_bundle",
       "status": "PASS",
-      "message": "shared-site 公司資料已新增：data/mediatek/；輸出 companies.json 已同步",
+      "message": "shared-site 公司資料已更新：data/mediatek/；輸出 companies.json 已同步",
       "metrics": {
         "slug": "mediatek",
         "output_root": "C:\\AI專利情報系統_v1\\10_專案資料\\P014_專利情報庫_聯發科\\09_輸出檔",
         "registry_source": "C:\\mywebsite\\company_dashboard\\companies.json",
         "registry_output": "C:\\AI專利情報系統_v1\\10_專案資料\\P014_專利情報庫_聯發科\\09_輸出檔\\companies.json",
-        "registry_action": "added",
+        "registry_action": "updated",
         "registry_company_count": 10,
-        "summary_bytes": 355076,
-        "records_bytes": 6803521,
-        "classification_bytes": 188
+        "summary_bytes": 355391,
+        "records_bytes": 6803522,
+        "classification_bytes": 189
       }
     }
   ],
