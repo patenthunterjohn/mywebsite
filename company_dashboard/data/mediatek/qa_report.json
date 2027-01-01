@@ -1,0 +1,1738 @@
+{
+  "schema_version": "1.0",
+  "generator_version": "patent_html_pipeline_v2.6.8.7",
+  "build_id": "20270101_130004",
+  "company": "MediaTek",
+  "output_mode": "shared-site",
+  "status": "PASS",
+  "checks": [
+    {
+      "id": "patent_pool",
+      "status": "PASS",
+      "message": "公司專利池 15,640 件",
+      "metrics": {
+        "pool_size": 15640
+      }
+    },
+    {
+      "id": "company_filter",
+      "status": "PASS",
+      "message": "公司過濾後保留 15,640 件申請案",
+      "metrics": {
+        "enabled": true,
+        "company": "MediaTek",
+        "aliases": [
+          "MEDIATEK INC.",
+          "聯發科技股份有限公司",
+          "MediaTek Singapore Pte. Ltd.",
+          "新加坡商聯發科技(新加坡)私人有限公司",
+          "聯發科技(新加坡)私人有限公司",
+          "聯發科技(合肥)有限公司",
+          "Mediatek USA Inc.",
+          "聯發科技(美國)股份有限公司",
+          "MEDIATEK (Beijing) INC.",
+          "MediaTek",
+          "Mediatek, LLC",
+          "MEDIATEK SWEDEN AB",
+          "竺發科技股份有限公司",
+          "MEDIATEK INDIA TECHNOLOGY PVT. LTD.",
+          "MEDIATEK SINGAPORE, LTD.",
+          "MEDIATEK (Heifei) INC.",
+          "MEDIATEK (SHENZHEN) INC.",
+          "MEDIATEK INC and National Taiwan University",
+          "MEDIATEK SINGAPORE PTD. LTD.",
+          "MEDIATEK Singapore Ple. Ltd.",
+          "MEDIATEK Singapore Pte. Let.",
+          "MEDIATEK Sinsapore Pte. Ltd.",
+          "MediaTek Inc, a Taiwan corporation",
+          "Mediatek Corporation",
+          "Singapore Pte. Ltd., MEDIATEK",
+          "聯發科技新加坡有限公司",
+          "聯發軟件設計(深圳)有限公司"
+        ],
+        "raw_row_count": 24750,
+        "kept_row_count": 24749,
+        "excluded_row_count": 1,
+        "raw_application_count": 15641,
+        "kept_application_count": 15640,
+        "excluded_application_count": 1,
+        "excluded_samples": [
+          {
+            "_資料國別": "TW",
+            "申請號": "TW105200167",
+            "公開/公告號": "TWM541737U",
+            "專利名稱": "烘焙機;BAKER",
+            "申請人": "創聯發科技有限公司",
+            "第一申請人": "創聯發科技有限公司"
+          }
+        ],
+        "entity_resolution": {
+          "enabled": true,
+          "company": "MediaTek",
+          "target_names": [
+            "MediaTek",
+            "MediaTek Inc.",
+            "聯發科技股份有限公司",
+            "聯發科技(合肥)有限公司",
+            "聯發科技(美國)股份有限公司",
+            "竺發科技股份有限公司",
+            "MEDIATEK INDIA TECHNOLOGY PVT. LTD.",
+            "MEDIATEK SWEDEN AB",
+            "MEDIATEK (Heifei) INC.",
+            "聯發科技新加坡有限公司",
+            "聯發軟件設計(深圳)有限公司"
+          ],
+          "anchor": "MEDIATEK INC.",
+          "anchor_application_count": 7934,
+          "confirmed_entity_count": 27,
+          "candidate_entity_count": 3,
+          "excluded_target_entity_count": 0,
+          "group_only_application_count": 0,
+          "candidate_application_count": 0,
+          "unresolved_target_text_application_count": 0,
+          "manual_aliases": [
+            "MediaTek Inc.",
+            "聯發科技股份有限公司",
+            "聯發科技(合肥)有限公司",
+            "聯發科技(美國)股份有限公司",
+            "竺發科技股份有限公司",
+            "MEDIATEK INDIA TECHNOLOGY PVT. LTD.",
+            "MEDIATEK SWEDEN AB",
+            "MEDIATEK (Heifei) INC.",
+            "聯發科技新加坡有限公司",
+            "聯發軟件設計(深圳)有限公司"
+          ],
+          "manual_excludes": [
+            "揚智科技股份有限公司",
+            "創聯發科技有限公司"
+          ],
+          "confirmed_entities": [
+            {
+              "name": "MEDIATEK INC.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 7934,
+              "year_min": 1997,
+              "year_max": 2026,
+              "relative_to_anchor_pct": 100.0,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 100.0,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "聯發科技股份有限公司",
+              "match_aliases": [
+                "MEDIA TEK INC.",
+                "MEDIA TEK INCORPORATION",
+                "MEDIATEK CORPORATION",
+                "MEDIATEK INC",
+                "MEDIATEK INC.",
+                "MEDIATEK INC. CORPORATION",
+                "MEDIATEK INCORPORATION",
+                "MEDIATEK INCORPORATION.",
+                "Mediatek Inc."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 5284,
+              "year_min": 1998,
+              "year_max": 2026,
+              "relative_to_anchor_pct": 66.599,
+              "inventor_overlap_pct": 0.03,
+              "ipc_jaccard_pct": 61.72,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "MediaTek Singapore Pte. Ltd.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 99.0,
+              "application_count": 1512,
+              "year_min": 2005,
+              "year_max": 2026,
+              "relative_to_anchor_pct": 19.057,
+              "inventor_overlap_pct": 41.94,
+              "ipc_jaccard_pct": 51.22,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=2%_of_anchor",
+                "inventor_overlap>=25%",
+                "ipc_overlap>=50%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "新加坡商聯發科技(新加坡)私人有限公司",
+              "match_aliases": [
+                "MEDIATEK SINGAPORE PTE LTD",
+                "MEDIATEK SINGAPORE PTE. LTD",
+                "MEDIATEK SINGAPORE PTE. LTD."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 81.0,
+              "application_count": 643,
+              "year_min": 2017,
+              "year_max": 2026,
+              "relative_to_anchor_pct": 8.104,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 32.5,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=2%_of_anchor",
+                "ipc_overlap>=20%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "聯發科技(新加坡)私人有限公司",
+              "match_aliases": [
+                "MEDIA TEK SINGAPORE PTE LTD",
+                "MEDIATEK SINGAPORE PTE LTD",
+                "MEDIATEK SINGAPORE PTE. LTD."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 81.0,
+              "application_count": 219,
+              "year_min": 2007,
+              "year_max": 2017,
+              "relative_to_anchor_pct": 2.76,
+              "inventor_overlap_pct": 0.3,
+              "ipc_jaccard_pct": 35.0,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=2%_of_anchor",
+                "ipc_overlap>=20%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "聯發科技(合肥)有限公司",
+              "match_aliases": [
+                "MEDIATEK (HEFEI) INC.",
+                "MEDIATEK (HEIFEI) INC.",
+                "MEDIATEK INC. CHINA",
+                "MEDIATEK. INC. CHINA"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 11,
+              "year_min": 2007,
+              "year_max": 2009,
+              "relative_to_anchor_pct": 0.139,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 5.83,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "Mediatek USA Inc.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 83.0,
+              "application_count": 9,
+              "year_min": 2004,
+              "year_max": 2009,
+              "relative_to_anchor_pct": 0.113,
+              "inventor_overlap_pct": 26.67,
+              "ipc_jaccard_pct": 6.67,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=0.1%_of_anchor",
+                "inventor_overlap>=25%",
+                "ipc_overlap>=5%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "聯發科技(美國)股份有限公司",
+              "match_aliases": [
+                "MEDIATEK USA INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 9,
+              "year_min": 2005,
+              "year_max": 2007,
+              "relative_to_anchor_pct": 0.113,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 5.83,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "MEDIATEK (Beijing) INC.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 4,
+              "year_min": 2007,
+              "year_max": 2018,
+              "relative_to_anchor_pct": 0.05,
+              "inventor_overlap_pct": 63.64,
+              "ipc_jaccard_pct": 4.17,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "MediaTek",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "unknown",
+              "status": "CONFIRMED",
+              "score": 85.0,
+              "application_count": 4,
+              "year_min": 2001,
+              "year_max": 2023,
+              "relative_to_anchor_pct": 0.05,
+              "inventor_overlap_pct": 80.0,
+              "ipc_jaccard_pct": 3.33,
+              "reasons": [
+                "name_match=1.00",
+                "entity_type_unknown",
+                "exact_core_name",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Mediatek, LLC",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 85.0,
+              "application_count": 4,
+              "year_min": 2005,
+              "year_max": 2011,
+              "relative_to_anchor_pct": 0.05,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.81,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "MEDIATEK SWEDEN AB",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "unknown",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 3,
+              "year_min": 2012,
+              "year_max": 2012,
+              "relative_to_anchor_pct": 0.038,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.83,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "竺發科技股份有限公司",
+              "match_aliases": [
+                "MEDIATEK INDIA TECHNOLOGY PVT. LTD."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 3,
+              "year_min": 2006,
+              "year_max": 2007,
+              "relative_to_anchor_pct": 0.038,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 2.5,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "MEDIATEK INDIA TECHNOLOGY PVT. LTD.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 2,
+              "year_min": 2007,
+              "year_max": 2007,
+              "relative_to_anchor_pct": 0.025,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 2.5,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "MEDIATEK SINGAPORE, LTD.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 2,
+              "year_min": 2017,
+              "year_max": 2024,
+              "relative_to_anchor_pct": 0.025,
+              "inventor_overlap_pct": 66.67,
+              "ipc_jaccard_pct": 1.67,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "MEDIATEK (Heifei) INC.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2008,
+              "year_max": 2008,
+              "relative_to_anchor_pct": 0.013,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.83,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "MEDIATEK (SHENZHEN) INC.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2010,
+              "year_max": 2010,
+              "relative_to_anchor_pct": 0.013,
+              "inventor_overlap_pct": 66.67,
+              "ipc_jaccard_pct": 0.83,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "MEDIATEK INC and National Taiwan University",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2010,
+              "year_max": 2010,
+              "relative_to_anchor_pct": 0.013,
+              "inventor_overlap_pct": 60.0,
+              "ipc_jaccard_pct": 0.83,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "MEDIATEK SINGAPORE PTD. LTD.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2011,
+              "year_max": 2011,
+              "relative_to_anchor_pct": 0.013,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.83,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "MEDIATEK Singapore Ple. Ltd.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2013,
+              "year_max": 2013,
+              "relative_to_anchor_pct": 0.013,
+              "inventor_overlap_pct": 80.0,
+              "ipc_jaccard_pct": 0.83,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "MEDIATEK Singapore Pte. Let.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2020,
+              "year_max": 2020,
+              "relative_to_anchor_pct": 0.013,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 1.67,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "MEDIATEK Sinsapore Pte. Ltd.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2020,
+              "year_max": 2020,
+              "relative_to_anchor_pct": 0.013,
+              "inventor_overlap_pct": 50.0,
+              "ipc_jaccard_pct": 0.83,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "MediaTek Inc, a Taiwan corporation",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2008,
+              "year_max": 2008,
+              "relative_to_anchor_pct": 0.013,
+              "inventor_overlap_pct": 80.0,
+              "ipc_jaccard_pct": 0.83,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Mediatek Corporation",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2004,
+              "year_max": 2004,
+              "relative_to_anchor_pct": 0.013,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 1.67,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "Singapore Pte. Ltd., MEDIATEK",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2013,
+              "year_max": 2013,
+              "relative_to_anchor_pct": 0.013,
+              "inventor_overlap_pct": 50.0,
+              "ipc_jaccard_pct": 0.83,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "聯發科技新加坡有限公司",
+              "match_aliases": [
+                "MEDIATEK SINGAPORE PTE. LTD."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2012,
+              "year_max": 2012,
+              "relative_to_anchor_pct": 0.013,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.83,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "聯發軟件設計(深圳)有限公司",
+              "match_aliases": [
+                "MEDIATEK (SHENZHEN) INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2010,
+              "year_max": 2010,
+              "relative_to_anchor_pct": 0.013,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.83,
+              "reasons": [
+                "manual_alias"
+              ]
+            }
+          ],
+          "candidate_entities": [
+            {
+              "name": "Mediatek Incoropration",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "unknown",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 2,
+              "year_min": 2004,
+              "year_max": 2005,
+              "relative_to_anchor_pct": 0.025,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 2.5,
+              "reasons": [
+                "name_match=0.90",
+                "entity_type_unknown",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "MEDIATEK INK.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "unknown",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2005,
+              "year_max": 2005,
+              "relative_to_anchor_pct": 0.013,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 4.17,
+              "reasons": [
+                "name_match=0.90",
+                "entity_type_unknown",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "MEDIATEK Sionopolis Walk",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "unknown",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2013,
+              "year_max": 2013,
+              "relative_to_anchor_pct": 0.013,
+              "inventor_overlap_pct": 80.0,
+              "ipc_jaccard_pct": 0.83,
+              "reasons": [
+                "name_match=0.90",
+                "entity_type_unknown",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            }
+          ],
+          "excluded_target_entities": []
+        }
+      }
+    },
+    {
+      "id": "company_entity_resolution",
+      "status": "PASS",
+      "message": "企業實體辨識：CONFIRMED 27、CANDIDATE 3、目標字樣排除實體 0",
+      "metrics": {
+        "anchor": "MEDIATEK INC.",
+        "anchor_application_count": 7934,
+        "confirmed_entities": [
+          {
+            "name": "MEDIATEK INC.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 7934,
+            "year_min": 1997,
+            "year_max": 2026,
+            "relative_to_anchor_pct": 100.0,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 100.0,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "聯發科技股份有限公司",
+            "match_aliases": [
+              "MEDIA TEK INC.",
+              "MEDIA TEK INCORPORATION",
+              "MEDIATEK CORPORATION",
+              "MEDIATEK INC",
+              "MEDIATEK INC.",
+              "MEDIATEK INC. CORPORATION",
+              "MEDIATEK INCORPORATION",
+              "MEDIATEK INCORPORATION.",
+              "Mediatek Inc."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 5284,
+            "year_min": 1998,
+            "year_max": 2026,
+            "relative_to_anchor_pct": 66.599,
+            "inventor_overlap_pct": 0.03,
+            "ipc_jaccard_pct": 61.72,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "MediaTek Singapore Pte. Ltd.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 99.0,
+            "application_count": 1512,
+            "year_min": 2005,
+            "year_max": 2026,
+            "relative_to_anchor_pct": 19.057,
+            "inventor_overlap_pct": 41.94,
+            "ipc_jaccard_pct": 51.22,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=2%_of_anchor",
+              "inventor_overlap>=25%",
+              "ipc_overlap>=50%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "新加坡商聯發科技(新加坡)私人有限公司",
+            "match_aliases": [
+              "MEDIATEK SINGAPORE PTE LTD",
+              "MEDIATEK SINGAPORE PTE. LTD",
+              "MEDIATEK SINGAPORE PTE. LTD."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 81.0,
+            "application_count": 643,
+            "year_min": 2017,
+            "year_max": 2026,
+            "relative_to_anchor_pct": 8.104,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 32.5,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=2%_of_anchor",
+              "ipc_overlap>=20%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "聯發科技(新加坡)私人有限公司",
+            "match_aliases": [
+              "MEDIA TEK SINGAPORE PTE LTD",
+              "MEDIATEK SINGAPORE PTE LTD",
+              "MEDIATEK SINGAPORE PTE. LTD."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 81.0,
+            "application_count": 219,
+            "year_min": 2007,
+            "year_max": 2017,
+            "relative_to_anchor_pct": 2.76,
+            "inventor_overlap_pct": 0.3,
+            "ipc_jaccard_pct": 35.0,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=2%_of_anchor",
+              "ipc_overlap>=20%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "聯發科技(合肥)有限公司",
+            "match_aliases": [
+              "MEDIATEK (HEFEI) INC.",
+              "MEDIATEK (HEIFEI) INC.",
+              "MEDIATEK INC. CHINA",
+              "MEDIATEK. INC. CHINA"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 11,
+            "year_min": 2007,
+            "year_max": 2009,
+            "relative_to_anchor_pct": 0.139,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 5.83,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "Mediatek USA Inc.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 83.0,
+            "application_count": 9,
+            "year_min": 2004,
+            "year_max": 2009,
+            "relative_to_anchor_pct": 0.113,
+            "inventor_overlap_pct": 26.67,
+            "ipc_jaccard_pct": 6.67,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=0.1%_of_anchor",
+              "inventor_overlap>=25%",
+              "ipc_overlap>=5%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "聯發科技(美國)股份有限公司",
+            "match_aliases": [
+              "MEDIATEK USA INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 9,
+            "year_min": 2005,
+            "year_max": 2007,
+            "relative_to_anchor_pct": 0.113,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 5.83,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "MEDIATEK (Beijing) INC.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 4,
+            "year_min": 2007,
+            "year_max": 2018,
+            "relative_to_anchor_pct": 0.05,
+            "inventor_overlap_pct": 63.64,
+            "ipc_jaccard_pct": 4.17,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "MediaTek",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "unknown",
+            "status": "CONFIRMED",
+            "score": 85.0,
+            "application_count": 4,
+            "year_min": 2001,
+            "year_max": 2023,
+            "relative_to_anchor_pct": 0.05,
+            "inventor_overlap_pct": 80.0,
+            "ipc_jaccard_pct": 3.33,
+            "reasons": [
+              "name_match=1.00",
+              "entity_type_unknown",
+              "exact_core_name",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Mediatek, LLC",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 85.0,
+            "application_count": 4,
+            "year_min": 2005,
+            "year_max": 2011,
+            "relative_to_anchor_pct": 0.05,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.81,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "MEDIATEK SWEDEN AB",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "unknown",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 3,
+            "year_min": 2012,
+            "year_max": 2012,
+            "relative_to_anchor_pct": 0.038,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.83,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "竺發科技股份有限公司",
+            "match_aliases": [
+              "MEDIATEK INDIA TECHNOLOGY PVT. LTD."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 3,
+            "year_min": 2006,
+            "year_max": 2007,
+            "relative_to_anchor_pct": 0.038,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 2.5,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "MEDIATEK INDIA TECHNOLOGY PVT. LTD.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 2,
+            "year_min": 2007,
+            "year_max": 2007,
+            "relative_to_anchor_pct": 0.025,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 2.5,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "MEDIATEK SINGAPORE, LTD.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 2,
+            "year_min": 2017,
+            "year_max": 2024,
+            "relative_to_anchor_pct": 0.025,
+            "inventor_overlap_pct": 66.67,
+            "ipc_jaccard_pct": 1.67,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "MEDIATEK (Heifei) INC.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2008,
+            "year_max": 2008,
+            "relative_to_anchor_pct": 0.013,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.83,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "MEDIATEK (SHENZHEN) INC.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2010,
+            "year_max": 2010,
+            "relative_to_anchor_pct": 0.013,
+            "inventor_overlap_pct": 66.67,
+            "ipc_jaccard_pct": 0.83,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "MEDIATEK INC and National Taiwan University",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2010,
+            "year_max": 2010,
+            "relative_to_anchor_pct": 0.013,
+            "inventor_overlap_pct": 60.0,
+            "ipc_jaccard_pct": 0.83,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "MEDIATEK SINGAPORE PTD. LTD.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2011,
+            "year_max": 2011,
+            "relative_to_anchor_pct": 0.013,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.83,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "MEDIATEK Singapore Ple. Ltd.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2013,
+            "year_max": 2013,
+            "relative_to_anchor_pct": 0.013,
+            "inventor_overlap_pct": 80.0,
+            "ipc_jaccard_pct": 0.83,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "MEDIATEK Singapore Pte. Let.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2020,
+            "year_max": 2020,
+            "relative_to_anchor_pct": 0.013,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 1.67,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "MEDIATEK Sinsapore Pte. Ltd.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2020,
+            "year_max": 2020,
+            "relative_to_anchor_pct": 0.013,
+            "inventor_overlap_pct": 50.0,
+            "ipc_jaccard_pct": 0.83,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "MediaTek Inc, a Taiwan corporation",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2008,
+            "year_max": 2008,
+            "relative_to_anchor_pct": 0.013,
+            "inventor_overlap_pct": 80.0,
+            "ipc_jaccard_pct": 0.83,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Mediatek Corporation",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2004,
+            "year_max": 2004,
+            "relative_to_anchor_pct": 0.013,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 1.67,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "Singapore Pte. Ltd., MEDIATEK",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2013,
+            "year_max": 2013,
+            "relative_to_anchor_pct": 0.013,
+            "inventor_overlap_pct": 50.0,
+            "ipc_jaccard_pct": 0.83,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "聯發科技新加坡有限公司",
+            "match_aliases": [
+              "MEDIATEK SINGAPORE PTE. LTD."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2012,
+            "year_max": 2012,
+            "relative_to_anchor_pct": 0.013,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.83,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "聯發軟件設計(深圳)有限公司",
+            "match_aliases": [
+              "MEDIATEK (SHENZHEN) INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2010,
+            "year_max": 2010,
+            "relative_to_anchor_pct": 0.013,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.83,
+            "reasons": [
+              "manual_alias"
+            ]
+          }
+        ],
+        "candidate_entities": [
+          {
+            "name": "Mediatek Incoropration",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "unknown",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 2,
+            "year_min": 2004,
+            "year_max": 2005,
+            "relative_to_anchor_pct": 0.025,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 2.5,
+            "reasons": [
+              "name_match=0.90",
+              "entity_type_unknown",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "MEDIATEK INK.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "unknown",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2005,
+            "year_max": 2005,
+            "relative_to_anchor_pct": 0.013,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 4.17,
+            "reasons": [
+              "name_match=0.90",
+              "entity_type_unknown",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "MEDIATEK Sionopolis Walk",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "unknown",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2013,
+            "year_max": 2013,
+            "relative_to_anchor_pct": 0.013,
+            "inventor_overlap_pct": 80.0,
+            "ipc_jaccard_pct": 0.83,
+            "reasons": [
+              "name_match=0.90",
+              "entity_type_unknown",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          }
+        ],
+        "excluded_target_entities": [],
+        "candidate_application_count": 0,
+        "unresolved_target_text_application_count": 0,
+        "group_only_application_count": 0,
+        "candidate_share_pct": 0.0,
+        "manual_aliases": [
+          "MediaTek Inc.",
+          "聯發科技股份有限公司",
+          "聯發科技(合肥)有限公司",
+          "聯發科技(美國)股份有限公司",
+          "竺發科技股份有限公司",
+          "MEDIATEK INDIA TECHNOLOGY PVT. LTD.",
+          "MEDIATEK SWEDEN AB",
+          "MEDIATEK (Heifei) INC.",
+          "聯發科技新加坡有限公司",
+          "聯發軟件設計(深圳)有限公司"
+        ],
+        "manual_excludes": [
+          "揚智科技股份有限公司",
+          "創聯發科技有限公司"
+        ]
+      }
+    },
+    {
+      "id": "applicant_normalization",
+      "status": "PASS",
+      "message": "正規化後法人實體 39 個（僅 organization）",
+      "metrics": {
+        "entity_count": 39,
+        "alias_group_count": 12,
+        "organization_only": true,
+        "source_entity_count": 79,
+        "organization_entity_count": 39,
+        "excluded_person_entity_count": 39,
+        "excluded_unknown_entity_count": 1,
+        "excluded_samples": [
+          {
+            "name": "Mediatek Incoropration",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "Plumb, William",
+            "entity_type": "person"
+          },
+          {
+            "name": "Wang, Zhen",
+            "entity_type": "person"
+          },
+          {
+            "name": "Zvonar, Zoran",
+            "entity_type": "person"
+          },
+          {
+            "name": "Riehl, Patrick Stanley",
+            "entity_type": "person"
+          },
+          {
+            "name": "Satyamoorthy, Anand",
+            "entity_type": "person"
+          },
+          {
+            "name": "Tustin, Philip Frank",
+            "entity_type": "person"
+          },
+          {
+            "name": "Wu, Tianyu",
+            "entity_type": "person"
+          },
+          {
+            "name": "Liu, Jianhan",
+            "entity_type": "person"
+          },
+          {
+            "name": "Uln, Kiran",
+            "entity_type": "person"
+          },
+          {
+            "name": "Pare, Jr., Thomas Edward",
+            "entity_type": "person"
+          },
+          {
+            "name": "Wang, James June-Ming",
+            "entity_type": "person"
+          },
+          {
+            "name": "Bajko, Gabor",
+            "entity_type": "person"
+          },
+          {
+            "name": "Hsu, Yung-Ping",
+            "entity_type": "person"
+          },
+          {
+            "name": "Mair, Hugh Thomas",
+            "entity_type": "person"
+          }
+        ],
+        "typo_correction_count": 193,
+        "typo_correction_samples": [
+          {
+            "original": "Mediatek Incorporation",
+            "normalized": "Mediatek Incorporated",
+            "corrections": "Incorporation->incorporated"
+          },
+          {
+            "original": "MEDIATEK Incorporation",
+            "normalized": "MEDIATEK Incorporated",
+            "corrections": "Incorporation->incorporated"
+          },
+          {
+            "original": "MediaTek Incorporation",
+            "normalized": "MediaTek Incorporated",
+            "corrections": "Incorporation->incorporated"
+          },
+          {
+            "original": "MEDIATEK INCORPORATION",
+            "normalized": "MEDIATEK INCORPORATED",
+            "corrections": "INCORPORATION->incorporated"
+          }
+        ],
+        "company_local_alias_correction_count": 239,
+        "company_local_alias_correction_samples": [
+          {
+            "_資料國別": "TW",
+            "申請號": "TW096126199",
+            "original": "國立台灣大學",
+            "normalized": "國立臺灣大學",
+            "correction": "國立台灣大學->國立臺灣大學"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW096126583",
+            "original": "國立台灣大學",
+            "normalized": "國立臺灣大學",
+            "correction": "國立台灣大學->國立臺灣大學"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW096126581",
+            "original": "國立台灣大學",
+            "normalized": "國立臺灣大學",
+            "correction": "國立台灣大學->國立臺灣大學"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW097109813",
+            "original": "國立台灣大學",
+            "normalized": "國立臺灣大學",
+            "correction": "國立台灣大學->國立臺灣大學"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW097110057",
+            "original": "國立台灣大學",
+            "normalized": "國立臺灣大學",
+            "correction": "國立台灣大學->國立臺灣大學"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW097105864",
+            "original": "國立台灣大學",
+            "normalized": "國立臺灣大學",
+            "correction": "國立台灣大學->國立臺灣大學"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW097108152",
+            "original": "國立台灣大學",
+            "normalized": "國立臺灣大學",
+            "correction": "國立台灣大學->國立臺灣大學"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW097127325",
+            "original": "國立台灣大學",
+            "normalized": "國立臺灣大學",
+            "correction": "國立台灣大學->國立臺灣大學"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW097128611",
+            "original": "國立台灣大學",
+            "normalized": "國立臺灣大學",
+            "correction": "國立台灣大學->國立臺灣大學"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW097100040",
+            "original": "國立台灣大學",
+            "normalized": "國立臺灣大學",
+            "correction": "國立台灣大學->國立臺灣大學"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW098143887",
+            "original": "國立台灣大學",
+            "normalized": "國立臺灣大學",
+            "correction": "國立台灣大學->國立臺灣大學"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW098114612",
+            "original": "國立台灣大學",
+            "normalized": "國立臺灣大學",
+            "correction": "國立台灣大學->國立臺灣大學"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW098145361",
+            "original": "國立台灣大學",
+            "normalized": "國立臺灣大學",
+            "correction": "國立台灣大學->國立臺灣大學"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW098137397",
+            "original": "國立台灣大學",
+            "normalized": "國立臺灣大學",
+            "correction": "國立台灣大學->國立臺灣大學"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW099112818",
+            "original": "國立台灣大學",
+            "normalized": "國立臺灣大學",
+            "correction": "國立台灣大學->國立臺灣大學"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW099110698",
+            "original": "國立台灣大學",
+            "normalized": "國立臺灣大學",
+            "correction": "國立台灣大學->國立臺灣大學"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW099112819",
+            "original": "國立台灣大學",
+            "normalized": "國立臺灣大學",
+            "correction": "國立台灣大學->國立臺灣大學"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW100127682",
+            "original": "國立台灣大學",
+            "normalized": "國立臺灣大學",
+            "correction": "國立台灣大學->國立臺灣大學"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW100128487",
+            "original": "國立台灣大學",
+            "normalized": "國立臺灣大學",
+            "correction": "國立台灣大學->國立臺灣大學"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW100102682",
+            "original": "國立台灣大學",
+            "normalized": "國立臺灣大學",
+            "correction": "國立台灣大學->國立臺灣大學"
+          }
+        ],
+        "stat_refinement": {
+          "english_anchor_merges": [],
+          "bilingual_pair_merges": [
+            {
+              "country": "TW",
+              "original": "聯發科技(新加坡)私人有限公司",
+              "normalized": "新加坡商聯發科技(新加坡)私人有限公司",
+              "source_application_count": 213,
+              "evidence": {
+                "english_pair_key": "mediatek singapore pte ltd",
+                "source_pair_applications": 213,
+                "target_pair_applications": 643
+              }
+            }
+          ],
+          "retained_candidates": [
+            {
+              "source": "MEDIATEK",
+              "candidates": [
+                "Mediatek Corporation",
+                "MEDIATEK INC.",
+                "Mediatek, LLC"
+              ],
+              "reason": "ambiguous_or_insufficient_suffix_anchor"
+            },
+            {
+              "source": "聯發科技股份有限公司",
+              "candidates": [],
+              "reason": "conflicting_bilingual_pairs: media tek inc | mediatek corp | mediatek inc | mediatek inc corp"
+            },
+            {
+              "source": "聯發科技(合肥)有限公司",
+              "candidates": [],
+              "reason": "conflicting_bilingual_pairs: <AMBIGUOUS_OR_INCOMPLETE> | mediatek hefei inc | mediatek heifei inc"
+            },
+            {
+              "source": "聯發科技新加坡有限公司",
+              "candidates": [
+                "新加坡商聯發科技(新加坡)私人有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            }
+          ],
+          "english_anchor_merge_count": 0,
+          "bilingual_pair_merge_count": 1,
+          "retained_candidate_count": 4,
+          "affected_application_count": 213,
+          "minimum_pair_applications_per_name": 2
+        },
+        "invalid_legal_fragment_application_count": 0,
+        "invalid_legal_fragment_samples": []
+      }
+    },
+    {
+      "id": "grant_summary",
+      "status": "PASS",
+      "message": "已核准／公告申請案 10,285 件（占專利池 65.76%）",
+      "metrics": {
+        "grant_count": 10285,
+        "grant_share_pct": 65.76,
+        "peak_application_year": 2022,
+        "peak_application_year_count": 817,
+        "top_country": "US",
+        "top_country_count": 5765,
+        "counting_basis": "application",
+        "trend_basis": "application_year"
+      }
+    },
+    {
+      "id": "priority_normalization",
+      "status": "PASS",
+      "message": "優先權來源解析率 99.98%",
+      "metrics": {
+        "item_count": 30918,
+        "unknown_item_count": 7,
+        "parse_rate_pct": 99.98,
+        "unknown_samples": [
+          "巴西 1020120087766 20120413",
+          "IT 92125672 A 20030917",
+          "IB 2011IB01929 20110712",
+          "SE 1151233 20111221",
+          "IB 2011IB01929 20110712",
+          "SE 1150966-8 20111018",
+          "SE 1150967-6 20111018"
+        ]
+      }
+    },
+    {
+      "id": "classification_match",
+      "status": "PASS",
+      "message": "未指定分類檔；IPC Domain 僅顯示專利清單",
+      "metrics": {
+        "enabled": false
+      }
+    },
+    {
+      "id": "payload_optimization",
+      "status": "PASS",
+      "message": "compact records 15,640 筆；raw_records 已移除",
+      "metrics": {
+        "record_count": 15640,
+        "raw_records_present": false
+      }
+    },
+    {
+      "id": "shared_site_bundle",
+      "status": "PASS",
+      "message": "shared-site 公司資料已新增：data/mediatek/；輸出 companies.json 已同步",
+      "metrics": {
+        "slug": "mediatek",
+        "output_root": "C:\\AI專利情報系統_v1\\10_專案資料\\P014_專利情報庫_聯發科\\09_輸出檔",
+        "registry_source": "C:\\mywebsite\\company_dashboard\\companies.json",
+        "registry_output": "C:\\AI專利情報系統_v1\\10_專案資料\\P014_專利情報庫_聯發科\\09_輸出檔\\companies.json",
+        "registry_action": "added",
+        "registry_company_count": 10,
+        "summary_bytes": 355076,
+        "records_bytes": 6803521,
+        "classification_bytes": 188
+      }
+    }
+  ],
+  "shared_site": {
+    "output_root": "C:\\AI專利情報系統_v1\\10_專案資料\\P014_專利情報庫_聯發科\\09_輸出檔",
+    "slug": "mediatek",
+    "company_url": "company.html?c=mediatek",
+    "data_path": "data/mediatek",
+    "registry_source": "C:\\mywebsite\\company_dashboard\\companies.json",
+    "registry_output": "C:\\AI專利情報系統_v1\\10_專案資料\\P014_專利情報庫_聯發科\\09_輸出檔\\companies.json"
+  }
+}
