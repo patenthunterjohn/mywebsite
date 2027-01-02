@@ -290,6 +290,24 @@ body{
 .intel-legend i{display:inline-block;width:11px;height:3px;vertical-align:middle;margin-right:4px}
 @media(max-width:640px){.intel-card{padding:10px}.intel-controls{gap:5px}.intel-choice{font-size:11px}.intel-heat th:first-child{min-width:140px;max-width:180px}.intel-rank-grid{min-width:620px}}
 
+/* 發明人合作網路：有界佈局、全體姓名搜尋與可追溯清單 */
+.inv-graph-wrap{overflow:auto;max-width:100%;border:1px solid var(--line);border-radius:12px;background:#f7faf8}
+.inv-graph{display:block;width:100%;min-width:610px;max-height:500px}
+.inv-graph-node{cursor:pointer;outline:none}
+.inv-graph-node:hover circle,.inv-graph-node:focus circle{stroke:#b45d32;stroke-width:3}
+.inv-node-key{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:5px;margin:10px 0;max-height:240px;overflow:auto}
+.inv-person{display:flex;align-items:center;justify-content:space-between;gap:8px;text-align:left;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);padding:7px 9px;font-size:12px;cursor:pointer;min-width:0}
+.inv-person span{overflow-wrap:anywhere;min-width:0}.inv-person b{flex-shrink:0;color:#12664b;font-variant-numeric:tabular-nums}.inv-person:hover,.inv-person.selected{border-color:#18865f;background:#e9f5ef}
+.inv-node-number{display:inline-grid;place-items:center;border:1px solid #b9d8c9;border-radius:50%;width:21px;height:21px;font-size:10px;margin-right:3px;background:#e4f2eb}
+.inv-directory{border:1px solid var(--line);border-radius:12px;padding:12px;background:#f7faf8;margin:8px 0}.inv-directory[hidden]{display:none}
+.inv-directory label{display:flex;align-items:center;flex-wrap:wrap;gap:8px;font-weight:700;color:var(--ink);font-size:13px}.inv-directory input{flex:1;min-width:150px;border:1px solid #c9d9d0;border-radius:8px;background:white;padding:8px 10px;color:var(--ink);font:inherit;font-weight:400}
+.inv-list-status,.inv-map-meta{font-size:12px;color:var(--muted);line-height:1.65;margin:8px 0}
+.inv-people-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:5px}
+.inv-nav{display:flex;flex-wrap:wrap;gap:7px;align-items:center;justify-content:flex-end;margin-top:8px;color:var(--muted);font-size:12px}.inv-nav button:disabled{opacity:.45;cursor:not-allowed}
+.inv-focus{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;border-radius:10px;background:#e9f5ef;border:1px solid #c9e2d4;padding:11px 13px;margin:10px 0}.inv-focus strong{color:#155c44}.inv-focus p{font-size:12px;margin:4px 0 0;color:var(--muted)}
+.inv-pair-heading{font-size:14px;margin:16px 0 5px;color:var(--ink)}.inv-pair-table-wrap{overflow:auto;max-width:100%}.inv-pair-table td:last-child,.inv-pair-table th:last-child{white-space:nowrap}.inv-link{border:0;background:transparent;color:#146b50;cursor:pointer;font:inherit;padding:0;text-align:left;text-decoration:underline;text-underline-offset:2px}
+@media(max-width:640px){.inv-node-key,.inv-people-list{grid-template-columns:1fr}.inv-graph{min-width:590px}.inv-directory{padding:9px}.inv-focus{padding:9px}}
+
 </style>
 </head>
 <body>
@@ -476,7 +494,7 @@ body{
         <div>
           <div class="eyebrow">IPC Domain Intelligence</div>
           <h2><span id="domainIpc3Code">H04W</span><small id="domainIpc3Title">無線通訊網路</small></h2>
-          <p id="domainIpc3Sub">若有分類資料，預設顯示技術×功效分析；亦可切換查看此 IPC 的專利清單。</p>
+          <p id="domainIpc3Sub">若有分類資料，預設顯示技術×功效分析；亦可切換專利清單及發明人合作網路。</p>
         </div>
         <button class="modal-close" id="ipc3DomainClose">×</button>
       </div>
@@ -491,6 +509,7 @@ body{
         <div class="domain-view-tabs">
           <button class="domain-view-tab active" id="domainAnalysisTab" data-domain-view="analysis">技術×功效分析</button>
           <button class="domain-view-tab" data-domain-view="patents">專利清單</button>
+          <button class="domain-view-tab" data-domain-view="inventors">發明人合作網路</button>
         </div>
 
         <div class="domain-view-panel" id="domainViewPatents">
@@ -499,6 +518,7 @@ body{
           <div class="pagination" id="domainPatentPagination"></div>
         </div>
 
+        <div class="domain-view-panel" id="domainViewInventors"><div class="base-visual-subcard intel-card" id="domainInventorPanel"></div></div>
         <div class="domain-view-panel active" id="domainViewAnalysis">
           <div id="domainAnalysisContent">
             <div class="domain-scheme-bar">
@@ -1234,9 +1254,202 @@ function intelRenderIpcCompare(el){
   }
   pick.onchange=draw;periodPick.onchange=draw;draw();
 }
+/* ===== 發明人深度分析（HTML v2.6.8.7-inventors）=====
+   使用既有 Python 正規化欄位。全池僅建一次索引；以國別＋申請號去重。
+   不建全公司 O(所有人數²) 鄰接矩陣；主網路僅對所選節點計算，
+   個人網路只掃該人參與的案件，IPC 網路開啟後才計算。 */
+let invCorpusCache=null;
+const invScopeCache=new Map();
+const INV_SCOPE_CACHE_LIMIT=4, INV_EDGE_LIMIT=120, INV_PAGE=15;
+const invNameKey=v=>String(v??'').normalize('NFKC').trim().replace(/\s+/g,' ').toLocaleLowerCase('en-US');
+const invRank=(a,b)=>b.count-a.count||a.name.localeCompare(b.name,'zh-Hant')||a.key.localeCompare(b.key);
+function invCorpus(){
+  if(invCorpusCache)return invCorpusCache;
+  const byCase=new Map(),labels=new Map(),countries=new Set();let skipped=0;
+  for(const r of B.rows){
+    const country=String(r['_資料國別']??'').trim(),app=String(r['申請號']??'').trim();
+    if(!country||!app){skipped++;continue;}
+    countries.add(country);
+    const key=JSON.stringify([country,app]);
+    let c=byCase.get(key);
+    if(!c){c={country,record:r,names:new Set(),ipc:new Set(),nameField:false,ipcField:false};byCase.set(key,c);}
+    c.nameField=c.nameField||Object.prototype.hasOwnProperty.call(r,'_發明人正規化');
+    c.ipcField=c.ipcField||Object.prototype.hasOwnProperty.call(r,'_IPC3');
+    for(const name of intelSplit(r['_發明人正規化'])){
+      const k=invNameKey(name);if(!k)continue;
+      c.names.add(k);if(!labels.has(k))labels.set(k,name.trim());
+    }
+    for(const code of intelSplit(r['_IPC3'])){
+      const v=code.toUpperCase();if(/^[A-HY][0-9]{2}[A-Z]$/.test(v))c.ipc.add(v);
+    }
+  }
+  const cases=[...byCase.values()].map(c=>({...c,names:[...c.names],ipc:[...c.ipc]}));
+  const order=['TW','US','JP','CN','KR','WO'];
+  const cs=[...countries].sort((a,b)=>(order.includes(a)?order.indexOf(a):99)-(order.includes(b)?order.indexOf(b):99)||a.localeCompare(b));
+  return invCorpusCache={cases,labels,countries:cs,skipped};
+}
+function invScope(country='ALL',code=''){
+  const cacheKey=JSON.stringify([country,code]);
+  if(invScopeCache.has(cacheKey)){
+    const cached=invScopeCache.get(cacheKey);invScopeCache.delete(cacheKey);invScopeCache.set(cacheKey,cached);return cached;
+  }
+  const corpus=invCorpus(),cases=corpus.cases.filter(c=>(country==='ALL'||c.country===country)&&(!code||c.ipc.includes(code)));
+  const people=new Map(),ipcCount=new Map();let named=0,co=0,ipcKnown=0;
+  for(const c of cases){
+    if(c.names.length)named++;if(c.names.length>1)co++;if(c.ipc.length)ipcKnown++;
+    for(const ipc of c.ipc)ipcCount.set(ipc,(ipcCount.get(ipc)||0)+1);
+    for(const k of c.names){
+      let p=people.get(k);
+      if(!p){p={key:k,name:corpus.labels.get(k)||k,count:0,cases:[]};people.set(k,p);}
+      p.count++;p.cases.push(c);
+    }
+  }
+  const scope={country,code,cases,people,rank:[...people.values()].sort(invRank),ipcRank:[...ipcCount.entries()].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])),named,co,ipcKnown,skipped:corpus.skipped};
+  invScopeCache.set(cacheKey,scope);
+  while(invScopeCache.size>INV_SCOPE_CACHE_LIMIT)invScopeCache.delete(invScopeCache.keys().next().value);
+  return scope;
+}
+function invScopeLabel(country,code=''){return (country==='ALL'?'全部國別':country)+(code?'｜'+code:'')}
+function invCountryOptions(code=''){
+  const corpus=invCorpus(),present=code?new Set(corpus.cases.filter(c=>c.ipc.includes(code)).map(c=>c.country)):new Set(corpus.countries);
+  return '<option value="ALL">全部</option>'+corpus.countries.filter(c=>present.has(c)).map(c=>'<option value="'+esc(c)+'">'+esc(c)+'</option>').join('');
+}
+function invScopeNote(s){
+  const total=s.cases.length;
+  return '本範圍 '+fmt(total)+' 件申請案；有正規化發明人 '+fmt(s.named)+' 件（'+(total?(100*s.named/total).toFixed(1):'0.0')+'%）'+(s.skipped?'。全池另有 '+fmt(s.skipped)+' 筆缺少國別或申請號，未納入新圖表':'')+'。';
+}
+function invOpen(title,cases){openBaseList(title,cases.map(c=>c.record),'發明人分析')}
+function invIpcPanel(el){
+  el.innerHTML='<h5>主要發明人 × 主要 IPC 次類</h5><div class="intel-controls"><label>資料國別 <select data-inv-heat-country>'+invCountryOptions()+'</select></label><button type="button" class="intel-choice" data-inv-heat-mode="count" aria-pressed="true">件數</button><button type="button" class="intel-choice" data-inv-heat-mode="share" aria-pressed="false">發明人內占比</button></div><p class="intel-meta" data-inv-heat-meta></p><div class="intel-heat-wrap" data-inv-heat-table></div><p class="network-note" data-inv-heat-note></p>';
+  const country=el.querySelector('[data-inv-heat-country]'),body=el.querySelector('[data-inv-heat-table]');let mode='count';
+  function draw(){
+    const s=invScope(country.value),people=s.rank.slice(0,10),codes=s.ipcRank.slice(0,10).map(x=>x[0]);
+    el.querySelector('[data-inv-heat-meta]').textContent=invScopeLabel(s.country)+'｜依案件數排序的前 10 位發明人 × 前 10 個 IPC 次類。'+invScopeNote(s)+' 有 IPC 次類 '+fmt(s.ipcKnown)+' 件。';
+    el.querySelectorAll('[data-inv-heat-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.invHeatMode===mode)));
+    el.querySelector('[data-inv-heat-note]').textContent=mode==='count'?'每格為發明人與 IPC 在同一申請案的共同出現件數；一案多 IPC 或多人參與時可重疊。點選非零儲存格查看專利。':'發明人內占比＝此人參與此 IPC 的不同申請案數 ÷ 此人在本範圍的全部申請案數；總和可能超過 100%。';
+    if(!people.length||!codes.length){body.innerHTML=intelWarn('目前缺少可用的正規化發明人或 IPC 次類資料。');return;}
+    const codeSet=new Set(codes);
+    const matrix=people.map(p=>{const m=new Map(codes.map(c=>[c,0]));for(const r of p.cases)for(const c of r.ipc)if(codeSet.has(c))m.set(c,m.get(c)+1);return m;});
+    const mx=Math.max(1,...matrix.flatMap(m=>[...m.values()]));
+    body.innerHTML='<table class="intel-heat"><thead><tr><th scope="col">發明人／參與專利</th>'+codes.map(c=>'<th scope="col" title="'+esc(intelIpcTitle(c))+'">'+esc(c)+'</th>').join('')+'</tr></thead><tbody>'+people.map((p,i)=>'<tr><th scope="row">'+esc(p.name)+'<small>'+fmt(p.count)+' 件</small></th>'+codes.map((c,j)=>{
+      const n=matrix[i].get(c),share=n/p.count*100,z=mode==='count'?Math.sqrt(n/mx):share/100,a=n ? .13+.76*z : 0;
+      return '<td><button type="button" class="intel-cell" '+(n?'':'disabled')+' data-inv-hi="'+i+'" data-inv-hj="'+j+'" title="'+esc(p.name+'｜'+c+'｜'+fmt(n)+' 件｜'+share.toFixed(1)+'%')+'" style="background:'+(n?'rgba(17,117,91,'+a.toFixed(3)+')':'#f1f4f2')+';color:'+(a>.59?'#fff':'#233b31')+'">'+(mode==='count'?fmt(n):share.toFixed(1)+'%')+'</button></td>';
+    }).join('')+'</tr>').join('')+'</tbody></table>';
+    body.querySelectorAll('[data-inv-hi]:not(:disabled)').forEach(b=>b.onclick=()=>{const p=people[Number(b.dataset.invHi)],c=codes[Number(b.dataset.invHj)];invOpen(p.name+' × '+c+'｜'+invScopeLabel(s.country),p.cases.filter(r=>r.ipc.includes(c)));});
+  }
+  country.onchange=draw;el.querySelectorAll('[data-inv-heat-mode]').forEach(b=>b.onclick=()=>{mode=b.dataset.invHeatMode;draw();});draw();
+}
+// Top N 誘導子圖：只配對前 N 名；共同發明人索引為同一申請案中不同正規化姓名。
+function invTopPairs(s,n){
+  const nodes=s.rank.slice(0,n),ids=new Map(nodes.map((p,i)=>[p.key,i])),pairs=new Map();
+  for(const c of s.cases){
+    const ix=c.names.filter(k=>ids.has(k)).map(k=>ids.get(k)).sort((a,b)=>a-b);
+    for(let i=0;i<ix.length;i++)for(let j=i+1;j<ix.length;j++){
+      const k=ix[i]*n+ix[j];pairs.set(k,(pairs.get(k)||0)+1);
+    }
+  }
+  return {nodes,edges:[...pairs.entries()].map(([k,count])=>({a:nodes[Math.floor(k/n)],b:nodes[k%n],count})).sort((a,b)=>b.count-a.count||a.a.name.localeCompare(b.a.name,'zh-Hant')||a.b.name.localeCompare(b.b.name,'zh-Hant'))};
+}
+// 以任一發明人為中心掃描全部此人參與的案件，取得完整一階合作清單，無全池兩兩配對。
+function invPartners(s,person){
+  const counts=new Map();
+  for(const c of person.cases)for(const k of c.names)if(k!==person.key)counts.set(k,(counts.get(k)||0)+1);
+  return [...counts.entries()].map(([k,count])=>({a:person,b:s.people.get(k),count})).filter(e=>e.b).sort((a,b)=>b.count-a.count||a.b.name.localeCompare(b.b.name,'zh-Hant'));
+}
+function invPairCases(a,b){return a.cases.filter(c=>c.names.includes(b.key))}
+function invGraphSvg(nodes,edges,focus){
+  // 有界的確定性佈局，不引入外部網路套件，不持續運行動畫。
+  if(!nodes.length)return intelWarn('沒有符合條件的發明人。');
+  const W=920,H=490,idx=new Map(nodes.map((p,i)=>[p.key,i])),pos=nodes.map((p,i)=>{
+    const m=focus?nodes.length-1:nodes.length,j=focus?i-1:i;
+    if(focus&&i===0)return {x:W/2,y:H/2};
+    const a=-Math.PI/2+2*Math.PI*Math.max(0,j)/Math.max(1,m);
+    return {x:W/2+(focus?337:315)*Math.cos(a),y:H/2+(focus?181:168)*Math.sin(a)};
+  });
+  const mx=Math.max(1,...nodes.map(p=>p.count)),me=Math.max(1,...edges.map(e=>e.count)),rr=nodes.map(p=>9+12*Math.sqrt(p.count/mx));
+  if(!focus&&nodes.length>1){
+    const links=edges.map(e=>[idx.get(e.a.key),idx.get(e.b.key),e.count]);
+    for(let it=0;it<115;it++){
+      const f=pos.map(p=>({x:(W/2-p.x)*.014,y:(H/2-p.y)*.018}));
+      for(let i=0;i<pos.length;i++)for(let j=i+1;j<pos.length;j++){
+        const x=pos[i].x-pos[j].x,y=pos[i].y-pos[j].y,d=Math.max(1,Math.hypot(x,y)),r=(3800/(d*d)+Math.max(0,rr[i]+rr[j]+42-d)*.14);
+        f[i].x+=x/d*r;f[i].y+=y/d*r;f[j].x-=x/d*r;f[j].y-=y/d*r;
+      }
+      for(const [i,j,count] of links){
+        const x=pos[j].x-pos[i].x,y=pos[j].y-pos[i].y,d=Math.max(1,Math.hypot(x,y)),target=85+30*(1-Math.sqrt(count/me)),k=(d-target)*(.014+.014*Math.sqrt(count/me));
+        f[i].x+=x/d*k;f[i].y+=y/d*k;f[j].x-=x/d*k;f[j].y-=y/d*k;
+      }
+      const step=1-it/150;
+      pos.forEach((p,i)=>{p.x=Math.min(W-70,Math.max(70,p.x+Math.max(-12,Math.min(12,f[i].x))*step));p.y=Math.min(H-48,Math.max(48,p.y+Math.max(-12,Math.min(12,f[i].y))*step));});
+    }
+    // 展開收斂後的節點分布，保留圖面留白，避免在中央擠成一團。
+    for(const [axis,extent,pad] of [['x',W,70],['y',H,50]]){
+      const lo=Math.min(...pos.map(p=>p[axis])),hi=Math.max(...pos.map(p=>p[axis]));
+      const scale=Math.min(2.5,(extent-2*pad)/Math.max(1,hi-lo));
+      pos.forEach(p=>{p[axis]=extent/2+(p[axis]-(lo+hi)/2)*scale;});
+    }
+  }
+  const lines=edges.map(e=>{const a=pos[idx.get(e.a.key)],b=pos[idx.get(e.b.key)];if(!a||!b)return '';return '<line x1="'+a.x+'" y1="'+a.y+'" x2="'+b.x+'" y2="'+b.y+'" stroke="#6da994" stroke-width="'+(1+5*Math.sqrt(e.count/me)).toFixed(1)+'" stroke-opacity=".56"><title>'+esc(e.a.name+' × '+e.b.name+'：'+fmt(e.count)+' 件')+'</title></line>';}).join('');
+  const dots=nodes.map((p,i)=>{
+    const c=pos[i],r=rr[i],isFocus=focus&&i===0;
+    return '<g tabindex="0" role="button" aria-label="'+esc('查看 '+p.name+' 的合作網路')+'" data-inv-node="'+i+'" class="inv-graph-node"><title>'+esc((i+1)+'. '+p.name+'｜'+fmt(p.count)+' 件')+'</title><circle cx="'+c.x+'" cy="'+c.y+'" r="'+r.toFixed(1)+'" fill="'+(isFocus?'#0c6a50':'#e1f1e9')+'" stroke="#167c60" stroke-width="2"/><text x="'+c.x+'" y="'+(c.y+4)+'" text-anchor="middle" fill="'+(isFocus?'#fff':'#15563f')+'" font-weight="700" font-size="12">'+(i+1)+'</text></g>';
+  }).join('');
+  return '<div class="inv-graph-wrap"><svg class="inv-graph" viewBox="0 0 '+W+' '+H+'" role="group" aria-label="發明人共同發明合作網路">'+lines+dots+'</svg></div>';
+}
+function invNetworkPanel(el,code=''){
+  const prefix=code?code+'｜':'';
+  el.innerHTML='<h5>'+esc(prefix)+'發明人合作網路</h5><div class="intel-controls"><label>資料國別 <select data-inv-net-country>'+invCountryOptions(code)+'</select></label><button type="button" class="intel-choice" data-inv-net-mode="top" aria-pressed="true">主要發明人</button><button type="button" class="intel-choice" data-inv-net-mode="focus" aria-pressed="false">所有發明人查找</button><label>顯示人數 <select data-inv-net-n><option>15</option><option selected>30</option><option>50</option></select></label><label>共同案件至少 <select data-inv-net-min><option selected>1</option><option>2</option><option>3</option><option>5</option><option>10</option></select> 件</label></div><p class="intel-meta" data-inv-net-meta></p><div class="inv-directory" data-inv-directory hidden><label>從全部發明人中查找 <input type="search" data-inv-search placeholder="輸入姓名（完整或部分）" aria-label="查找發明人"></label><div data-inv-results></div></div><div data-inv-focus-info></div><div class="inv-net-output" data-inv-net-output></div><p class="network-note">節點大小表示本範圍參與申請案數；線寬表示共同發明件數。點選節點或姓名，可探索該人的直接合作關係。姓名沿用正規化欄位，不推論跨語言異名或同名異人；連線不代表組織、管理或其他關係。</p>';
+  const pick=el.querySelector('[data-inv-net-country]'),nPick=el.querySelector('[data-inv-net-n]'),minPick=el.querySelector('[data-inv-net-min]'),out=el.querySelector('[data-inv-net-output]'),dir=el.querySelector('[data-inv-directory]'),search=el.querySelector('[data-inv-search]'),results=el.querySelector('[data-inv-results]'),focusInfo=el.querySelector('[data-inv-focus-info]');
+  let mode='top',focusKey='',page=1,edgePage=1,s=invScope(pick.value,code),topCache=null,partnerCache=null;
+  function selectPerson(k){mode='focus';focusKey=k;partnerCache=null;edgePage=1;draw();focusInfo.scrollIntoView({block:'nearest',behavior:'smooth'});}
+  function renderDirectory(){
+    dir.hidden=mode!=='focus';if(mode!=='focus')return;
+    const query=invNameKey(search.value),matches=query?s.rank.filter(p=>p.key.includes(query)):s.rank;
+    const maxPage=Math.max(1,Math.ceil(matches.length/INV_PAGE));page=Math.max(1,Math.min(page,maxPage));
+    const visible=matches.slice((page-1)*INV_PAGE,page*INV_PAGE);
+    results.innerHTML='<div class="inv-list-status">'+fmt(matches.length)+' 位符合｜第 '+page+' / '+maxPage+' 頁</div><div class="inv-people-list">'+visible.map((p,i)=>'<button type="button" class="inv-person '+(p.key===focusKey?'selected':'')+'" data-inv-person="'+i+'"><span>'+esc(p.name)+'</span><b>'+fmt(p.count)+' 件</b></button>').join('')+'</div><div class="inv-nav"><button type="button" class="intel-choice" data-inv-page="-1" '+(page===1?'disabled':'')+'>上一頁</button><button type="button" class="intel-choice" data-inv-page="1" '+(page===maxPage?'disabled':'')+'>下一頁</button></div>';
+    results.querySelectorAll('[data-inv-person]').forEach(b=>b.onclick=()=>selectPerson(visible[Number(b.dataset.invPerson)].key));
+    results.querySelectorAll('[data-inv-page]').forEach(b=>b.onclick=()=>{page+=Number(b.dataset.invPage);renderDirectory();});
+  }
+  function draw(){
+    const N=Number(nPick.value),min=Number(minPick.value);
+    el.querySelectorAll('[data-inv-net-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.invNetMode===mode)));
+    el.querySelector('[data-inv-net-meta]').textContent=invScopeLabel(s.country,code)+'｜'+fmt(s.rank.length)+' 個不同正規化姓名；'+fmt(s.co)+' 件多人共同發明申請案。'+invScopeNote(s);
+    if(mode==='focus'&&!s.people.has(focusKey))focusKey=s.rank[0]?.key||'';
+    renderDirectory();
+    if(!s.rank.length){focusInfo.innerHTML='';out.innerHTML=intelWarn('此範圍沒有可用的正規化發明人資料。');return;}
+    let nodes,edges,eligible,allPairs,person=null;
+    if(mode==='top'){
+      if(!topCache||topCache.n!==N)topCache={n:N,...invTopPairs(s,N)};
+      nodes=topCache.nodes;allPairs=topCache.edges;eligible=allPairs.filter(e=>e.count>=min);edges=eligible.slice(0,INV_EDGE_LIMIT);
+      focusInfo.innerHTML='<p class="intel-meta">依參與申請案數選出前 '+fmt(nodes.length)+' 位；只計這些發明人彼此的合作，不代表全體網路總連線數。</p>';
+    }else{
+      person=s.people.get(focusKey);
+      if(!partnerCache||partnerCache.key!==person.key)partnerCache={key:person.key,edges:invPartners(s,person)};
+      allPairs=partnerCache.edges;eligible=allPairs.filter(e=>e.count>=min);edges=eligible.slice(0,Math.max(0,N-1));nodes=[person,...edges.map(e=>e.b)];
+      focusInfo.innerHTML='<div class="inv-focus"><div><strong>'+esc(person.name)+'</strong><p>'+fmt(person.count)+' 件參與專利｜'+fmt(allPairs.length)+' 位直接合作對象</p></div><button type="button" class="intel-choice" data-inv-view-person>查看此人專利</button></div>';
+      focusInfo.querySelector('[data-inv-view-person]').onclick=()=>invOpen(person.name+'｜'+invScopeLabel(s.country,code),person.cases);
+    }
+    const edgeLimit=mode==='top'?INV_EDGE_LIMIT:Math.max(0,N-1);
+    const totalPages=Math.max(1,Math.ceil(eligible.length/INV_PAGE));edgePage=Math.min(edgePage,totalPages);
+    const shown=eligible.slice((edgePage-1)*INV_PAGE,edgePage*INV_PAGE);
+    out.innerHTML='<div class="inv-map-meta">圖中 '+fmt(nodes.length)+' 個節點、'+fmt(edges.length)+' 條連線｜門檻內 '+fmt(eligible.length)+' 組合作（'+(mode==='top'?'所選主要發明人之間':'此人的全部直接合作對象')+'）；'+(eligible.length>edgeLimit?'圖中僅呈現最強 '+fmt(edgeLimit)+' 條，完整符合門檻的關係在下方清單。':'圖中呈現全部符合門檻的關係。')+'</div>'+(!eligible.length?'<div class="empty">沒有符合門檻的合作連線；可降低共同案件門檻或選擇其他發明人。</div>':'')+invGraphSvg(nodes,edges,person)+'<div class="inv-node-key" aria-label="網路節點姓名">'+nodes.map((p,i)=>'<button type="button" class="inv-person" data-inv-key="'+i+'"><span><b class="inv-node-number">'+(i+1)+'</b> '+esc(p.name)+'</span><b>'+fmt(p.count)+'</b></button>').join('')+'</div><h6 class="inv-pair-heading">合作關係清單</h6><div class="inv-pair-table-wrap"><table class="base-table inv-pair-table"><thead><tr><th>共同發明人 A</th><th>共同發明人 B</th><th>共同案件</th></tr></thead><tbody>'+shown.map((e,i)=>'<tr><td>'+esc(e.a.name)+'</td><td><button type="button" class="inv-link" data-inv-pair-focus="'+i+'">'+esc(e.b.name)+'</button></td><td><button type="button" class="intel-choice" data-inv-edge="'+i+'">'+fmt(e.count)+' 件</button></td></tr>').join('')+'</tbody></table></div><div class="inv-nav"><span>第 '+edgePage+' / '+totalPages+' 頁｜'+fmt(eligible.length)+' 組</span><button type="button" class="intel-choice" data-inv-edge-page="-1" '+(edgePage===1?'disabled':'')+'>上一頁</button><button type="button" class="intel-choice" data-inv-edge-page="1" '+(edgePage===totalPages?'disabled':'')+'>下一頁</button></div>';
+    out.querySelectorAll('[data-inv-node],[data-inv-key]').forEach(b=>{const go=()=>selectPerson(nodes[Number(b.dataset.invNode??b.dataset.invKey)].key);b.onclick=go;if(b.hasAttribute('data-inv-node'))b.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go();}};});
+    out.querySelectorAll('[data-inv-edge]').forEach(b=>b.onclick=()=>{const e=shown[Number(b.dataset.invEdge)];invOpen(e.a.name+' × '+e.b.name+'｜'+invScopeLabel(s.country,code),invPairCases(e.a,e.b));});
+    out.querySelectorAll('[data-inv-pair-focus]').forEach(b=>b.onclick=()=>selectPerson(shown[Number(b.dataset.invPairFocus)].b.key));
+    out.querySelectorAll('[data-inv-edge-page]').forEach(b=>b.onclick=()=>{edgePage+=Number(b.dataset.invEdgePage);draw();out.querySelector('.inv-pair-heading')?.scrollIntoView({block:'nearest'});});
+  }
+  pick.onchange=()=>{s=invScope(pick.value,code);topCache=null;partnerCache=null;page=edgePage=1;draw();};
+  nPick.onchange=()=>{edgePage=1;draw();};minPick.onchange=()=>{edgePage=1;draw();};
+  el.querySelectorAll('[data-inv-net-mode]').forEach(b=>b.onclick=()=>{mode=b.dataset.invNetMode;edgePage=1;draw();});
+  search.oninput=()=>{page=1;renderDirectory();};draw();
+}
+function inventorExtraPanels(){return '<div class="base-visual-subcard intel-card" id="invIpcPanel"></div><div class="base-visual-subcard intel-card" id="invNetworkPanel"></div>';}
+
 function initIntelPanels(root){
   const y=root.querySelector('#intelApplicantYears'),h=root.querySelector('#intelApplicantIpc'),i=root.querySelector('#intelIpcCompare');
   if(y)intelRenderAppYears(y,y.dataset.scope);if(h)intelRenderHeat(h,h.dataset.scope);if(i)intelRenderIpcCompare(i);
+  const ih=root.querySelector('#invIpcPanel'),nw=root.querySelector('#invNetworkPanel');if(ih)invIpcPanel(ih);if(nw)invNetworkPanel(nw);
 }
 
 function applicantRulesFor(){
@@ -1284,7 +1497,10 @@ function baseNodes(){
     ['姓名正規化','先做 Unicode／全半形與空白正規化，並以不分大小寫的姓名 key 合併完全相同名稱。'],
     ['同案重複','同一申請案內重複出現的相同姓名只計一次。'],
     ['TW 中英成對','GPSS 的 TW 發明人若為中英文成對排列，按一組一人處理，避免同一人被中英文各算一次。'],
-    ['跨國姓名差異','不推測跨語言或姓名順序是否為同一人；例如 TW 中文名與 US 英文名不同時，仍分開計算，避免誤合併。']
+    ['跨國姓名差異','不推測跨語言或姓名順序是否為同一人；例如 TW 中文名與 US 英文名不同時，仍分開計算，避免誤合併。'],
+    ['發明人 × IPC 次類','新圖表使用 records.json 的 _發明人正規化、_IPC3 欄位，以國別＋申請號去重，同一姓名及 IPC 次類在同案只計一次。發明人內占比的分母為此人全部參與案件。'],
+    ['共同發明合作','同一申請案內兩個不同的正規化姓名建立無向連線，權重為共同案件數。主要網路只計所選前 N 名之間；全體姓名可查找並查看任一發明人的完整直接合作清單。圖面設節點與連線上限，未畫出的符合條件關係仍可在清單查看。'],
+    ['IPC 合作網路','於各 IPC 次類詳細頁套用相同方法，僅計入該 IPC 範圍的申請案。跨國同一正規化姓名可依既有姓名計數口徑合併，但不進行跨語言身分推論。']
   ];
   const applicantRules=applicantRulesFor();
   const grantRules=[
@@ -1319,7 +1535,7 @@ function baseNodes(){
     ['高峰年度','該 IPC3 年度申請件數最高的年度；若並列最高，取較新的年度。'],
     ['技術名稱',`IPC 三階技術名稱由 Python 隨統計資料輸出；目前版本 ${B.ipc3TitleVersion}，來源標示為 ${B.ipc3TitleSource}。`],
     ['全期／近期比較','使用 records.json 已由 Python 正規化的 _IPC3 欄位及申請年度；不重新推測分類。近期可切換口徑，預設以資料最晚公開／公告年度往前兩年為截止，比較三個申請年度。占比以各期間全部申請案數為分母。'],
-    ['Domain 入口','點選任一 IPC3 會先進入該 IPC 的專利清單；只有載入對應分類 Excel 時，才出現「技術×功效分析」頁籤。']
+    ['Domain 入口','點選任一 IPC3 進入詳細頁，可切換「專利清單」及「發明人合作網路」；只有載入對應分類 Excel 時，才出現「技術×功效分析」頁籤。']
   ];
   const priorityRules=[
     ['解析單位','逐一解析各申請案「優先權」欄中的每個優先權項目並正規化來源。'],
@@ -1331,7 +1547,7 @@ function baseNodes(){
     pool:{title:'專利件數',question:`目前 ${D.company} 納入分析的專利共有多少件？`,metrics:[['專利件數',bfmt(B.pool)],['收錄國別',bfmt(countryChildren.length)],['申請法人名稱數',bfmt(B.applicant_count)],['查看方式','可依國別查看']],children:countryChildren,chartTitle:'專利來源國',chart:donutChart(B.countryPool.filter(x=>x.included&&Number(x.count||0)>0).map(x=>[x.country,Number(x.count||0)])),recordsLabel:'收錄規則',rules:[['公司篩選','先排除不屬於目標公司的誤收資料'],['計數單位','同一申請號只計為一件專利'],['代表專利','同案有公告／核准專利時，優先保留公告／核准案']]},
     active:{title:'申請期間',question:'這批專利從何時開始申請？各國別的申請年度趨勢如何？',metrics:[['最早申請日',B.active_min],['最新申請日',B.active_max],['涵蓋申請年度',`${B.years.length} 年`],['申請量最高年度',py[0]?`${py[0]} 年`:'—']],children:[['申請量最高年度',String(py[0]||'—'),`${bfmt(py[1])} 件申請`,py[0]?{kind:'year',value:py[0],title:`${py[0]} 年申請專利`}:null],['近五年申請量',last?`${r5}–${last}`:'—',`${bfmt(last?sumYearRange(r5,Number(last)):0)} 件申請`,last?{kind:'year_range',start:r5,end:Number(last),title:`近五年申請（${r5}–${last}）`}:null],['近十年申請量',last?`${r10}–${last}`:'—',`${bfmt(last?sumYearRange(r10,Number(last)):0)} 件申請`,last?{kind:'year_range',start:r10,end:Number(last),title:`近十年申請（${r10}–${last}）`}:null],['最近申請年度',String(last||'—'),`${bfmt(last?sumYearRange(Number(last),Number(last)):0)} 件申請`,last?{kind:'year',value:Number(last),title:`${last} 年申請專利`}:null]],chartTitle:'年度申請趨勢：總數與各國別',chart:yearTrendChart(),recordsLabel:'統計方式',rules:[['時間基準','以專利的「申請日」為準'],['計算方式','同一申請案只計一次'],['各國別趨勢','依資料國別（例如 TW、US）分別統計申請年度件數'],['近五／十年','以資料中的最新申請年度往前計算']]},
     grants:{title:'核准概況',question:'這批申請中有多少案件已出現核准／公告公報？各申請年度與國別如何分布？',metrics:[['已核准申請案數',bfmt(B.grantCount)],['已核准案件占比',pct(B.grantShare)],['核准最多申請年度',B.grantPeakYear?`${B.grantPeakYear} 年`:'—'],['主要核准國別',B.grantTopCountry||'—']],summaryNoteHtml:`<div class="note-block"><b>解讀提醒：</b>「已核准案件占比」是目前專利池中已出現核准／公告公報的申請案比例，不等同審查機關的正式核准率；近期申請可能仍在審查中。</div><div class="note-block"><b>年度口徑：</b>下方核准趨勢以「申請年度」排列，用來觀察各年度申請後已有多少案件取得核准／公告狀態。</div>`,children:[['全部已核准申請案',bfmt(B.grantCount),'件已核准申請案',{kind:'granted',value:true,title:'全部已核准申請案'}],['核准最多申請年度',String(B.grantPeakYear||'—'),`${bfmt(B.grantPeakYearCount)} 件已核准`,B.grantPeakYear?{kind:'grant_year',value:Number(B.grantPeakYear),title:`${B.grantPeakYear} 年申請且已核准的專利`}:null],...(B.grantCountries||[]).slice(0,6).map(x=>[x.country,bfmt(x.count),'件已核准申請案',{kind:'grant_country',value:x.country,title:`${x.country} 已核准申請案`}])],chartTitle:'申請年度別核准件數：總數與各國別',chart:grantYearTrendChart(),recordsLabel:'統計方式',rules:grantRules},
-    inventors:{title:'發明人',question:'這批專利涉及多少位不同發明人？主要發明人的活躍年度如何？',metrics:[['不重複發明人數',bfmt(B.inventor_count)],['專利件數',bfmt(B.pool)],['主要用途','觀察研發參與者'],['平均每件發明人數',bfmt(B.inventorMean)]],children:B.topInventors.slice(0,12).map(x=>[x.name,bfmt(x.patent_count),'參與專利',{kind:'inventor',value:x.name,title:`${x.name} 的專利`}]),chartTitle:'主要發明人與活躍年度',chart:barChart(B.topInventors.slice(0,10).map(x=>[x.name,x.patent_count]),'專利件數'),visualHtml:()=>inventorMatrixHtml(B.inventorYearMatrix),recordsLabel:'統計方式',rules:inventorRules},
+    inventors:{title:'發明人',question:'這批專利涉及多少位不同發明人？他們的活躍年度、技術布局與共同發明關係如何？',metrics:[['不重複發明人數',bfmt(B.inventor_count)],['專利件數',bfmt(B.pool)],['主要用途','觀察研發參與者'],['平均每件發明人數',bfmt(B.inventorMean)]],children:B.topInventors.slice(0,12).map(x=>[x.name,bfmt(x.patent_count),'參與專利',{kind:'inventor',value:x.name,title:`${x.name} 的專利`}]),chartTitle:'主要發明人與活躍年度',chart:barChart(B.topInventors.slice(0,10).map(x=>[x.name,x.patent_count]),'專利件數'),visualHtml:()=>inventorMatrixHtml(B.inventorYearMatrix)+inventorExtraPanels(),recordsLabel:'統計方式',rules:inventorRules},
     applicants:applicantNodeFor('ALL',applicantRules),
     citations:{title:'引用專利數',question:'GPSS 原始資料中的「引用專利數」在這批專利中如何分布？',metrics:[['引用專利數中位數',bfmt(B.citation_median)],['引用專利數平均值',bfmt(B.citation_mean)],['中間 50% 範圍',`${bfmt(B.citation_q1)} ～ ${bfmt(B.citation_q3)}`],['引用資料覆蓋率',pct(B.citation_coverage)]],summaryNoteHtml:`<div class="note-block"><b>資料說明：</b>本頁「引用專利數」取自經濟部智慧財產局全球專利檢索系統（Global Patent Search System, GPSS）原始資料欄位。GPSS 為智慧財產局建置的免費專利檢索平台，收錄逾 1.6 億筆國內外專利資料。不同資料庫因資料來源、收錄範圍及更新時間不同，引用數值可能有所差異；本站不另行推定引用方向。</div><div class="note-block"><b>如何解讀：</b>中位數是排序後位於中央的數值，較不易受少數極高值影響；平均值是全部案件的算術平均；「中間 50% 範圍」即 Q1～Q3，表示中間一半案件落在此區間。</div>`,children:[['引用最多',`${bfmt(B.citation_max)} 件`,'查看最高引用案件',{kind:'citation_eq',value:B.citation_max,title:'引用專利數最多的案件'}],['高引用案件',`≥ ${bfmt(B.citation_q3)} 件`,'以 Q3 為門檻',{kind:'citation_gte',value:B.citation_q3,title:'高引用案件'}],['有引用資料',bfmt(B.citation_nonempty),'查看有引用資訊的專利',{kind:'citation_has_data',value:true,title:'有引用資料的專利'}]],chartTitle:'引用專利數分布',chart:barChart(citationBuckets(),'專利件數'),recordsLabel:'統計方式',rules:citationRules},
     ipc3:{title:'IPC 技術領域',question:'企業主要布局在哪些三階 IPC 技術領域？這些領域近年如何變化？',metrics:[['技術領域數',bfmt(B.ipc3Count)],['主要領域',B.ipc3Ranking[0]?ipc3Display(B.ipc3Ranking[0]):'—'],['主要領域占比',B.ipc3Ranking[0]?`${Number(B.ipc3Ranking[0].share_pct||0).toFixed(1)}%`:'—'],['近 5 年成長',B.ipc3Ranking[0]?signedPct(B.ipc3Ranking[0].recent_5y_growth):'—']],children:B.ipc3Ranking.slice(0,12).map(x=>{const title=ipc3Title(x);return [x.ipc3,`${bfmt(x.patent_count)} 件`,`${title?title+'｜':''}占 ${Number(x.share_pct||0).toFixed(1)}%｜近5年 ${bfmt(x.recent_5y_count||0)} 件｜${signedPct(x.recent_5y_growth)}｜${x.peak_year?`${x.peak_year} 年高峰`:'無年度資料'}`,{kind:'ipc3',value:x.ipc3,title:`${ipc3Display(x)} 的專利`,domain_item:x}] }),chartTitle:'主要三階 IPC 年度申請趨勢',chart:ipc3TrendChart(),visualHtml:()=>ipc3LandscapeNote()+intelIpcComparePanel(),recordsLabel:'統計方式',rules:ipc3Rules},
@@ -1400,6 +1616,8 @@ function switchDomainView(name){
   document.querySelectorAll('.domain-view-tab').forEach(b=>b.classList.toggle('active',b.dataset.domainView===name));
   document.getElementById('domainViewPatents').classList.toggle('active',name==='patents');
   document.getElementById('domainViewAnalysis').classList.toggle('active',name==='analysis');
+  document.getElementById('domainViewInventors').classList.toggle('active',name==='inventors');
+  if(name==='inventors'){const p=document.getElementById('domainInventorPanel');if(p.dataset.ipc!==currentDomainIpc3){invNetworkPanel(p,currentDomainIpc3);p.dataset.ipc=currentDomainIpc3;}}
 }
 function switchDomainTab(name){
   document.querySelectorAll('.domain-tab').forEach(b=>b.classList.toggle('active',b.dataset.domainTab===name));
