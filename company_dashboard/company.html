@@ -1729,6 +1729,22 @@ function googlePatentId(value){
   // Google Patents 的美國核准專利使用不補零的專利號，例如 US09999090B2 → US9999090B2。
   const m=id.match(/^US0+(\d+)(B[12])$/);
   if(m)id=`US${m[1]}${m[2]}`;
+  // 韓國 GPSS 公開號：KR10 + 4 位年份 + 7 位流水號 + A。
+  // Google Patents 公開文獻 ID 不含專利種類前綴 10。
+  const krPublication=id.match(/^KR10((?:19|20)\d{2}\d{7})(A\d?)$/);
+  if(krPublication)return `KR${krPublication[1]}${krPublication[2]}`;
+  // 韓國 GPSS 公告號：KR10 + 7 位註冊流水號 + 0000 + B1/B2。
+  // 只移除特定格式的末四位補零，不刪除註冊流水號本身的零。
+  const krGrant=id.match(/^KR(10\d{7})0000(B[12])$/);
+  if(krGrant)return `KR${krGrant[1]}${krGrant[2]}`;
+  // 韓國新型專利：同樣處理公開號前綴 20、註冊號補零。
+  const krUtilityPublication=id.match(/^KR20((?:19|20)\d{2}\d{7})(U\d?)$/);
+  if(krUtilityPublication)return `KR${krUtilityPublication[1]}${krUtilityPublication[2]}`;
+  const krUtilityGrant=id.match(/^KR(20\d{7})0000(Y[12])$/);
+  if(krUtilityGrant)return `KR${krUtilityGrant[1]}${krUtilityGrant[2]}`;
+  // 舊制依年份編號的新型公告（如 1994、1997）：Google Patents 使用二位年份。
+  const krLegacyUtility=id.match(/^KR2019(\d{2}\d{7})(Y1)$/);
+  if(krLegacyUtility)return `KR${krLegacyUtility[1]}${krLegacyUtility[2]}`;
   return id;
 }
 function normalizePubDate(value){
