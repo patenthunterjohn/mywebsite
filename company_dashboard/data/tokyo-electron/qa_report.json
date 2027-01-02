@@ -1,0 +1,4514 @@
+{
+  "schema_version": "1.0",
+  "generator_version": "patent_html_pipeline_v2.6.8.9",
+  "build_id": "20270102_205435",
+  "company": "Tokyo Electron",
+  "output_mode": "shared-site",
+  "status": "WARN",
+  "checks": [
+    {
+      "id": "patent_pool",
+      "status": "PASS",
+      "message": "公司專利池 37,729 件",
+      "metrics": {
+        "pool_size": 37729
+      }
+    },
+    {
+      "id": "company_filter",
+      "status": "PASS",
+      "message": "公司過濾後保留 37,729 件申請案",
+      "metrics": {
+        "enabled": true,
+        "company": "Tokyo Electron",
+        "aliases": [
+          "東京エレクトロン株式会社",
+          "東京威力科創股份有限公司",
+          "日商東京威力科創股份有限公司",
+          "TOKYO ELECTRON LTD",
+          "日立東京エレクトロニクス株式会社",
+          "HITACHI TOKYO ELECTRON CO LTD",
+          "東京威力科創有限公司",
+          "東京エレクトロン東北株式会社",
+          "東京エレクトロン九州株式会社",
+          "東京エレクトロン山梨株式会社",
+          "東京電子股份有限公司",
+          "TOKYO ELECTRON SAGAMI LTD",
+          "東京電子工業株式会社",
+          "東京エレクトロンデバイス株式会社",
+          "東京エレクトロン相模株式会社",
+          "東京電子東北股份有限公司",
+          "東京電子九州股份有限公司",
+          "東京エレクトロンエフイー株式会社",
+          "岩谷産業株式会社",
+          "東京エレクトロンAT株式会社",
+          "東京エレクトロンエイ.ティー株式会社",
+          "物質研究公司",
+          "NIPPON TELEGR & TELEPH CORP <NTT>東京エレクトロン株式会社",
+          "日商東京電子股份有限公司",
+          "東京電力股份有限公司",
+          "東京電子有限公司",
+          "株式会社NEOMAXマテリアル"
+        ],
+        "raw_row_count": 56311,
+        "kept_row_count": 55896,
+        "excluded_row_count": 415,
+        "raw_application_count": 38087,
+        "kept_application_count": 37729,
+        "excluded_application_count": 358,
+        "excluded_samples": [
+          {
+            "_資料國別": "TW",
+            "申請號": "TW103102168",
+            "公開/公告號": "TWI615895B",
+            "專利名稱": "自基板移除碳物質之製程;PROCESS FOR REMOVING CARBON MATERIAL FROM SUBSTRATES",
+            "申請人": "東京電子ＦＳＩ股份有限公司;TEL FSI INC.",
+            "第一申請人": "東京電子ＦＳＩ股份有限公司;TEL FSI INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW104129088",
+            "公開/公告號": "TWI615908B",
+            "專利名稱": "用於基板之射束處理的處理氣體增強;PROCESS GAS ENHANCEMENT FOR BEAM TREATMENT OF A SUBSTRATE",
+            "申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC.",
+            "第一申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW106120818",
+            "公開/公告號": "TWI649460B",
+            "專利名稱": "濕式處理系統及其操作方法;WET PROCESSING SYSTEM AND METHOD OF OPERATING",
+            "申請人": "美商東京威力科創奈克斯股份有限公司;TEL NEXX, INC.",
+            "第一申請人": "美商東京威力科創奈克斯股份有限公司;TEL NEXX, INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW106120822",
+            "公開/公告號": "TWI649834B",
+            "專利名稱": "濕式處理系統用工件裝載器;WORKPIECE LOADER FOR A WET PROCESSING SYSTEM",
+            "申請人": "美商東京威力科創奈克斯股份有限公司;TEL NEXX, INC.",
+            "第一申請人": "美商東京威力科創奈克斯股份有限公司;TEL NEXX, INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW106120815",
+            "公開/公告號": "TWI656599B",
+            "專利名稱": "濕式處理系統用工件固持器;WORKPIECE HOLDER FOR A WET PROCESSING SYSTEM",
+            "申請人": "美商東京威力科創奈克斯股份有限公司;TEL NEXX, INC.",
+            "第一申請人": "美商東京威力科創奈克斯股份有限公司;TEL NEXX, INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW104132806",
+            "公開/公告號": "TWI678721B",
+            "專利名稱": "以低溫流體混合物處理基板的系統及方法;SYSTEMS AND METHODS FOR TREATING SUBSTRATES WITH CRYOGENIC FLUID MIXTURES",
+            "申請人": "美商東京威力科創ＦＳＩ股份有限公司;TEL FSI, INC.",
+            "第一申請人": "美商東京威力科創ＦＳＩ股份有限公司;TEL FSI, INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW104132801",
+            "公開/公告號": "TWI681437B",
+            "專利名稱": "以低溫流體混合物處理基板的系統及方法;SYSTEMS AND METHODS FOR TREATING SUBSTRATES WITH CRYOGENIC FLUID MIXTURES",
+            "申請人": "美商東京威力科創ＦＳＩ股份有限公司;TEL FSI, INC.",
+            "第一申請人": "美商東京威力科創ＦＳＩ股份有限公司;TEL FSI, INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW104132812",
+            "公開/公告號": "TWI685876B",
+            "專利名稱": "以低溫流體混合物處理基板的系統及方法;SYSTEMS AND METHODS FOR TREATING SUBSTRATES WITH CRYOGENIC FLUID MIXTURES",
+            "申請人": "美商東京威力科創ＦＳＩ股份有限公司;TEL FSI, INC.",
+            "第一申請人": "美商東京威力科創ＦＳＩ股份有限公司;TEL FSI, INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW104132791",
+            "公開/公告號": "TWI707729B",
+            "專利名稱": "以低溫流體混合物處理基板的系統及方法;SYSTEMS AND METHODS FOR TREATING SUBSTRATES WITH CRYOGENIC FLUID MIXTURES",
+            "申請人": "美商東京威力科創ＦＳＩ股份有限公司;TEL FSI, INC.",
+            "第一申請人": "美商東京威力科創ＦＳＩ股份有限公司;TEL FSI, INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW107103021",
+            "公開/公告號": "TWI759412B",
+            "專利名稱": "用以旋轉及平移處理室中之基板的系統及方法;SYSTEMS AND METHODS FOR ROTATING AND TRANSLATING A SUBSTRATE IN A PROCESS CHAMBER",
+            "申請人": "美商東京威力科創FSI股份有限公司;TEL FSI, INC.",
+            "第一申請人": "美商東京威力科創FSI股份有限公司;TEL FSI, INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW106142863",
+            "公開/公告號": "TWI760394B",
+            "專利名稱": "用於半導體元件製造的晶圓邊緣升降銷設計;WAFER EDGE LIFT PIN DESIGN FOR MANUFACTURING A SEMICONDUCTOR DEVICE",
+            "申請人": "美商東京威力科創ＦＳＩ股份有限公司;TEL FSI, INC.",
+            "第一申請人": "美商東京威力科創ＦＳＩ股份有限公司;TEL FSI, INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW106141093",
+            "公開/公告號": "TWI765936B",
+            "專利名稱": "用以對處理腔室中之微電子基板進行處理的平移與旋轉夾頭;TRANSLATING AND ROTATING CHUCK FOR PROCESSING MICROELECTRONIC SUBSTRATES IN A PROCESS CHAMBER",
+            "申請人": "美商東京威力科創ＦＳＩ股份有限公司;TEL FSI, INC.",
+            "第一申請人": "美商東京威力科創ＦＳＩ股份有限公司;TEL FSI, INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW106138527",
+            "公開/公告號": "TWI766897B",
+            "專利名稱": "用於處理一微電子基板的設備及其方法;AN APPARATUS FOR TREATING A MICROELECTRONIC SUBSTRATE AND METHOD THEREOF",
+            "申請人": "美商東京威力科創ＦＳＩ股份有限公司;TEL FSI, INC.",
+            "第一申請人": "美商東京威力科創ＦＳＩ股份有限公司;TEL FSI, INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW107128741",
+            "公開/公告號": "TWI774825B",
+            "專利名稱": "用於處理微電子基板的設備;AN APPARATUS FOR TREATING A MICROELECTRONIC SUBSTRATE",
+            "申請人": "美商東京威力科創ＦＳＩ股份有限公司;TEL FSI, INC.",
+            "第一申請人": "美商東京威力科創ＦＳＩ股份有限公司;TEL FSI, INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW107100711",
+            "公開/公告號": "TWI783962B",
+            "專利名稱": "工件處理設備及方法;APPARATUS AND METHOD FOR PROCESSING WORKPIECE",
+            "申請人": "美商東京威力科創艾派恩股份有限公司;TEL EPION INC.",
+            "第一申請人": "美商東京威力科創艾派恩股份有限公司;TEL EPION INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW110133137",
+            "公開/公告號": "TWI887483B",
+            "專利名稱": "利用氣體團簇離子束的圖案增強;PATTERN ENHANCEMENT USING A GAS CLUSTER ION BEAM",
+            "申請人": "美商東京威力科創美國製造與工程公司;TEL MANUFACTURING AND ENGINEERING OF AMERICA, INC.",
+            "第一申請人": "美商東京威力科創美國製造與工程公司;TEL MANUFACTURING AND ENGINEERING OF AMERICA, INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW110114309",
+            "公開/公告號": "TWI922466B",
+            "專利名稱": "用於聚焦射束處理的晶圓掃描設備及方法;WAFER SCANNING APPARATUS AND METHOD FOR FOCUSED BEAM PROCESSING",
+            "申請人": "美商東京威力科創美國製造與工程公司;TEL MANUFACTURING AND ENGINEERING OF AMERICA, INC.",
+            "第一申請人": "美商東京威力科創美國製造與工程公司;TEL MANUFACTURING AND ENGINEERING OF AMERICA, INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW111123667",
+            "公開/公告號": "TWI924892B",
+            "專利名稱": "用於實施用以量測環形振盪器之可擴充之數位基礎設施的裝置及方法;APPARATUS AND METHOD FOR IMPLEMENTING A SCALABLE DIGITAL INFRASTRUCTURE FOR MEASURING RING OSCILLATORS",
+            "申請人": "美商東京威力科創美國控股公司;TOKYO ELECTRON U.S. HOLDINGS, INC.",
+            "第一申請人": "美商東京威力科創美國控股公司;TOKYO ELECTRON U.S. HOLDINGS, INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW111123697",
+            "公開/公告號": "TWI935117B",
+            "專利名稱": "用於在測試電路上設定精確電壓之設備及方法;APPARATUS AND METHOD FOR SETTING A PRECISE VOLTAGE ON TEST CIRCUITS",
+            "申請人": "美商東京威力科創美國控股公司;TOKYO ELECTRON U.S. HOLDINGS, INC.",
+            "第一申請人": "美商東京威力科創美國控股公司;TOKYO ELECTRON U.S. HOLDINGS, INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW111115780",
+            "公開/公告號": "TWI936205B",
+            "專利名稱": "處理基板的方法及設備;METHOD AND APPARATUS FOR PROCESSING A SUBSTRATE",
+            "申請人": "美商東京威力科創美國製造與工程公司;TEL MANUFACTURING AND ENGINEERING OF AMERICA, INC.",
+            "第一申請人": "美商東京威力科創美國製造與工程公司;TEL MANUFACTURING AND ENGINEERING OF AMERICA, INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW091132255",
+            "公開/公告號": "TW200305953A",
+            "專利名稱": "半導體裝置之製造方法及半導體裝置;Manufacturing method semiconductor device and semiconductor device",
+            "申請人": "日立製作所股份有限公司;HITACHI, LTD.;日立東京電子股份有限公司;HITACHI TOKYO ELECTRONICS CO., LTD.",
+            "第一申請人": "日立製作所股份有限公司;HITACHI, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW092106695",
+            "公開/公告號": "TW200308166A",
+            "專利名稱": "可讀出複數區域之成像裝置及方法;IMAGING APPARATUS AND METHOD CAPABLE OF READING OUT A PLURALITY OF REGIONS",
+            "申請人": "東京電子工業股份有限公司;TOKYO ELECTRONIC INDUSTRY CO., LTD.",
+            "第一申請人": "東京電子工業股份有限公司;TOKYO ELECTRONIC INDUSTRY CO., LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW092113874",
+            "公開/公告號": "TW200403961A",
+            "專利名稱": "具備擋板之電漿產生裝置;BAFFLE PLATED AND PLASMA ETCHING DEVICE HAVING SAME",
+            "申請人": "東京威力科創韓國有限公司;TOKYO ELECTRON KOREA LTD.",
+            "第一申請人": "東京威力科創韓國有限公司;TOKYO ELECTRON KOREA LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW092126912",
+            "公開/公告號": "TW200500613A",
+            "專利名稱": "顯示面板查驗裝置及查驗方法;DISPLAY PANEL INSPECTION APPARATUS AND INSPECTION METHOD",
+            "申請人": "東京電子工業股份有限公司;TOKYO ELECTRONIC INDUSTRY CO., LTD.",
+            "第一申請人": "東京電子工業股份有限公司;TOKYO ELECTRONIC INDUSTRY CO., LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW093110997",
+            "公開/公告號": "TW200506690A",
+            "專利名稱": "技術判定方法、技術判定系統、技術判定伺服器、技術判定客戶以及技術判定評估板;SKILL DETERMINATION METHOD, SKILL DETERMINATION SYSTEM, SKILL DETERMINATION SERVER, SKILL DETERMINATION CLIENT AND SKILL DETERMINATION EVALUATION BOARD",
+            "申請人": "東京威力科創迪拜思股份有限公司;TOKYO ELECTRON DEVICE LIMITED",
+            "第一申請人": "東京威力科創迪拜思股份有限公司;TOKYO ELECTRON DEVICE LIMITED"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW094105112",
+            "公開/公告號": "TW200534584A",
+            "專利名稱": "可程式化邏輯電路控制裝置,可程式化邏輯電路控制方法及程式;PROGRAMMABLE LOGIC CIRCUIT CONTROL APPARATUS, PROGRAMMABLE LOGIC CIRCUIT CONTROL METHOD AND PROGRAM",
+            "申請人": "東京威力科創迪拜思股份有限公司;TOKYO ELECTRON DEVICE LIMITED",
+            "第一申請人": "東京威力科創迪拜思股份有限公司;TOKYO ELECTRON DEVICE LIMITED"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW094138040",
+            "公開/公告號": "TW200629807A",
+            "專利名稱": "網路系統、主控裝置、從屬裝置、網路系統之起動控制方法;NETWORK SYSTEM, MASTER DEVICE, SLAVE DEVICE, AND START-UP CONTROL METHOD FOR NETWORK SYSTEM",
+            "申請人": "東京威力科創迪拜思股份有限公司;TOKYO ELECTRON DEVICE LIMITED",
+            "第一申請人": "東京威力科創迪拜思股份有限公司;TOKYO ELECTRON DEVICE LIMITED"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW095106867",
+            "公開/公告號": "TW200636741A",
+            "專利名稱": "儲存裝置,記憶體區塊管理方法及程式;STORAGE DEVICE, MEMORY BLOCK MANAGING METHOD, AND PROGRAM",
+            "申請人": "東京威力科創迪拜思股份有限公司;TOKYO ELECTRON DEVICE LIMITED",
+            "第一申請人": "東京威力科創迪拜思股份有限公司;TOKYO ELECTRON DEVICE LIMITED"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW095111563",
+            "公開/公告號": "TW200643713A",
+            "專利名稱": "儲存元件、記憶體管理裝置、記憶體管理方法及程式;STORAGE DEVICE, MEMORY MANAGING APPARATUS, MEMORY MANAGING METHOD, AND PROGRAM",
+            "申請人": "東京威力科創迪拜思股份有限公司;TOKYO ELECTRON DEVICE LIMITED",
+            "第一申請人": "東京威力科創迪拜思股份有限公司;TOKYO ELECTRON DEVICE LIMITED"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW097137287",
+            "公開/公告號": "TW200921790A",
+            "專利名稱": "半導體裝置中之漏電性能的改善及電遷移最小化的方法;METHOD TO IMPROVE ELECTRICAL LEAKAGE PERFORMANCE AND TO MINIMIZE ELECTROMIGRATION IN SEMICONDUCTOR DEVICES",
+            "申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC.",
+            "第一申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW097133908",
+            "公開/公告號": "TW200926206A",
+            "專利名稱": "利用氣體團簇離子束修正工作件之特徵部的方法;METHODS FOR MODIFYING FEATURES OF A WORKPIECE USING A GAS CLUSTER ION BEAM",
+            "申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC.",
+            "第一申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW097128890",
+            "公開/公告號": "TW200926244A",
+            "專利名稱": "利用氣體團簇離子束處理工作件之設備與方法;APPARATUS AND METHODS FOR TREATING A WORKPIECE USING A GAS CLUSTER ION BEAM",
+            "申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC.",
+            "第一申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW097129284",
+            "公開/公告號": "TW200931475A",
+            "專利名稱": "多數基板之特定位置處理時增大處理量的方法及系統;METHOD AND SYSTEM FOR INCREASING THROUGHPUT DURING LOCATION SPECIFIC PROCESSING OF A PLURALITY OF SUBSTRATES",
+            "申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC.",
+            "第一申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW097137525",
+            "公開/公告號": "TW200936798A",
+            "專利名稱": "利用氣體團簇離子束進行薄膜沉積之方法;METHOD FOR DEPOSITING FILMS USING GAS CLUSTER ION BEAM PROCESSING",
+            "申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC.",
+            "第一申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW097137281",
+            "公開/公告號": "TW200938643A",
+            "專利名稱": "利用氣體團簇離子束進行方向性沉積之方法;METHOD FOR DIRECTIONAL DEPOSITION USING A GAS CLUSTER ION BEAM",
+            "申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC.",
+            "第一申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW097137271",
+            "公開/公告號": "TW200941644A",
+            "專利名稱": "半導體裝置中之銅／介電質界面的改善方法;METOHD TO IMPROVE A COPPER/DIELECTRIC INTERFACE IN SEMICONDUCTOR DEVICES",
+            "申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC.",
+            "第一申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW098108596",
+            "公開/公告號": "TW200944611A",
+            "專利名稱": "利用氣體團簇離子集束進行碳化矽薄膜沉積之方法與系統;METHOD AND SYSTEM FOR DEPOSITING SILICON CARBIDE FILM USING A GAS CLUSTER ION BEAM",
+            "申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC.",
+            "第一申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW097147091",
+            "公開/公告號": "TW200947498A",
+            "專利名稱": "由氣體混合物形成之氣體團簇離子束的控制方法與裝置;METHOD AND APPARATUS FOR CONTROLLING A GAS CLUSTER ION BEAM FORMED FROM A GAS MIXTURE",
+            "申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC.",
+            "第一申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW098121221",
+            "公開/公告號": "TW201001538A",
+            "專利名稱": "利用氣體團簇離子束進行薄膜成長之方法與系統;METHOD AND SYSTEM FOR GROWING A THIN FILM USING A GAS CLUSTER ION BEAM",
+            "申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC.",
+            "第一申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW098134388",
+            "公開/公告號": "TW201025504A",
+            "專利名稱": "用以改善半導體裝置之漏電性能及將半導體裝置中之電遷移減至最小的方法;METHOD TO IMPROVE ELECTRICAL LEAKAGE PERFORMANCE AND TO MINIMIZE ELECTROMIGRATION IN SEMICONDUCTOR DEVICES",
+            "申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC.",
+            "第一申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW099103572",
+            "公開/公告號": "TW201034117A",
+            "專利名稱": "利用氣體團簇離子束成長製程形成渠溝隔離之方法;METHOD FOR FORMING TRENCH ISOLATION USING A GAS CLUSTER ION BEAM GROWTH PROCESS",
+            "申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC.",
+            "第一申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW099104376",
+            "公開/公告號": "TW201039370A",
+            "專利名稱": "利用由多氣體噴嘴形成之氣體團簇離子束照射基板之方法;METHOD OF IRRADIATING SUBSTRATE WITH GAS CLUSTER ION BEAM FORMED FROM MULTIPLE GAS NOZZLES",
+            "申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC.",
+            "第一申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW099103188",
+            "公開/公告號": "TW201110182A",
+            "專利名稱": "多噴嘴氣體團簇離子束系統及其操作方法;MULTIPLE NOZZLE GAS CLUSTER ION BEAM SYSTEM",
+            "申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC.",
+            "第一申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW099104377",
+            "公開/公告號": "TW201114928A",
+            "專利名稱": "利用氣體團簇離子束處理之超薄膜形成;ULTRA-THIN FILM FORMATION USING GAS CLUSTER ION BEAM PROCESSING",
+            "申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC.",
+            "第一申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW099109971",
+            "公開/公告號": "TW201115616A",
+            "專利名稱": "藉由氣體團簇離子束處理方式修正材料層之方法;METHOD FOR MODIFYING A MATERIAL LAYER USING GAS CLUSTER ION BEAM PROCESSING",
+            "申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC.",
+            "第一申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW100105787",
+            "公開/公告號": "TW201135954A",
+            "專利名稱": "紫外線感測器、及其製造方法;Ultraviolet sensor and method for manufacturing same",
+            "申請人": "日本輕金屬股份有限公司;NIPPON LIGHT METAL COMPANY, LTD.;東京電子元件技術股份有限公司;TOHNIC INC.",
+            "第一申請人": "日本輕金屬股份有限公司;NIPPON LIGHT METAL COMPANY, LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW100109757",
+            "公開/公告號": "TW201201240A",
+            "專利名稱": "設有快速氣體切換設備之氣體團簇離子束系統;GAS CLUSTER ION BEAM SYSTEM WITH RAPID GAS SWITCHING APPARATUS",
+            "申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC.",
+            "第一申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW100141041",
+            "公開/公告號": "TW201239369A",
+            "專利名稱": "電子機器之變動電場耐性檢查裝置、電子機器之變動電場耐性檢查方法;Device for inspecting electric field variation resistance of electronic devices and method for detecting electric field variation resistance of electronic devices",
+            "申請人": "東京電子交易股份有限公司;TOKYO ELECTRONICS TRADING CO., LTD.",
+            "第一申請人": "東京電子交易股份有限公司;TOKYO ELECTRONICS TRADING CO., LTD."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW101130147",
+            "公開/公告號": "TW201327666A",
+            "專利名稱": "用以達成多種材料之目標蝕刻處理指標的氣體團簇離子束蝕刻方法;GAS CLUSTER ION BEAM ETCHING PROCESS FOR ACHIEVING TARGET ETCH PROCESS METRICS FOR MULTIPLE MATERIALS",
+            "申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC.",
+            "第一申請人": "東京威力科創艾派恩股份有限公司;TEL EPION INC."
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW102116793",
+            "公開/公告號": "TW201403852A",
+            "專利名稱": "對於光致劣化具有改良抗性之矽基太陽能電池;SILICON-BASED SOLAR CELLS WITH IMPROVED RESISTANCE TO LIGHT-INDUCED DEGRADATION",
+            "申請人": "東京威力科創太陽能股份有限公司;TEL SOLAR AG",
+            "第一申請人": "東京威力科創太陽能股份有限公司;TEL SOLAR AG"
+          }
+        ],
+        "entity_resolution": {
+          "enabled": true,
+          "company": "Tokyo Electron",
+          "target_names": [
+            "Tokyo Electron",
+            "東京エレクトロン",
+            "東京威力科創",
+            "東京電子"
+          ],
+          "anchor": "東京エレクトロン株式会社",
+          "anchor_application_count": 23855,
+          "confirmed_entity_count": 27,
+          "candidate_entity_count": 42,
+          "excluded_target_entity_count": 3,
+          "group_only_application_count": 0,
+          "candidate_application_count": 346,
+          "unresolved_target_text_application_count": 358,
+          "manual_aliases": [
+            "東京エレクトロン",
+            "東京威力科創",
+            "東京電子"
+          ],
+          "manual_excludes": [],
+          "confirmed_entities": [
+            {
+              "name": "東京エレクトロン株式会社",
+              "match_aliases": [
+                "GOTO NAOHISA",
+                "HOSIDEN CORP",
+                "SUMITOMO OSAKA CEMENT CO LTD",
+                "Samsung Electronics Co.,Ltd.",
+                "TEL KYUSHU KK",
+                "TOKYO ELECTRON KK",
+                "TOKYO ELECTRON LTD",
+                "TOKYO EREKUTORON KK"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 123.0,
+              "application_count": 23855,
+              "year_min": 1980,
+              "year_max": 2026,
+              "relative_to_anchor_pct": 100.0,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 100.0,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "frequency>=2%_of_anchor",
+                "inventor_overlap>=25%",
+                "ipc_overlap>=50%",
+                "year_overlap_or_adjacent",
+                "primary_anchor"
+              ]
+            },
+            {
+              "name": "東京威力科創股份有限公司",
+              "match_aliases": [
+                "TOKYO ELECTRON LIMITED",
+                "TOKYO ELECTRON LTD."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 113.0,
+              "application_count": 5273,
+              "year_min": 1995,
+              "year_max": 2017,
+              "relative_to_anchor_pct": 22.104,
+              "inventor_overlap_pct": 3.46,
+              "ipc_jaccard_pct": 53.19,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "frequency>=2%_of_anchor",
+                "inventor_overlap>=2%",
+                "ipc_overlap>=50%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "日商東京威力科創股份有限公司",
+              "match_aliases": [
+                "TOKYO ELECTRON LIMITED",
+                "TOKYO ELECTRON LTD."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 108.0,
+              "application_count": 5159,
+              "year_min": 2012,
+              "year_max": 2026,
+              "relative_to_anchor_pct": 21.626,
+              "inventor_overlap_pct": 0.83,
+              "ipc_jaccard_pct": 51.05,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "frequency>=2%_of_anchor",
+                "ipc_overlap>=50%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "TOKYO ELECTRON LTD",
+              "match_aliases": [],
+              "local_name_available": false,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 120.0,
+              "application_count": 1644,
+              "year_min": 1977,
+              "year_max": 2006,
+              "relative_to_anchor_pct": 6.892,
+              "inventor_overlap_pct": 73.5,
+              "ipc_jaccard_pct": 44.01,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "frequency>=2%_of_anchor",
+                "inventor_overlap>=25%",
+                "ipc_overlap>=20%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "日立東京エレクトロニクス株式会社",
+              "match_aliases": [
+                "HITACHI TOKYO ELECTRON CO LTD",
+                "HITACHI TOKYO EREKUTORONIKUSU KK"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 86.0,
+              "application_count": 598,
+              "year_min": 1984,
+              "year_max": 1998,
+              "relative_to_anchor_pct": 2.507,
+              "inventor_overlap_pct": 4.94,
+              "ipc_jaccard_pct": 31.67,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=2%_of_anchor",
+                "inventor_overlap>=2%",
+                "ipc_overlap>=20%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "HITACHI TOKYO ELECTRON CO LTD",
+              "match_aliases": [],
+              "local_name_available": false,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 86.0,
+              "application_count": 494,
+              "year_min": 1985,
+              "year_max": 1991,
+              "relative_to_anchor_pct": 2.071,
+              "inventor_overlap_pct": 5.96,
+              "ipc_jaccard_pct": 27.14,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=2%_of_anchor",
+                "inventor_overlap>=2%",
+                "ipc_overlap>=20%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京威力科創有限公司",
+              "match_aliases": [
+                "TOKYO ELECTRON LIMITED"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 102.0,
+              "application_count": 356,
+              "year_min": 1994,
+              "year_max": 2003,
+              "relative_to_anchor_pct": 1.492,
+              "inventor_overlap_pct": 3.97,
+              "ipc_jaccard_pct": 14.86,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "frequency>=0.5%_of_anchor",
+                "inventor_overlap>=2%",
+                "ipc_overlap>=5%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京エレクトロン東北株式会社",
+              "match_aliases": [
+                "TEL TOHOKU KK",
+                "TOKYO ELECTRON TOHOKU KK",
+                "TOKYO ELECTRON TOHOKU LTD",
+                "TOKYO EREKUTORON TOHOKU KK"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 88.0,
+              "application_count": 337,
+              "year_min": 1984,
+              "year_max": 2000,
+              "relative_to_anchor_pct": 1.413,
+              "inventor_overlap_pct": 86.76,
+              "ipc_jaccard_pct": 17.03,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=0.5%_of_anchor",
+                "inventor_overlap>=25%",
+                "ipc_overlap>=5%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京エレクトロン九州株式会社",
+              "match_aliases": [
+                "TEL KYUSHU KK",
+                "TOKYO ELECTRON KYUSHU KK",
+                "TOKYO EREKUTORON KYUSHU KK"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 91.0,
+              "application_count": 320,
+              "year_min": 1987,
+              "year_max": 1996,
+              "relative_to_anchor_pct": 1.341,
+              "inventor_overlap_pct": 98.65,
+              "ipc_jaccard_pct": 20.0,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=0.5%_of_anchor",
+                "inventor_overlap>=25%",
+                "ipc_overlap>=20%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京エレクトロン山梨株式会社",
+              "match_aliases": [
+                "TEL YAMANASHI KK",
+                "TOKYO ELECTRON YAMANASHI KK",
+                "TOKYO ELECTRON YAMANASHI LTD",
+                "TOKYO EREKUTORON YAMANASHI KK"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 88.0,
+              "application_count": 285,
+              "year_min": 1984,
+              "year_max": 1999,
+              "relative_to_anchor_pct": 1.195,
+              "inventor_overlap_pct": 96.74,
+              "ipc_jaccard_pct": 16.73,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=0.5%_of_anchor",
+                "inventor_overlap>=25%",
+                "ipc_overlap>=5%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京電子股份有限公司",
+              "match_aliases": [
+                "FERNG,LIAN-SHING",
+                "TOKYO ELECTRON KYUSHU KK",
+                "TOKYO ELECTRON LIMITED",
+                "TOKYO ELECTRON LTD.",
+                "TOKYO ELECTRON YAMANASHI KK"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 102.0,
+              "application_count": 276,
+              "year_min": 1991,
+              "year_max": 2013,
+              "relative_to_anchor_pct": 1.157,
+              "inventor_overlap_pct": 2.81,
+              "ipc_jaccard_pct": 15.94,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "frequency>=0.5%_of_anchor",
+                "inventor_overlap>=2%",
+                "ipc_overlap>=5%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "TOKYO ELECTRON SAGAMI LTD",
+              "match_aliases": [],
+              "local_name_available": false,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 88.0,
+              "application_count": 158,
+              "year_min": 1989,
+              "year_max": 1991,
+              "relative_to_anchor_pct": 0.662,
+              "inventor_overlap_pct": 84.72,
+              "ipc_jaccard_pct": 8.36,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=0.5%_of_anchor",
+                "inventor_overlap>=25%",
+                "ipc_overlap>=5%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京電子工業株式会社",
+              "match_aliases": [
+                "TOKYO DENSHI KOGYO KK",
+                "TOKYO ELECTR0NIC IND CO LTD",
+                "TOKYO ELECTRON IND CO LTD",
+                "TOKYO ELECTRONIC IND CO"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 78.0,
+              "application_count": 150,
+              "year_min": 1985,
+              "year_max": 2011,
+              "relative_to_anchor_pct": 0.629,
+              "inventor_overlap_pct": 2.4,
+              "ipc_jaccard_pct": 18.9,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=0.5%_of_anchor",
+                "inventor_overlap>=2%",
+                "ipc_overlap>=5%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京エレクトロンデバイス株式会社",
+              "match_aliases": [
+                "TOKYO ELECTRON DEVICE LTD"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 83.0,
+              "application_count": 74,
+              "year_min": 1994,
+              "year_max": 2025,
+              "relative_to_anchor_pct": 0.31,
+              "inventor_overlap_pct": 25.66,
+              "ipc_jaccard_pct": 11.23,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=0.1%_of_anchor",
+                "inventor_overlap>=25%",
+                "ipc_overlap>=5%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京エレクトロン相模株式会社",
+              "match_aliases": [
+                "TOKYO ELECTRON SAGAMI LTD"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 83.0,
+              "application_count": 36,
+              "year_min": 1986,
+              "year_max": 1992,
+              "relative_to_anchor_pct": 0.151,
+              "inventor_overlap_pct": 89.47,
+              "ipc_jaccard_pct": 5.09,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=0.1%_of_anchor",
+                "inventor_overlap>=25%",
+                "ipc_overlap>=5%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京電子東北股份有限公司",
+              "match_aliases": [
+                "TOKYO ELECTRON LTD.",
+                "TOKYO ELECTRON TOHOKU KK",
+                "TOKYO ELECTRON TOHOKU LTD",
+                "TOKYO ELECTRON TOHOKU LTD.",
+                "TOKYO ELECTRONIC TOHOKU KK"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 90.0,
+              "application_count": 33,
+              "year_min": 1993,
+              "year_max": 1995,
+              "relative_to_anchor_pct": 0.138,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 4.0,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "frequency>=0.1%_of_anchor",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京電子九州股份有限公司",
+              "match_aliases": [
+                "TOKYO ELECTRON KYUSHU LTD",
+                "TOKYO ELECTRON LIMITED"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 90.0,
+              "application_count": 28,
+              "year_min": 1993,
+              "year_max": 1995,
+              "relative_to_anchor_pct": 0.117,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 3.27,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "frequency>=0.1%_of_anchor",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京エレクトロンエフイー株式会社",
+              "match_aliases": [
+                "TOKYO ELECTRO F II KK",
+                "TOKYO ELECTRON EFUII KK",
+                "TOKYO ELECTRON F II KK"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 19,
+              "year_min": 1993,
+              "year_max": 1995,
+              "relative_to_anchor_pct": 0.08,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 4.0,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "岩谷産業株式会社",
+              "match_aliases": [
+                "IWATANI INTERNATL CORP",
+                "TOKYO ELECTRON LTD"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 11,
+              "year_min": 2010,
+              "year_max": 2019,
+              "relative_to_anchor_pct": 0.046,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 1.82,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京エレクトロンAT株式会社",
+              "match_aliases": [
+                "TOKYO ELECTRON AT LTD"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 8,
+              "year_min": 1998,
+              "year_max": 2008,
+              "relative_to_anchor_pct": 0.034,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 2.18,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京エレクトロンエイ.ティー株式会社",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 4,
+              "year_min": 1997,
+              "year_max": 1999,
+              "relative_to_anchor_pct": 0.017,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 1.82,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "物質研究公司",
+              "match_aliases": [
+                "TOKYO ELECTRON LIMITED"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 85.0,
+              "application_count": 2,
+              "year_min": 1995,
+              "year_max": 1995,
+              "relative_to_anchor_pct": 0.008,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.73,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "NIPPON TELEGR & TELEPH CORP <NTT>東京エレクトロン株式会社",
+              "match_aliases": [
+                "TOKYO ELECTRON LTD"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 1994,
+              "year_max": 1994,
+              "relative_to_anchor_pct": 0.004,
+              "inventor_overlap_pct": 60.0,
+              "ipc_jaccard_pct": 0.73,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "日商東京電子股份有限公司",
+              "match_aliases": [
+                "TOKYO ELECTRON LIMITED"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 85.0,
+              "application_count": 1,
+              "year_min": 2018,
+              "year_max": 2018,
+              "relative_to_anchor_pct": 0.004,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.36,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京電力股份有限公司",
+              "match_aliases": [
+                "TOKYO ELECTRON LIMITED"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 85.0,
+              "application_count": 1,
+              "year_min": 2007,
+              "year_max": 2007,
+              "relative_to_anchor_pct": 0.004,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.36,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京電子有限公司",
+              "match_aliases": [
+                "TOKYO ELECTRON LIMITED"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 85.0,
+              "application_count": 1,
+              "year_min": 2009,
+              "year_max": 2009,
+              "relative_to_anchor_pct": 0.004,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.36,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "株式会社NEOMAXマテリアル",
+              "match_aliases": [
+                "TOKYO ELECTRON LTD"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2003,
+              "year_max": 2003,
+              "relative_to_anchor_pct": 0.004,
+              "inventor_overlap_pct": 83.33,
+              "ipc_jaccard_pct": 0.73,
+              "reasons": [
+                "name_match=1.00",
+                "organization_marker",
+                "exact_core_name",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            }
+          ],
+          "candidate_entities": [
+            {
+              "name": "トーキョー エレクトロン ユーエス ホールディングス,インコーポレーテッド",
+              "match_aliases": [
+                "TOKYO ELECTRON U S HOLDINGS INC",
+                "Tokyo Electron U.S. Holdings, Inc."
+              ],
+              "local_name_available": true,
+              "entity_type": "unknown",
+              "status": "CANDIDATE",
+              "score": 73.0,
+              "application_count": 386,
+              "year_min": 2012,
+              "year_max": 2025,
+              "relative_to_anchor_pct": 1.618,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 13.82,
+              "reasons": [
+                "name_match=0.90",
+                "entity_type_unknown",
+                "frequency>=0.5%_of_anchor",
+                "inventor_overlap>=25%",
+                "ipc_overlap>=5%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "トーキョー エレクトロン アリゾナ インコーポレイテッド",
+              "match_aliases": [
+                "TOKYO ELECTRON ARIZONA INC"
+              ],
+              "local_name_available": true,
+              "entity_type": "unknown",
+              "status": "CANDIDATE",
+              "score": 66.0,
+              "application_count": 98,
+              "year_min": 1996,
+              "year_max": 2004,
+              "relative_to_anchor_pct": 0.411,
+              "inventor_overlap_pct": 91.3,
+              "ipc_jaccard_pct": 4.36,
+              "reasons": [
+                "name_match=0.90",
+                "entity_type_unknown",
+                "frequency>=0.1%_of_anchor",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京電子設計株式会社",
+              "match_aliases": [
+                "TOKYO DENSHI SEKKEI KK"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 68.0,
+              "application_count": 90,
+              "year_min": 1988,
+              "year_max": 2001,
+              "relative_to_anchor_pct": 0.377,
+              "inventor_overlap_pct": 1.14,
+              "ipc_jaccard_pct": 5.42,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=0.1%_of_anchor",
+                "ipc_overlap>=5%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "ト-キョ-.エレクトロン.アメリカ.インコーポレーテッド",
+              "match_aliases": [
+                "TOKYO ELECTRON AMERICA INC"
+              ],
+              "local_name_available": true,
+              "entity_type": "unknown",
+              "status": "CANDIDATE",
+              "score": 66.0,
+              "application_count": 72,
+              "year_min": 2004,
+              "year_max": 2016,
+              "relative_to_anchor_pct": 0.302,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 3.64,
+              "reasons": [
+                "name_match=0.90",
+                "entity_type_unknown",
+                "frequency>=0.1%_of_anchor",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "TOKYO ELECTRON IND CO LTD",
+              "match_aliases": [],
+              "local_name_available": false,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 73.0,
+              "application_count": 39,
+              "year_min": 1988,
+              "year_max": 1991,
+              "relative_to_anchor_pct": 0.163,
+              "inventor_overlap_pct": 6.45,
+              "ipc_jaccard_pct": 8.99,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=0.1%_of_anchor",
+                "inventor_overlap>=2%",
+                "ipc_overlap>=5%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京電子山梨股份有限公司",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 71.0,
+              "application_count": 33,
+              "year_min": 1991,
+              "year_max": 1998,
+              "relative_to_anchor_pct": 0.138,
+              "inventor_overlap_pct": 2.17,
+              "ipc_jaccard_pct": 2.91,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=0.1%_of_anchor",
+                "inventor_overlap>=2%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京電子株式会社",
+              "match_aliases": [
+                "TOKYO DENSHI KK",
+                "TOKYO ELECTRONICS CO LTD"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 68.0,
+              "application_count": 33,
+              "year_min": 1992,
+              "year_max": 2024,
+              "relative_to_anchor_pct": 0.138,
+              "inventor_overlap_pct": 1.74,
+              "ipc_jaccard_pct": 8.63,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=0.1%_of_anchor",
+                "ipc_overlap>=5%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "TOKYO ELECTRON KYUSHU KK",
+              "match_aliases": [],
+              "local_name_available": false,
+              "entity_type": "unknown",
+              "status": "CANDIDATE",
+              "score": 68.0,
+              "application_count": 26,
+              "year_min": 1991,
+              "year_max": 1991,
+              "relative_to_anchor_pct": 0.109,
+              "inventor_overlap_pct": 93.33,
+              "ipc_jaccard_pct": 6.91,
+              "reasons": [
+                "name_match=0.90",
+                "entity_type_unknown",
+                "frequency>=0.1%_of_anchor",
+                "inventor_overlap>=25%",
+                "ipc_overlap>=5%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京威力科創艾派恩股份有限公司",
+              "match_aliases": [
+                "TEL EPION INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 66.0,
+              "application_count": 25,
+              "year_min": 2008,
+              "year_max": 2015,
+              "relative_to_anchor_pct": 0.105,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 4.0,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "frequency>=0.1%_of_anchor",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "美商東京威力科創美國製造與工程公司",
+              "match_aliases": [
+                "TEL MANUFACTURING AND ENGINEERING OF AMERICA, INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 66.0,
+              "application_count": 17,
+              "year_min": 2021,
+              "year_max": 2026,
+              "relative_to_anchor_pct": 0.071,
+              "inventor_overlap_pct": 4.65,
+              "ipc_jaccard_pct": 3.27,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=2%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京電子FSI股份有限公司",
+              "match_aliases": [
+                "TEL FSI INC.",
+                "TEL FSI, INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 16,
+              "year_min": 2007,
+              "year_max": 2014,
+              "relative_to_anchor_pct": 0.067,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 1.82,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "TOKYO ELECTRON YAMANASHI KK",
+              "match_aliases": [],
+              "local_name_available": false,
+              "entity_type": "unknown",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 15,
+              "year_min": 1991,
+              "year_max": 1991,
+              "relative_to_anchor_pct": 0.063,
+              "inventor_overlap_pct": 88.89,
+              "ipc_jaccard_pct": 3.27,
+              "reasons": [
+                "name_match=0.90",
+                "entity_type_unknown",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京電子交易株式会社",
+              "match_aliases": [
+                "TOKYO DENSHI KOEKI KK"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 14,
+              "year_min": 1992,
+              "year_max": 2015,
+              "relative_to_anchor_pct": 0.059,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 1.82,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "トーキョー エレクトロン ユーエス ホールディングス, インコーポレイテッド",
+              "match_aliases": [
+                "TOKYO ELECTRON US HOLDINGS INC"
+              ],
+              "local_name_available": true,
+              "entity_type": "unknown",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 12,
+              "year_min": 2000,
+              "year_max": 2010,
+              "relative_to_anchor_pct": 0.05,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 1.82,
+              "reasons": [
+                "name_match=0.90",
+                "entity_type_unknown",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京威力科創FSI股份有限公司",
+              "match_aliases": [
+                "TEL FSI, INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 11,
+              "year_min": 2014,
+              "year_max": 2016,
+              "relative_to_anchor_pct": 0.046,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 2.18,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "美商東京威力科創FSI股份有限公司",
+              "match_aliases": [
+                "TEL FSI, INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 11,
+              "year_min": 2015,
+              "year_max": 2019,
+              "relative_to_anchor_pct": 0.046,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 1.45,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "株式会社東京電子サービス",
+              "match_aliases": [
+                "TOKYO DENSHI SERVICE:KK"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 10,
+              "year_min": 1993,
+              "year_max": 2009,
+              "relative_to_anchor_pct": 0.042,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 1.44,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "株式会社東京電子冶金研究所",
+              "match_aliases": [
+                "TOKYO DENSHI YAKIN KENKYUSHO:KK"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 68.0,
+              "application_count": 10,
+              "year_min": 1986,
+              "year_max": 1998,
+              "relative_to_anchor_pct": 0.042,
+              "inventor_overlap_pct": 6.67,
+              "ipc_jaccard_pct": 5.07,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=2%",
+                "ipc_overlap>=5%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京威力科創迪拜思股份有限公司",
+              "match_aliases": [
+                "TOKYO ELECTRON DEVICE LIMITED"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 71.0,
+              "application_count": 8,
+              "year_min": 2002,
+              "year_max": 2006,
+              "relative_to_anchor_pct": 0.034,
+              "inventor_overlap_pct": 8.33,
+              "ipc_jaccard_pct": 1.82,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=8%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "日立東京電子股份有限公司",
+              "match_aliases": [
+                "HITACHI TOKYO ELECTRONICS CO., LTD."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 7,
+              "year_min": 1995,
+              "year_max": 2002,
+              "relative_to_anchor_pct": 0.029,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 1.45,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京威力科創太陽能股份有限公司",
+              "match_aliases": [
+                "TEL SOLAR AG"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 6,
+              "year_min": 2013,
+              "year_max": 2013,
+              "relative_to_anchor_pct": 0.025,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 2.18,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京威力科創奈克斯股份有限公司",
+              "match_aliases": [
+                "TEL NEXX, INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 6,
+              "year_min": 2013,
+              "year_max": 2014,
+              "relative_to_anchor_pct": 0.025,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 2.55,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京電子工業股份有限公司",
+              "match_aliases": [
+                "TOKYO ELECTRONIC INDUSTRY CO., LTD."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 4,
+              "year_min": 1979,
+              "year_max": 2003,
+              "relative_to_anchor_pct": 0.017,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 1.09,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京エレクトロニックシステムズ株式会社",
+              "match_aliases": [
+                "TOKYO ELECTRON SYST KK"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 3,
+              "year_min": 1993,
+              "year_max": 1995,
+              "relative_to_anchor_pct": 0.013,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 1.09,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京電子佐賀股份有限公司",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 3,
+              "year_min": 1993,
+              "year_max": 1993,
+              "relative_to_anchor_pct": 0.013,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.36,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京電子工業株式會社",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 3,
+              "year_min": 1979,
+              "year_max": 1979,
+              "relative_to_anchor_pct": 0.013,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.0,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "美商東京威力科創奈克斯股份有限公司",
+              "match_aliases": [
+                "TEL NEXX, INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 3,
+              "year_min": 2017,
+              "year_max": 2017,
+              "relative_to_anchor_pct": 0.013,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.73,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京エレクトロン デバイス長崎株式会社",
+              "match_aliases": [
+                "TOKYO ELECTRON DEVICE NAGASAKI CO LTD"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 2,
+              "year_min": 2021,
+              "year_max": 2023,
+              "relative_to_anchor_pct": 0.008,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 1.45,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京電子愛菲股份有限公司",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 2,
+              "year_min": 1994,
+              "year_max": 1994,
+              "relative_to_anchor_pct": 0.008,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.73,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京電子材料工業株式会社",
+              "match_aliases": [
+                "TOKYO DENSHI ZAIRYO KOGYO KK"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 2,
+              "year_min": 1990,
+              "year_max": 2005,
+              "relative_to_anchor_pct": 0.008,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.36,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "美商東京威力科創美國控股公司",
+              "match_aliases": [
+                "TOKYO ELECTRON U.S. HOLDINGS, INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 2,
+              "year_min": 2022,
+              "year_max": 2022,
+              "relative_to_anchor_pct": 0.008,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 1.09,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京エレクトロン相膜株式会社",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 1984,
+              "year_max": 1984,
+              "relative_to_anchor_pct": 0.004,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.36,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京威力科創AT股份有限公司",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 1999,
+              "year_max": 1999,
+              "relative_to_anchor_pct": 0.004,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.36,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京威力科創韓國有限公司",
+              "match_aliases": [
+                "TOKYO ELECTRON KOREA LTD."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2003,
+              "year_max": 2003,
+              "relative_to_anchor_pct": 0.004,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.36,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京電子FE股份有限公司",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 1995,
+              "year_max": 1995,
+              "relative_to_anchor_pct": 0.004,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.36,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京電子交易股份有限公司",
+              "match_aliases": [
+                "TOKYO ELECTRONICS TRADING CO., LTD."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2011,
+              "year_max": 2011,
+              "relative_to_anchor_pct": 0.004,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.36,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京電子元件技術股份有限公司",
+              "match_aliases": [
+                "TOHNIC INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2011,
+              "year_max": 2011,
+              "relative_to_anchor_pct": 0.004,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.73,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京電子公司",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 1994,
+              "year_max": 1994,
+              "relative_to_anchor_pct": 0.004,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.36,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京電子材料株式会社",
+              "match_aliases": [
+                "TOKYO ELECTRONICS CHEMICALS CORP"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2010,
+              "year_max": 2010,
+              "relative_to_anchor_pct": 0.004,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 1.09,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京電子相模股份有限公司",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 1993,
+              "year_max": 1993,
+              "relative_to_anchor_pct": 0.004,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.36,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "東京電子販売株式会社",
+              "match_aliases": [
+                "TOKYO DENSHI HANBAI KK"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 1993,
+              "year_max": 1993,
+              "relative_to_anchor_pct": 0.004,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.73,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "美商東京威力科創艾派恩股份有限公司",
+              "match_aliases": [
+                "TEL EPION INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2018,
+              "year_max": 2018,
+              "relative_to_anchor_pct": 0.004,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.36,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            }
+          ],
+          "excluded_target_entities": [
+            {
+              "name": "HITACHI TOKYO ELECTRON KK",
+              "match_aliases": [],
+              "local_name_available": false,
+              "entity_type": "unknown",
+              "status": "EXCLUDED",
+              "score": 46.0,
+              "application_count": 9,
+              "year_min": 1985,
+              "year_max": 1985,
+              "relative_to_anchor_pct": 0.038,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.73,
+              "reasons": [
+                "name_match=0.90",
+                "entity_type_unknown",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "NIPPON TOKYO ELECTRON KK",
+              "match_aliases": [],
+              "local_name_available": false,
+              "entity_type": "unknown",
+              "status": "EXCLUDED",
+              "score": 46.0,
+              "application_count": 1,
+              "year_min": 1988,
+              "year_max": 1988,
+              "relative_to_anchor_pct": 0.004,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.36,
+              "reasons": [
+                "name_match=0.90",
+                "entity_type_unknown",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "TOKYO ELECTRON F II KK",
+              "match_aliases": [],
+              "local_name_available": false,
+              "entity_type": "person",
+              "status": "EXCLUDED",
+              "score": 0.0,
+              "application_count": 1,
+              "year_min": 1991,
+              "year_max": 1991,
+              "relative_to_anchor_pct": 0.004,
+              "inventor_overlap_pct": 50.0,
+              "ipc_jaccard_pct": 1.09,
+              "reasons": [
+                "natural_person_pattern"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "company_entity_resolution",
+      "status": "WARN",
+      "message": "企業實體辨識：CONFIRMED 27、CANDIDATE 42、目標字樣排除實體 3",
+      "metrics": {
+        "anchor": "東京エレクトロン株式会社",
+        "anchor_application_count": 23855,
+        "confirmed_entities": [
+          {
+            "name": "東京エレクトロン株式会社",
+            "match_aliases": [
+              "GOTO NAOHISA",
+              "HOSIDEN CORP",
+              "SUMITOMO OSAKA CEMENT CO LTD",
+              "Samsung Electronics Co.,Ltd.",
+              "TEL KYUSHU KK",
+              "TOKYO ELECTRON KK",
+              "TOKYO ELECTRON LTD",
+              "TOKYO EREKUTORON KK"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 123.0,
+            "application_count": 23855,
+            "year_min": 1980,
+            "year_max": 2026,
+            "relative_to_anchor_pct": 100.0,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 100.0,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "frequency>=2%_of_anchor",
+              "inventor_overlap>=25%",
+              "ipc_overlap>=50%",
+              "year_overlap_or_adjacent",
+              "primary_anchor"
+            ]
+          },
+          {
+            "name": "東京威力科創股份有限公司",
+            "match_aliases": [
+              "TOKYO ELECTRON LIMITED",
+              "TOKYO ELECTRON LTD."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 113.0,
+            "application_count": 5273,
+            "year_min": 1995,
+            "year_max": 2017,
+            "relative_to_anchor_pct": 22.104,
+            "inventor_overlap_pct": 3.46,
+            "ipc_jaccard_pct": 53.19,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "frequency>=2%_of_anchor",
+              "inventor_overlap>=2%",
+              "ipc_overlap>=50%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "日商東京威力科創股份有限公司",
+            "match_aliases": [
+              "TOKYO ELECTRON LIMITED",
+              "TOKYO ELECTRON LTD."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 108.0,
+            "application_count": 5159,
+            "year_min": 2012,
+            "year_max": 2026,
+            "relative_to_anchor_pct": 21.626,
+            "inventor_overlap_pct": 0.83,
+            "ipc_jaccard_pct": 51.05,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "frequency>=2%_of_anchor",
+              "ipc_overlap>=50%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "TOKYO ELECTRON LTD",
+            "match_aliases": [],
+            "local_name_available": false,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 120.0,
+            "application_count": 1644,
+            "year_min": 1977,
+            "year_max": 2006,
+            "relative_to_anchor_pct": 6.892,
+            "inventor_overlap_pct": 73.5,
+            "ipc_jaccard_pct": 44.01,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "frequency>=2%_of_anchor",
+              "inventor_overlap>=25%",
+              "ipc_overlap>=20%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "日立東京エレクトロニクス株式会社",
+            "match_aliases": [
+              "HITACHI TOKYO ELECTRON CO LTD",
+              "HITACHI TOKYO EREKUTORONIKUSU KK"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 86.0,
+            "application_count": 598,
+            "year_min": 1984,
+            "year_max": 1998,
+            "relative_to_anchor_pct": 2.507,
+            "inventor_overlap_pct": 4.94,
+            "ipc_jaccard_pct": 31.67,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=2%_of_anchor",
+              "inventor_overlap>=2%",
+              "ipc_overlap>=20%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "HITACHI TOKYO ELECTRON CO LTD",
+            "match_aliases": [],
+            "local_name_available": false,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 86.0,
+            "application_count": 494,
+            "year_min": 1985,
+            "year_max": 1991,
+            "relative_to_anchor_pct": 2.071,
+            "inventor_overlap_pct": 5.96,
+            "ipc_jaccard_pct": 27.14,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=2%_of_anchor",
+              "inventor_overlap>=2%",
+              "ipc_overlap>=20%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京威力科創有限公司",
+            "match_aliases": [
+              "TOKYO ELECTRON LIMITED"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 102.0,
+            "application_count": 356,
+            "year_min": 1994,
+            "year_max": 2003,
+            "relative_to_anchor_pct": 1.492,
+            "inventor_overlap_pct": 3.97,
+            "ipc_jaccard_pct": 14.86,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "frequency>=0.5%_of_anchor",
+              "inventor_overlap>=2%",
+              "ipc_overlap>=5%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京エレクトロン東北株式会社",
+            "match_aliases": [
+              "TEL TOHOKU KK",
+              "TOKYO ELECTRON TOHOKU KK",
+              "TOKYO ELECTRON TOHOKU LTD",
+              "TOKYO EREKUTORON TOHOKU KK"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 88.0,
+            "application_count": 337,
+            "year_min": 1984,
+            "year_max": 2000,
+            "relative_to_anchor_pct": 1.413,
+            "inventor_overlap_pct": 86.76,
+            "ipc_jaccard_pct": 17.03,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=0.5%_of_anchor",
+              "inventor_overlap>=25%",
+              "ipc_overlap>=5%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京エレクトロン九州株式会社",
+            "match_aliases": [
+              "TEL KYUSHU KK",
+              "TOKYO ELECTRON KYUSHU KK",
+              "TOKYO EREKUTORON KYUSHU KK"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 91.0,
+            "application_count": 320,
+            "year_min": 1987,
+            "year_max": 1996,
+            "relative_to_anchor_pct": 1.341,
+            "inventor_overlap_pct": 98.65,
+            "ipc_jaccard_pct": 20.0,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=0.5%_of_anchor",
+              "inventor_overlap>=25%",
+              "ipc_overlap>=20%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京エレクトロン山梨株式会社",
+            "match_aliases": [
+              "TEL YAMANASHI KK",
+              "TOKYO ELECTRON YAMANASHI KK",
+              "TOKYO ELECTRON YAMANASHI LTD",
+              "TOKYO EREKUTORON YAMANASHI KK"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 88.0,
+            "application_count": 285,
+            "year_min": 1984,
+            "year_max": 1999,
+            "relative_to_anchor_pct": 1.195,
+            "inventor_overlap_pct": 96.74,
+            "ipc_jaccard_pct": 16.73,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=0.5%_of_anchor",
+              "inventor_overlap>=25%",
+              "ipc_overlap>=5%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京電子股份有限公司",
+            "match_aliases": [
+              "FERNG,LIAN-SHING",
+              "TOKYO ELECTRON KYUSHU KK",
+              "TOKYO ELECTRON LIMITED",
+              "TOKYO ELECTRON LTD.",
+              "TOKYO ELECTRON YAMANASHI KK"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 102.0,
+            "application_count": 276,
+            "year_min": 1991,
+            "year_max": 2013,
+            "relative_to_anchor_pct": 1.157,
+            "inventor_overlap_pct": 2.81,
+            "ipc_jaccard_pct": 15.94,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "frequency>=0.5%_of_anchor",
+              "inventor_overlap>=2%",
+              "ipc_overlap>=5%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "TOKYO ELECTRON SAGAMI LTD",
+            "match_aliases": [],
+            "local_name_available": false,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 88.0,
+            "application_count": 158,
+            "year_min": 1989,
+            "year_max": 1991,
+            "relative_to_anchor_pct": 0.662,
+            "inventor_overlap_pct": 84.72,
+            "ipc_jaccard_pct": 8.36,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=0.5%_of_anchor",
+              "inventor_overlap>=25%",
+              "ipc_overlap>=5%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京電子工業株式会社",
+            "match_aliases": [
+              "TOKYO DENSHI KOGYO KK",
+              "TOKYO ELECTR0NIC IND CO LTD",
+              "TOKYO ELECTRON IND CO LTD",
+              "TOKYO ELECTRONIC IND CO"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 78.0,
+            "application_count": 150,
+            "year_min": 1985,
+            "year_max": 2011,
+            "relative_to_anchor_pct": 0.629,
+            "inventor_overlap_pct": 2.4,
+            "ipc_jaccard_pct": 18.9,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=0.5%_of_anchor",
+              "inventor_overlap>=2%",
+              "ipc_overlap>=5%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京エレクトロンデバイス株式会社",
+            "match_aliases": [
+              "TOKYO ELECTRON DEVICE LTD"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 83.0,
+            "application_count": 74,
+            "year_min": 1994,
+            "year_max": 2025,
+            "relative_to_anchor_pct": 0.31,
+            "inventor_overlap_pct": 25.66,
+            "ipc_jaccard_pct": 11.23,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=0.1%_of_anchor",
+              "inventor_overlap>=25%",
+              "ipc_overlap>=5%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京エレクトロン相模株式会社",
+            "match_aliases": [
+              "TOKYO ELECTRON SAGAMI LTD"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 83.0,
+            "application_count": 36,
+            "year_min": 1986,
+            "year_max": 1992,
+            "relative_to_anchor_pct": 0.151,
+            "inventor_overlap_pct": 89.47,
+            "ipc_jaccard_pct": 5.09,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=0.1%_of_anchor",
+              "inventor_overlap>=25%",
+              "ipc_overlap>=5%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京電子東北股份有限公司",
+            "match_aliases": [
+              "TOKYO ELECTRON LTD.",
+              "TOKYO ELECTRON TOHOKU KK",
+              "TOKYO ELECTRON TOHOKU LTD",
+              "TOKYO ELECTRON TOHOKU LTD.",
+              "TOKYO ELECTRONIC TOHOKU KK"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 90.0,
+            "application_count": 33,
+            "year_min": 1993,
+            "year_max": 1995,
+            "relative_to_anchor_pct": 0.138,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 4.0,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "frequency>=0.1%_of_anchor",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京電子九州股份有限公司",
+            "match_aliases": [
+              "TOKYO ELECTRON KYUSHU LTD",
+              "TOKYO ELECTRON LIMITED"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 90.0,
+            "application_count": 28,
+            "year_min": 1993,
+            "year_max": 1995,
+            "relative_to_anchor_pct": 0.117,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 3.27,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "frequency>=0.1%_of_anchor",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京エレクトロンエフイー株式会社",
+            "match_aliases": [
+              "TOKYO ELECTRO F II KK",
+              "TOKYO ELECTRON EFUII KK",
+              "TOKYO ELECTRON F II KK"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 19,
+            "year_min": 1993,
+            "year_max": 1995,
+            "relative_to_anchor_pct": 0.08,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 4.0,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "岩谷産業株式会社",
+            "match_aliases": [
+              "IWATANI INTERNATL CORP",
+              "TOKYO ELECTRON LTD"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 11,
+            "year_min": 2010,
+            "year_max": 2019,
+            "relative_to_anchor_pct": 0.046,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 1.82,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京エレクトロンAT株式会社",
+            "match_aliases": [
+              "TOKYO ELECTRON AT LTD"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 8,
+            "year_min": 1998,
+            "year_max": 2008,
+            "relative_to_anchor_pct": 0.034,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 2.18,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京エレクトロンエイ.ティー株式会社",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 4,
+            "year_min": 1997,
+            "year_max": 1999,
+            "relative_to_anchor_pct": 0.017,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 1.82,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "物質研究公司",
+            "match_aliases": [
+              "TOKYO ELECTRON LIMITED"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 85.0,
+            "application_count": 2,
+            "year_min": 1995,
+            "year_max": 1995,
+            "relative_to_anchor_pct": 0.008,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.73,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "NIPPON TELEGR & TELEPH CORP <NTT>東京エレクトロン株式会社",
+            "match_aliases": [
+              "TOKYO ELECTRON LTD"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 1994,
+            "year_max": 1994,
+            "relative_to_anchor_pct": 0.004,
+            "inventor_overlap_pct": 60.0,
+            "ipc_jaccard_pct": 0.73,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "日商東京電子股份有限公司",
+            "match_aliases": [
+              "TOKYO ELECTRON LIMITED"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 85.0,
+            "application_count": 1,
+            "year_min": 2018,
+            "year_max": 2018,
+            "relative_to_anchor_pct": 0.004,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.36,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京電力股份有限公司",
+            "match_aliases": [
+              "TOKYO ELECTRON LIMITED"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 85.0,
+            "application_count": 1,
+            "year_min": 2007,
+            "year_max": 2007,
+            "relative_to_anchor_pct": 0.004,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.36,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京電子有限公司",
+            "match_aliases": [
+              "TOKYO ELECTRON LIMITED"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 85.0,
+            "application_count": 1,
+            "year_min": 2009,
+            "year_max": 2009,
+            "relative_to_anchor_pct": 0.004,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.36,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "株式会社NEOMAXマテリアル",
+            "match_aliases": [
+              "TOKYO ELECTRON LTD"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2003,
+            "year_max": 2003,
+            "relative_to_anchor_pct": 0.004,
+            "inventor_overlap_pct": 83.33,
+            "ipc_jaccard_pct": 0.73,
+            "reasons": [
+              "name_match=1.00",
+              "organization_marker",
+              "exact_core_name",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          }
+        ],
+        "candidate_entities": [
+          {
+            "name": "トーキョー エレクトロン ユーエス ホールディングス,インコーポレーテッド",
+            "match_aliases": [
+              "TOKYO ELECTRON U S HOLDINGS INC",
+              "Tokyo Electron U.S. Holdings, Inc."
+            ],
+            "local_name_available": true,
+            "entity_type": "unknown",
+            "status": "CANDIDATE",
+            "score": 73.0,
+            "application_count": 386,
+            "year_min": 2012,
+            "year_max": 2025,
+            "relative_to_anchor_pct": 1.618,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 13.82,
+            "reasons": [
+              "name_match=0.90",
+              "entity_type_unknown",
+              "frequency>=0.5%_of_anchor",
+              "inventor_overlap>=25%",
+              "ipc_overlap>=5%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "トーキョー エレクトロン アリゾナ インコーポレイテッド",
+            "match_aliases": [
+              "TOKYO ELECTRON ARIZONA INC"
+            ],
+            "local_name_available": true,
+            "entity_type": "unknown",
+            "status": "CANDIDATE",
+            "score": 66.0,
+            "application_count": 98,
+            "year_min": 1996,
+            "year_max": 2004,
+            "relative_to_anchor_pct": 0.411,
+            "inventor_overlap_pct": 91.3,
+            "ipc_jaccard_pct": 4.36,
+            "reasons": [
+              "name_match=0.90",
+              "entity_type_unknown",
+              "frequency>=0.1%_of_anchor",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京電子設計株式会社",
+            "match_aliases": [
+              "TOKYO DENSHI SEKKEI KK"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 68.0,
+            "application_count": 90,
+            "year_min": 1988,
+            "year_max": 2001,
+            "relative_to_anchor_pct": 0.377,
+            "inventor_overlap_pct": 1.14,
+            "ipc_jaccard_pct": 5.42,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=0.1%_of_anchor",
+              "ipc_overlap>=5%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "ト-キョ-.エレクトロン.アメリカ.インコーポレーテッド",
+            "match_aliases": [
+              "TOKYO ELECTRON AMERICA INC"
+            ],
+            "local_name_available": true,
+            "entity_type": "unknown",
+            "status": "CANDIDATE",
+            "score": 66.0,
+            "application_count": 72,
+            "year_min": 2004,
+            "year_max": 2016,
+            "relative_to_anchor_pct": 0.302,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 3.64,
+            "reasons": [
+              "name_match=0.90",
+              "entity_type_unknown",
+              "frequency>=0.1%_of_anchor",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "TOKYO ELECTRON IND CO LTD",
+            "match_aliases": [],
+            "local_name_available": false,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 73.0,
+            "application_count": 39,
+            "year_min": 1988,
+            "year_max": 1991,
+            "relative_to_anchor_pct": 0.163,
+            "inventor_overlap_pct": 6.45,
+            "ipc_jaccard_pct": 8.99,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=0.1%_of_anchor",
+              "inventor_overlap>=2%",
+              "ipc_overlap>=5%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京電子山梨股份有限公司",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 71.0,
+            "application_count": 33,
+            "year_min": 1991,
+            "year_max": 1998,
+            "relative_to_anchor_pct": 0.138,
+            "inventor_overlap_pct": 2.17,
+            "ipc_jaccard_pct": 2.91,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=0.1%_of_anchor",
+              "inventor_overlap>=2%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京電子株式会社",
+            "match_aliases": [
+              "TOKYO DENSHI KK",
+              "TOKYO ELECTRONICS CO LTD"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 68.0,
+            "application_count": 33,
+            "year_min": 1992,
+            "year_max": 2024,
+            "relative_to_anchor_pct": 0.138,
+            "inventor_overlap_pct": 1.74,
+            "ipc_jaccard_pct": 8.63,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=0.1%_of_anchor",
+              "ipc_overlap>=5%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "TOKYO ELECTRON KYUSHU KK",
+            "match_aliases": [],
+            "local_name_available": false,
+            "entity_type": "unknown",
+            "status": "CANDIDATE",
+            "score": 68.0,
+            "application_count": 26,
+            "year_min": 1991,
+            "year_max": 1991,
+            "relative_to_anchor_pct": 0.109,
+            "inventor_overlap_pct": 93.33,
+            "ipc_jaccard_pct": 6.91,
+            "reasons": [
+              "name_match=0.90",
+              "entity_type_unknown",
+              "frequency>=0.1%_of_anchor",
+              "inventor_overlap>=25%",
+              "ipc_overlap>=5%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京威力科創艾派恩股份有限公司",
+            "match_aliases": [
+              "TEL EPION INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 66.0,
+            "application_count": 25,
+            "year_min": 2008,
+            "year_max": 2015,
+            "relative_to_anchor_pct": 0.105,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 4.0,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "frequency>=0.1%_of_anchor",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "美商東京威力科創美國製造與工程公司",
+            "match_aliases": [
+              "TEL MANUFACTURING AND ENGINEERING OF AMERICA, INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 66.0,
+            "application_count": 17,
+            "year_min": 2021,
+            "year_max": 2026,
+            "relative_to_anchor_pct": 0.071,
+            "inventor_overlap_pct": 4.65,
+            "ipc_jaccard_pct": 3.27,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=2%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京電子FSI股份有限公司",
+            "match_aliases": [
+              "TEL FSI INC.",
+              "TEL FSI, INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 16,
+            "year_min": 2007,
+            "year_max": 2014,
+            "relative_to_anchor_pct": 0.067,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 1.82,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "TOKYO ELECTRON YAMANASHI KK",
+            "match_aliases": [],
+            "local_name_available": false,
+            "entity_type": "unknown",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 15,
+            "year_min": 1991,
+            "year_max": 1991,
+            "relative_to_anchor_pct": 0.063,
+            "inventor_overlap_pct": 88.89,
+            "ipc_jaccard_pct": 3.27,
+            "reasons": [
+              "name_match=0.90",
+              "entity_type_unknown",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京電子交易株式会社",
+            "match_aliases": [
+              "TOKYO DENSHI KOEKI KK"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 14,
+            "year_min": 1992,
+            "year_max": 2015,
+            "relative_to_anchor_pct": 0.059,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 1.82,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "トーキョー エレクトロン ユーエス ホールディングス, インコーポレイテッド",
+            "match_aliases": [
+              "TOKYO ELECTRON US HOLDINGS INC"
+            ],
+            "local_name_available": true,
+            "entity_type": "unknown",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 12,
+            "year_min": 2000,
+            "year_max": 2010,
+            "relative_to_anchor_pct": 0.05,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 1.82,
+            "reasons": [
+              "name_match=0.90",
+              "entity_type_unknown",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京威力科創FSI股份有限公司",
+            "match_aliases": [
+              "TEL FSI, INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 11,
+            "year_min": 2014,
+            "year_max": 2016,
+            "relative_to_anchor_pct": 0.046,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 2.18,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "美商東京威力科創FSI股份有限公司",
+            "match_aliases": [
+              "TEL FSI, INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 11,
+            "year_min": 2015,
+            "year_max": 2019,
+            "relative_to_anchor_pct": 0.046,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 1.45,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "株式会社東京電子サービス",
+            "match_aliases": [
+              "TOKYO DENSHI SERVICE:KK"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 10,
+            "year_min": 1993,
+            "year_max": 2009,
+            "relative_to_anchor_pct": 0.042,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 1.44,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "株式会社東京電子冶金研究所",
+            "match_aliases": [
+              "TOKYO DENSHI YAKIN KENKYUSHO:KK"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 68.0,
+            "application_count": 10,
+            "year_min": 1986,
+            "year_max": 1998,
+            "relative_to_anchor_pct": 0.042,
+            "inventor_overlap_pct": 6.67,
+            "ipc_jaccard_pct": 5.07,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=2%",
+              "ipc_overlap>=5%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京威力科創迪拜思股份有限公司",
+            "match_aliases": [
+              "TOKYO ELECTRON DEVICE LIMITED"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 71.0,
+            "application_count": 8,
+            "year_min": 2002,
+            "year_max": 2006,
+            "relative_to_anchor_pct": 0.034,
+            "inventor_overlap_pct": 8.33,
+            "ipc_jaccard_pct": 1.82,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=8%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "日立東京電子股份有限公司",
+            "match_aliases": [
+              "HITACHI TOKYO ELECTRONICS CO., LTD."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 7,
+            "year_min": 1995,
+            "year_max": 2002,
+            "relative_to_anchor_pct": 0.029,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 1.45,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京威力科創太陽能股份有限公司",
+            "match_aliases": [
+              "TEL SOLAR AG"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 6,
+            "year_min": 2013,
+            "year_max": 2013,
+            "relative_to_anchor_pct": 0.025,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 2.18,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京威力科創奈克斯股份有限公司",
+            "match_aliases": [
+              "TEL NEXX, INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 6,
+            "year_min": 2013,
+            "year_max": 2014,
+            "relative_to_anchor_pct": 0.025,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 2.55,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京電子工業股份有限公司",
+            "match_aliases": [
+              "TOKYO ELECTRONIC INDUSTRY CO., LTD."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 4,
+            "year_min": 1979,
+            "year_max": 2003,
+            "relative_to_anchor_pct": 0.017,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 1.09,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京エレクトロニックシステムズ株式会社",
+            "match_aliases": [
+              "TOKYO ELECTRON SYST KK"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 3,
+            "year_min": 1993,
+            "year_max": 1995,
+            "relative_to_anchor_pct": 0.013,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 1.09,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京電子佐賀股份有限公司",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 3,
+            "year_min": 1993,
+            "year_max": 1993,
+            "relative_to_anchor_pct": 0.013,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.36,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京電子工業株式會社",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 3,
+            "year_min": 1979,
+            "year_max": 1979,
+            "relative_to_anchor_pct": 0.013,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.0,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "美商東京威力科創奈克斯股份有限公司",
+            "match_aliases": [
+              "TEL NEXX, INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 3,
+            "year_min": 2017,
+            "year_max": 2017,
+            "relative_to_anchor_pct": 0.013,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.73,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京エレクトロン デバイス長崎株式会社",
+            "match_aliases": [
+              "TOKYO ELECTRON DEVICE NAGASAKI CO LTD"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 2,
+            "year_min": 2021,
+            "year_max": 2023,
+            "relative_to_anchor_pct": 0.008,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 1.45,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京電子愛菲股份有限公司",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 2,
+            "year_min": 1994,
+            "year_max": 1994,
+            "relative_to_anchor_pct": 0.008,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.73,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京電子材料工業株式会社",
+            "match_aliases": [
+              "TOKYO DENSHI ZAIRYO KOGYO KK"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 2,
+            "year_min": 1990,
+            "year_max": 2005,
+            "relative_to_anchor_pct": 0.008,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.36,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "美商東京威力科創美國控股公司",
+            "match_aliases": [
+              "TOKYO ELECTRON U.S. HOLDINGS, INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 2,
+            "year_min": 2022,
+            "year_max": 2022,
+            "relative_to_anchor_pct": 0.008,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 1.09,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京エレクトロン相膜株式会社",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 1984,
+            "year_max": 1984,
+            "relative_to_anchor_pct": 0.004,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.36,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京威力科創AT股份有限公司",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 1999,
+            "year_max": 1999,
+            "relative_to_anchor_pct": 0.004,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.36,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京威力科創韓國有限公司",
+            "match_aliases": [
+              "TOKYO ELECTRON KOREA LTD."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2003,
+            "year_max": 2003,
+            "relative_to_anchor_pct": 0.004,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.36,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京電子FE股份有限公司",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 1995,
+            "year_max": 1995,
+            "relative_to_anchor_pct": 0.004,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.36,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京電子交易股份有限公司",
+            "match_aliases": [
+              "TOKYO ELECTRONICS TRADING CO., LTD."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2011,
+            "year_max": 2011,
+            "relative_to_anchor_pct": 0.004,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.36,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京電子元件技術股份有限公司",
+            "match_aliases": [
+              "TOHNIC INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2011,
+            "year_max": 2011,
+            "relative_to_anchor_pct": 0.004,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.73,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京電子公司",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 1994,
+            "year_max": 1994,
+            "relative_to_anchor_pct": 0.004,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.36,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京電子材料株式会社",
+            "match_aliases": [
+              "TOKYO ELECTRONICS CHEMICALS CORP"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2010,
+            "year_max": 2010,
+            "relative_to_anchor_pct": 0.004,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 1.09,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京電子相模股份有限公司",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 1993,
+            "year_max": 1993,
+            "relative_to_anchor_pct": 0.004,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.36,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "東京電子販売株式会社",
+            "match_aliases": [
+              "TOKYO DENSHI HANBAI KK"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 1993,
+            "year_max": 1993,
+            "relative_to_anchor_pct": 0.004,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.73,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "美商東京威力科創艾派恩股份有限公司",
+            "match_aliases": [
+              "TEL EPION INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2018,
+            "year_max": 2018,
+            "relative_to_anchor_pct": 0.004,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.36,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          }
+        ],
+        "excluded_target_entities": [
+          {
+            "name": "HITACHI TOKYO ELECTRON KK",
+            "match_aliases": [],
+            "local_name_available": false,
+            "entity_type": "unknown",
+            "status": "EXCLUDED",
+            "score": 46.0,
+            "application_count": 9,
+            "year_min": 1985,
+            "year_max": 1985,
+            "relative_to_anchor_pct": 0.038,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.73,
+            "reasons": [
+              "name_match=0.90",
+              "entity_type_unknown",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "NIPPON TOKYO ELECTRON KK",
+            "match_aliases": [],
+            "local_name_available": false,
+            "entity_type": "unknown",
+            "status": "EXCLUDED",
+            "score": 46.0,
+            "application_count": 1,
+            "year_min": 1988,
+            "year_max": 1988,
+            "relative_to_anchor_pct": 0.004,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.36,
+            "reasons": [
+              "name_match=0.90",
+              "entity_type_unknown",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "TOKYO ELECTRON F II KK",
+            "match_aliases": [],
+            "local_name_available": false,
+            "entity_type": "person",
+            "status": "EXCLUDED",
+            "score": 0.0,
+            "application_count": 1,
+            "year_min": 1991,
+            "year_max": 1991,
+            "relative_to_anchor_pct": 0.004,
+            "inventor_overlap_pct": 50.0,
+            "ipc_jaccard_pct": 1.09,
+            "reasons": [
+              "natural_person_pattern"
+            ]
+          }
+        ],
+        "candidate_application_count": 346,
+        "unresolved_target_text_application_count": 358,
+        "group_only_application_count": 0,
+        "candidate_share_pct": 0.908,
+        "manual_aliases": [
+          "東京エレクトロン",
+          "東京威力科創",
+          "東京電子"
+        ],
+        "manual_excludes": []
+      }
+    },
+    {
+      "id": "applicant_normalization",
+      "status": "PASS",
+      "message": "正規化後法人實體 525 個（僅 organization）",
+      "metrics": {
+        "entity_count": 525,
+        "alias_group_count": 11,
+        "organization_only": true,
+        "source_entity_count": 623,
+        "organization_entity_count": 525,
+        "excluded_person_entity_count": 0,
+        "excluded_unknown_entity_count": 98,
+        "excluded_samples": [
+          {
+            "name": "法國國家科學研究中心",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "大見忠弘",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "藤田隆史",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "須賀唯知",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "奧村勝彌",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "伊藤壽浩",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "片岡憲一",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "伊藤昌文",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "後藤俊夫",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "堀勝",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "後藤尚久",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "日本國兵庫縣",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "新加坡科技研究局",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "堀池靖浩",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "大見 忠弘",
+            "entity_type": "unknown"
+          }
+        ],
+        "typo_correction_count": 0,
+        "typo_correction_samples": [],
+        "company_local_alias_correction_count": 5117,
+        "company_local_alias_correction_samples": [],
+        "stat_refinement": {
+          "english_anchor_merges": [],
+          "bilingual_pair_merges": [
+            {
+              "country": "TW",
+              "original": "日商中央硝子股份有限公司",
+              "normalized": "中央硝子股份有限公司",
+              "source_application_count": 3,
+              "evidence": {
+                "english_pair_key": "central glass co ltd",
+                "source_pair_applications": 2,
+                "target_pair_applications": 2
+              }
+            },
+            {
+              "country": "TW",
+              "original": "歐克科技股份有限公司",
+              "normalized": "OCTEC股份有限公司",
+              "source_application_count": 5,
+              "evidence": {
+                "english_pair_key": "octec inc",
+                "source_pair_applications": 4,
+                "target_pair_applications": 5
+              }
+            },
+            {
+              "country": "TW",
+              "original": "東京威力科創股份有限公司",
+              "normalized": "日商東京威力科創股份有限公司",
+              "source_application_count": 4759,
+              "evidence": {
+                "english_pair_key": "tokyo electron ltd",
+                "source_pair_applications": 4206,
+                "target_pair_applications": 5121
+              }
+            },
+            {
+              "country": "TW",
+              "original": "東京威力科創有限公司",
+              "normalized": "日商東京威力科創股份有限公司",
+              "source_application_count": 355,
+              "evidence": {
+                "english_pair_key": "tokyo electron ltd",
+                "source_pair_applications": 23,
+                "target_pair_applications": 5121
+              }
+            }
+          ],
+          "retained_candidates": [
+            {
+              "source": "東京電子股份有限公司",
+              "candidates": [],
+              "reason": "conflicting_bilingual_pairs: <AMBIGUOUS_OR_INCOMPLETE> | tokyo electron ltd"
+            },
+            {
+              "source": "富士金股份有限公司",
+              "candidates": [],
+              "reason": "conflicting_bilingual_pairs: fijikin inc | fujikin inc"
+            },
+            {
+              "source": "霓佳斯股份有限公司",
+              "candidates": [],
+              "reason": "conflicting_bilingual_pairs: nichias co ltd | nichias corp"
+            },
+            {
+              "source": "信和化工股份有限公司",
+              "candidates": [],
+              "reason": "conflicting_bilingual_pairs: shinwa chemical industries ltd | shinwa chmical industries ltd"
+            },
+            {
+              "source": "三共製作所股份有限公司",
+              "candidates": [],
+              "reason": "conflicting_bilingual_pairs: <AMBIGUOUS_OR_INCOMPLETE> | sankyo seisakusho corp"
+            },
+            {
+              "source": "東京電子東北股份有限公司",
+              "candidates": [],
+              "reason": "conflicting_bilingual_pairs: <AMBIGUOUS_OR_INCOMPLETE> | tokyo electron ltd | tokyo electron tohoku ltd"
+            },
+            {
+              "source": "東京電子九州股份有限公司",
+              "candidates": [],
+              "reason": "conflicting_bilingual_pairs: tokyo electron kyushu ltd | tokyo electron ltd"
+            },
+            {
+              "source": "喬治洛德方法研究和開發液化空氣有限公司",
+              "candidates": [
+                "法商液態空氣喬治斯克勞帝方法研究開發股份有限公司",
+                "日商濱松赫德尼古斯股份有限公司",
+                "東芝股份有限公司",
+                "村田機械股份有限公司",
+                "拓普康股份有限公司",
+                "德州儀器股份有限公司",
+                "豊田自動織機股份有限公司",
+                "創研工業股份有限公司",
+                "高純度化學研究所股份有限公司",
+                "濱松赫德尼古斯股份有限公司",
+                "電氣化學工業股份有限公司",
+                "倉敷紡績股份有限公司",
+                "愛美科公司",
+                "液化空氣喬治克勞德方法研究及開發股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "法商液態空氣喬治斯克勞帝方法研究開發股份有限公司",
+              "candidates": [
+                "喬治洛德方法研究和開發液化空氣有限公司",
+                "日商濱松赫德尼古斯股份有限公司",
+                "東芝股份有限公司",
+                "村田機械股份有限公司",
+                "拓普康股份有限公司",
+                "德州儀器股份有限公司",
+                "豊田自動織機股份有限公司",
+                "創研工業股份有限公司",
+                "高純度化學研究所股份有限公司",
+                "濱松赫德尼古斯股份有限公司",
+                "電氣化學工業股份有限公司",
+                "倉敷紡績股份有限公司",
+                "愛美科公司",
+                "液化空氣喬治克勞德方法研究及開發股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "日商濱松赫德尼古斯股份有限公司",
+              "candidates": [
+                "喬治洛德方法研究和開發液化空氣有限公司",
+                "法商液態空氣喬治斯克勞帝方法研究開發股份有限公司",
+                "東芝股份有限公司",
+                "村田機械股份有限公司",
+                "拓普康股份有限公司",
+                "德州儀器股份有限公司",
+                "豊田自動織機股份有限公司",
+                "創研工業股份有限公司",
+                "高純度化學研究所股份有限公司",
+                "濱松赫德尼古斯股份有限公司",
+                "電氣化學工業股份有限公司",
+                "倉敷紡績股份有限公司",
+                "愛美科公司",
+                "液化空氣喬治克勞德方法研究及開發股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "東芝股份有限公司",
+              "candidates": [
+                "喬治洛德方法研究和開發液化空氣有限公司",
+                "法商液態空氣喬治斯克勞帝方法研究開發股份有限公司",
+                "日商濱松赫德尼古斯股份有限公司",
+                "村田機械股份有限公司",
+                "拓普康股份有限公司",
+                "德州儀器股份有限公司",
+                "豊田自動織機股份有限公司",
+                "創研工業股份有限公司",
+                "高純度化學研究所股份有限公司",
+                "濱松赫德尼古斯股份有限公司",
+                "電氣化學工業股份有限公司",
+                "倉敷紡績股份有限公司",
+                "愛美科公司",
+                "液化空氣喬治克勞德方法研究及開發股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "村田機械股份有限公司",
+              "candidates": [
+                "喬治洛德方法研究和開發液化空氣有限公司",
+                "法商液態空氣喬治斯克勞帝方法研究開發股份有限公司",
+                "日商濱松赫德尼古斯股份有限公司",
+                "東芝股份有限公司",
+                "拓普康股份有限公司",
+                "德州儀器股份有限公司",
+                "豊田自動織機股份有限公司",
+                "創研工業股份有限公司",
+                "高純度化學研究所股份有限公司",
+                "濱松赫德尼古斯股份有限公司",
+                "電氣化學工業股份有限公司",
+                "倉敷紡績股份有限公司",
+                "愛美科公司",
+                "液化空氣喬治克勞德方法研究及開發股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "拓普康股份有限公司",
+              "candidates": [
+                "喬治洛德方法研究和開發液化空氣有限公司",
+                "法商液態空氣喬治斯克勞帝方法研究開發股份有限公司",
+                "日商濱松赫德尼古斯股份有限公司",
+                "東芝股份有限公司",
+                "村田機械股份有限公司",
+                "德州儀器股份有限公司",
+                "豊田自動織機股份有限公司",
+                "創研工業股份有限公司",
+                "高純度化學研究所股份有限公司",
+                "濱松赫德尼古斯股份有限公司",
+                "電氣化學工業股份有限公司",
+                "倉敷紡績股份有限公司",
+                "愛美科公司",
+                "液化空氣喬治克勞德方法研究及開發股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "德州儀器股份有限公司",
+              "candidates": [
+                "喬治洛德方法研究和開發液化空氣有限公司",
+                "法商液態空氣喬治斯克勞帝方法研究開發股份有限公司",
+                "日商濱松赫德尼古斯股份有限公司",
+                "東芝股份有限公司",
+                "村田機械股份有限公司",
+                "拓普康股份有限公司",
+                "豊田自動織機股份有限公司",
+                "創研工業股份有限公司",
+                "高純度化學研究所股份有限公司",
+                "濱松赫德尼古斯股份有限公司",
+                "電氣化學工業股份有限公司",
+                "倉敷紡績股份有限公司",
+                "愛美科公司",
+                "液化空氣喬治克勞德方法研究及開發股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "豊田自動織機股份有限公司",
+              "candidates": [
+                "喬治洛德方法研究和開發液化空氣有限公司",
+                "法商液態空氣喬治斯克勞帝方法研究開發股份有限公司",
+                "日商濱松赫德尼古斯股份有限公司",
+                "東芝股份有限公司",
+                "村田機械股份有限公司",
+                "拓普康股份有限公司",
+                "德州儀器股份有限公司",
+                "創研工業股份有限公司",
+                "高純度化學研究所股份有限公司",
+                "濱松赫德尼古斯股份有限公司",
+                "電氣化學工業股份有限公司",
+                "倉敷紡績股份有限公司",
+                "愛美科公司",
+                "液化空氣喬治克勞德方法研究及開發股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "創研工業股份有限公司",
+              "candidates": [
+                "喬治洛德方法研究和開發液化空氣有限公司",
+                "法商液態空氣喬治斯克勞帝方法研究開發股份有限公司",
+                "日商濱松赫德尼古斯股份有限公司",
+                "東芝股份有限公司",
+                "村田機械股份有限公司",
+                "拓普康股份有限公司",
+                "德州儀器股份有限公司",
+                "豊田自動織機股份有限公司",
+                "高純度化學研究所股份有限公司",
+                "濱松赫德尼古斯股份有限公司",
+                "電氣化學工業股份有限公司",
+                "倉敷紡績股份有限公司",
+                "愛美科公司",
+                "液化空氣喬治克勞德方法研究及開發股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "高純度化學研究所股份有限公司",
+              "candidates": [
+                "喬治洛德方法研究和開發液化空氣有限公司",
+                "法商液態空氣喬治斯克勞帝方法研究開發股份有限公司",
+                "日商濱松赫德尼古斯股份有限公司",
+                "東芝股份有限公司",
+                "村田機械股份有限公司",
+                "拓普康股份有限公司",
+                "德州儀器股份有限公司",
+                "豊田自動織機股份有限公司",
+                "創研工業股份有限公司",
+                "濱松赫德尼古斯股份有限公司",
+                "電氣化學工業股份有限公司",
+                "倉敷紡績股份有限公司",
+                "愛美科公司",
+                "液化空氣喬治克勞德方法研究及開發股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "濱松赫德尼古斯股份有限公司",
+              "candidates": [
+                "喬治洛德方法研究和開發液化空氣有限公司",
+                "法商液態空氣喬治斯克勞帝方法研究開發股份有限公司",
+                "日商濱松赫德尼古斯股份有限公司",
+                "東芝股份有限公司",
+                "村田機械股份有限公司",
+                "拓普康股份有限公司",
+                "德州儀器股份有限公司",
+                "豊田自動織機股份有限公司",
+                "創研工業股份有限公司",
+                "高純度化學研究所股份有限公司",
+                "電氣化學工業股份有限公司",
+                "倉敷紡績股份有限公司",
+                "愛美科公司",
+                "液化空氣喬治克勞德方法研究及開發股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "電氣化學工業股份有限公司",
+              "candidates": [
+                "喬治洛德方法研究和開發液化空氣有限公司",
+                "法商液態空氣喬治斯克勞帝方法研究開發股份有限公司",
+                "日商濱松赫德尼古斯股份有限公司",
+                "東芝股份有限公司",
+                "村田機械股份有限公司",
+                "拓普康股份有限公司",
+                "德州儀器股份有限公司",
+                "豊田自動織機股份有限公司",
+                "創研工業股份有限公司",
+                "高純度化學研究所股份有限公司",
+                "濱松赫德尼古斯股份有限公司",
+                "倉敷紡績股份有限公司",
+                "愛美科公司",
+                "液化空氣喬治克勞德方法研究及開發股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "倉敷紡績股份有限公司",
+              "candidates": [
+                "喬治洛德方法研究和開發液化空氣有限公司",
+                "法商液態空氣喬治斯克勞帝方法研究開發股份有限公司",
+                "日商濱松赫德尼古斯股份有限公司",
+                "東芝股份有限公司",
+                "村田機械股份有限公司",
+                "拓普康股份有限公司",
+                "德州儀器股份有限公司",
+                "豊田自動織機股份有限公司",
+                "創研工業股份有限公司",
+                "高純度化學研究所股份有限公司",
+                "濱松赫德尼古斯股份有限公司",
+                "電氣化學工業股份有限公司",
+                "愛美科公司",
+                "液化空氣喬治克勞德方法研究及開發股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "愛美科公司",
+              "candidates": [
+                "喬治洛德方法研究和開發液化空氣有限公司",
+                "法商液態空氣喬治斯克勞帝方法研究開發股份有限公司",
+                "日商濱松赫德尼古斯股份有限公司",
+                "東芝股份有限公司",
+                "村田機械股份有限公司",
+                "拓普康股份有限公司",
+                "德州儀器股份有限公司",
+                "豊田自動織機股份有限公司",
+                "創研工業股份有限公司",
+                "高純度化學研究所股份有限公司",
+                "濱松赫德尼古斯股份有限公司",
+                "電氣化學工業股份有限公司",
+                "倉敷紡績股份有限公司",
+                "液化空氣喬治克勞德方法研究及開發股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "液化空氣喬治克勞德方法研究及開發股份有限公司",
+              "candidates": [
+                "喬治洛德方法研究和開發液化空氣有限公司",
+                "法商液態空氣喬治斯克勞帝方法研究開發股份有限公司",
+                "日商濱松赫德尼古斯股份有限公司",
+                "東芝股份有限公司",
+                "村田機械股份有限公司",
+                "拓普康股份有限公司",
+                "德州儀器股份有限公司",
+                "豊田自動織機股份有限公司",
+                "創研工業股份有限公司",
+                "高純度化學研究所股份有限公司",
+                "濱松赫德尼古斯股份有限公司",
+                "電氣化學工業股份有限公司",
+                "倉敷紡績股份有限公司",
+                "愛美科公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "先進微裝置股份有限公司",
+              "candidates": [
+                "美商先進微裝置股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "美商先進微裝置股份有限公司",
+              "candidates": [
+                "先進微裝置股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "日商中央玻璃股份有限公司",
+              "candidates": [
+                "中央硝子股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "中央玻璃股份有限公司",
+              "candidates": [
+                "中央硝子股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "CKD股份有限公司",
+              "candidates": [
+                "日商CKD股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "日商CKD股份有限公司",
+              "candidates": [
+                "CKD股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "大亨股份有限公司",
+              "candidates": [
+                "日商大亨股份有限公司",
+                "日商達誼恆股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "日商大亨股份有限公司",
+              "candidates": [
+                "大亨股份有限公司",
+                "日商達誼恆股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "日商達誼恆股份有限公司",
+              "candidates": [
+                "大亨股份有限公司",
+                "日商大亨股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "日商大金工業股份有限公司",
+              "candidates": [
+                "大金工業股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "大金工業股份有限公司",
+              "candidates": [
+                "日商大金工業股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "福吉米股份有限公司",
+              "candidates": [
+                "日商福吉米股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "日商福吉米股份有限公司",
+              "candidates": [
+                "福吉米股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "日商平田機工股份有限公司",
+              "candidates": [
+                "平田機工股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "平田機工股份有限公司",
+              "candidates": [
+                "日商平田機工股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "美商國際商業機器股份有限公司",
+              "candidates": [
+                "國際商業機器股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "國際商業機器股份有限公司",
+              "candidates": [
+                "美商國際商業機器股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "日商岩谷產業股份有限公司",
+              "candidates": [
+                "岩谷產業股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "岩谷產業股份有限公司",
+              "candidates": [
+                "日商岩谷產業股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "日商JSR股份有限公司",
+              "candidates": [
+                "JSR股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "JSR股份有限公司",
+              "candidates": [
+                "日商JSR股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "日商島津製作所股份有限公司",
+              "candidates": [
+                "島津製作所股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "島津製作所股份有限公司",
+              "candidates": [
+                "日商島津製作所股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "住友大阪水泥股份有限公司",
+              "candidates": [
+                "日商住友大阪水泥股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "日商住友大阪水泥股份有限公司",
+              "candidates": [
+                "住友大阪水泥股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "日商東京電子股份有限公司",
+              "candidates": [
+                "日商東京威力科創股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "東京電力股份有限公司",
+              "candidates": [
+                "日商東京威力科創股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "東京電子有限公司",
+              "candidates": [
+                "日商東京威力科創股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "物質研究公司",
+              "candidates": [
+                "日商東京威力科創股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "日商東京應化工業股份有限公司",
+              "candidates": [
+                "東京應化工業股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "東京應化工業股份有限公司",
+              "candidates": [
+                "日商東京應化工業股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "日本傑恩股份有限公司",
+              "candidates": [
+                "日本瑞翁股份有限公司",
+                "日本泉瑞股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "日本瑞翁股份有限公司",
+              "candidates": [
+                "日本傑恩股份有限公司",
+                "日本泉瑞股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "日本泉瑞股份有限公司",
+              "candidates": [
+                "日本傑恩股份有限公司",
+                "日本瑞翁股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            }
+          ],
+          "english_anchor_merge_count": 0,
+          "bilingual_pair_merge_count": 4,
+          "retained_candidate_count": 56,
+          "affected_application_count": 5117,
+          "minimum_pair_applications_per_name": 2
+        },
+        "invalid_legal_fragment_application_count": 0,
+        "invalid_legal_fragment_samples": []
+      }
+    },
+    {
+      "id": "grant_summary",
+      "status": "PASS",
+      "message": "已核准／公告申請案 22,803 件（占專利池 60.44%）",
+      "metrics": {
+        "grant_count": 22803,
+        "grant_share_pct": 60.44,
+        "peak_application_year": 2020,
+        "peak_application_year_count": 1161,
+        "top_country": "JP",
+        "top_country_count": 15719,
+        "counting_basis": "application",
+        "trend_basis": "application_year"
+      }
+    },
+    {
+      "id": "priority_normalization",
+      "status": "PASS",
+      "message": "優先權來源解析率 99.99%",
+      "metrics": {
+        "item_count": 41428,
+        "unknown_item_count": 6,
+        "parse_rate_pct": 99.99,
+        "unknown_samples": [
+          "305653 19000101",
+          "275392 19000101",
+          "271292 19000101",
+          "BE 19710766404 19710428",
+          "NL 19710005542 19710423",
+          "ZA 19710002188 19710405"
+        ]
+      }
+    },
+    {
+      "id": "classification_match",
+      "status": "PASS",
+      "message": "未指定分類檔；IPC Domain 僅顯示專利清單",
+      "metrics": {
+        "enabled": false
+      }
+    },
+    {
+      "id": "payload_optimization",
+      "status": "PASS",
+      "message": "compact records 37,729 筆；raw_records 已移除",
+      "metrics": {
+        "record_count": 37729,
+        "raw_records_present": false
+      }
+    },
+    {
+      "id": "shared_site_bundle",
+      "status": "PASS",
+      "message": "shared-site 公司資料已新增：data/tokyo-electron/；輸出 companies.json 已同步",
+      "metrics": {
+        "slug": "tokyo-electron",
+        "output_root": "C:\\AI專利情報系統_v1\\10_專案資料\\P019_專利情報庫_東京威力科創\\09_輸出檔",
+        "registry_source": "C:\\mywebsite\\company_dashboard\\companies.json",
+        "registry_output": "C:\\AI專利情報系統_v1\\10_專案資料\\P019_專利情報庫_東京威力科創\\09_輸出檔\\companies.json",
+        "registry_action": "added",
+        "registry_company_count": 15,
+        "summary_bytes": 1025110,
+        "records_bytes": 18508693,
+        "classification_bytes": 194
+      }
+    }
+  ],
+  "shared_site": {
+    "output_root": "C:\\AI專利情報系統_v1\\10_專案資料\\P019_專利情報庫_東京威力科創\\09_輸出檔",
+    "slug": "tokyo-electron",
+    "company_url": "company.html?c=tokyo-electron",
+    "data_path": "data/tokyo-electron",
+    "registry_source": "C:\\mywebsite\\company_dashboard\\companies.json",
+    "registry_output": "C:\\AI專利情報系統_v1\\10_專案資料\\P019_專利情報庫_東京威力科創\\09_輸出檔\\companies.json"
+  }
+}

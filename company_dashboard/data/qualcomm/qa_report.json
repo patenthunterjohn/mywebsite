@@ -1,23 +1,23 @@
 {
   "schema_version": "1.0",
-  "generator_version": "patent_html_pipeline_v2.6.8.6",
-  "build_id": "20261201_101528",
+  "generator_version": "patent_html_pipeline_v2.6.8.9",
+  "build_id": "20270102_212111",
   "company": "Qualcomm",
   "output_mode": "shared-site",
-  "status": "WARN",
+  "status": "PASS",
   "checks": [
     {
       "id": "patent_pool",
       "status": "PASS",
-      "message": "公司專利池 75,453 件",
+      "message": "公司專利池 75,983 件",
       "metrics": {
-        "pool_size": 75453
+        "pool_size": 75983
       }
     },
     {
       "id": "company_filter",
       "status": "PASS",
-      "message": "公司過濾後保留 75,453 件申請案",
+      "message": "公司過濾後保留 75,983 件申請案",
       "metrics": {
         "enabled": true,
         "company": "Qualcomm",
@@ -27,451 +27,131 @@
           "美商高通公司",
           "QUALCOMM MEMS Technologies, Inc.",
           "奎康公司",
+          "高通微機電系統科技公司",
           "QUALCOMM Technologies, Inc.",
           "Qualcomm Atheros, Inc.",
           "Qualcomm Innovation Center, Inc.",
           "QUALCOMM TECHNOLOGIES INTERNATIONAL, LTD.",
+          "高通拓展技術股份有限公司",
+          "高通微機電系統技術公司",
           "Qualcomm Connected Experiences, Inc.",
           "QUALCOMM SWITCH CORP.",
           "Qualcomm iSkoot, Inc.",
+          "美商高通科技公司",
+          "QUALCOMM AUTO LTD.",
           "美商.高通公司",
           "高通股份有限公司",
           "美國高通公司",
+          "高通安瑟斯公司",
+          "高通劍橋股份有限公司",
           "Qualcomm Corporation",
+          "高通創銳訊科技股份有限公司",
+          "高通科技公司",
+          "高通科技股份有限公司",
+          "QUALCOMM ATHEROS TECHNOLOGY LTD.",
           "QUALCOMM CAMBRIDGE LIMITED",
           "QUALCOMM MEMS Technologies",
           "Qualcomm Intelligent Solutions, Inc.",
+          "高通技術國際有限公司",
+          "高通連接經驗公司",
           "Qualcomm",
+          "奎拉康門斯技術公司",
           "美商奎康公司",
+          "高通MEMS科技股份有限公司",
           "QUALCOMM (UK) LIMITED",
+          "QUALCOMM FYX, Inc.",
           "QUALCOMM MEMS Technology, Inc.",
           "QUALCOMM TECHNOLOGIES",
           "Qualcomm Atherons, Inc.",
-          "Qualcomm Mems Technologies Co., Ltd."
+          "Qualcomm Mems Technologies Co., Ltd.",
+          "美商高通開關股份有限公司",
+          "英商高通技術國際有限公司",
+          "高樂肯弗雷瑞恩科技有限公司",
+          "高通亞瑟羅斯公司",
+          "高通光電科技公司",
+          "高通艾瑟羅斯公司",
+          "高通阿瑟羅斯股份有限公司"
         ],
         "raw_row_count": 115876,
-        "kept_row_count": 115279,
-        "excluded_row_count": 597,
+        "kept_row_count": 115875,
+        "excluded_row_count": 1,
         "raw_application_count": 75984,
-        "kept_application_count": 75453,
-        "excluded_application_count": 531,
+        "kept_application_count": 75983,
+        "excluded_application_count": 1,
         "excluded_samples": [
           {
-            "_資料國別": "TW",
-            "申請號": "TW093103981",
-            "公開/公告號": "TWI256941B",
-            "專利名稱": "微機電顯示單元及製造方法;A MICRO ELECTRO MECHANICAL SYSTEM DISPLAY CELL AND METHOD FOR FABRICATING THEREOF",
-            "申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW093106396",
-            "公開/公告號": "TWI261683B",
-            "專利名稱": "光干涉式反射單元以及其修理方法;INTERFERENCE REFLECTIVE ELEMENT AND REPAIRING METHOD THEREOF",
-            "申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW091112436",
-            "公開/公告號": "TWI284460B",
-            "專利名稱": "低密度對偶檢查碼之解碼方法與裝置;METHODS AND APPARATUS FOR DECODING LDPC CODES",
-            "申請人": "高樂肯弗雷瑞恩科技有限公司;QUALCOMM FLARION TECHNOLOGIES, INC.",
-            "第一申請人": "高樂肯弗雷瑞恩科技有限公司;QUALCOMM FLARION TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW091137264",
-            "公開/公告號": "TWI289708B",
-            "專利名稱": "光干涉式彩色顯示面板;OPTICAL INTERFERENCE TYPE COLOR DISPLAY",
-            "申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW092101978",
-            "公開/公告號": "TWI302628B",
-            "專利名稱": "光干涉式顯示器面板及其製造方法",
-            "申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW092122565",
-            "公開/公告號": "TWI305599B",
-            "專利名稱": "光干涉式顯示面板及其製造方法;INTERFERENCE DISPLAY PANEL AND METHOD THEREOF",
-            "申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW095139009",
-            "公開/公告號": "TWI318325B",
-            "專利名稱": "逐行電子驅動方法及微機電系統裝置;LINE-AT-A-TIME ELECTRONIC DRIVING METHOD AND MICRO-ELECTROMECHANICAL SYSTEMS DEVICE",
-            "申請人": "奎拉康門斯技術公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "奎拉康門斯技術公司;QUALCOMM MEMS TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW094103300",
-            "公開/公告號": "TWI338168B",
-            "專利名稱": "空間光調變器;SPATIAL LIGHT MODULATOR",
-            "申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW098130331",
-            "公開/公告號": "TWI343505B",
-            "專利名稱": "逐行電子驅動方法及微機電系統裝置;LINE-AT-A-TIME ELECTRONIC DRIVING METHOD AND MICRO-ELECTROMECHANICAL SYSTEMS DEVICE",
-            "申請人": "奎拉康門斯技術公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "奎拉康門斯技術公司;QUALCOMM MEMS TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW094127184",
-            "公開/公告號": "TWI353335B",
-            "專利名稱": "封裝基板之方法及裝置;METHOD AND DEVICE FOR PACKAGING A SUBSTRATE",
-            "申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW094129408",
-            "公開/公告號": "TWI353337B",
-            "專利名稱": "致動微機電系統顯示元件之系統及方法;SYSTEMS AND METHODS OF ACTUATING MEMS DISPLAY ELEMENTS",
-            "申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW094132580",
-            "公開/公告號": "TWI353333B",
-            "專利名稱": "保護干涉測量調變器免於靜電放電（ＥＳＤ）之方法及裝置;METHOD AND DEVICE FOR PROTECTING INTERFEROMETRIC MODULATORS FROM ELECTROSTATIC DISCHARGE",
-            "申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW096150921",
-            "公開/公告號": "TWI353336B",
-            "專利名稱": "微機電元件之變更暫時反應;ALTERING TEMPORAL RESPONSE OF MICRO ELECTROMECHANICAL ELEMENTS",
-            "申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW093124641",
-            "公開/公告號": "TWI357222B",
-            "專利名稱": "無線系統之重複編碼;REPETITION CODING FOR A WIRELESS SYSTEM",
-            "申請人": "高通艾瑟羅斯公司;QUALCOMM ATHEROS, INC.",
-            "第一申請人": "高通艾瑟羅斯公司;QUALCOMM ATHEROS, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW093133321",
-            "公開/公告號": "TWI357984B",
-            "專利名稱": "具有未解除之薄膜構件的微機電系統裝置;MEMS DEVICES WITH UNRELEASED THIN FILM COMPONENTS",
-            "申請人": "高通ＭＥＭＳ科技股份有限公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "高通ＭＥＭＳ科技股份有限公司;QUALCOMM MEMS TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW097124769",
-            "公開/公告號": "TWI357884B",
-            "專利名稱": "具有與機械及電氣功能分離的光學功能的微機電裝置;MICROELECTROMECHANICAL DEVICE WITH OPTICAL FUNCTION SEPARATED FROM MECHANICAL AND ELECTRICAL FUNCTION",
-            "申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW093124794",
-            "公開/公告號": "TWI358550B",
-            "專利名稱": "可分離之調變器;SEPARABLE MODULATOR",
-            "申請人": "高通ＭＥＭＳ科技股份有限公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "高通ＭＥＭＳ科技股份有限公司;QUALCOMM MEMS TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW094133097",
-            "公開/公告號": "TWI360520B",
-            "專利名稱": "用在干涉調變器之製程控制監控;PROCESS CONTROL MONITORS FOR INTERFEROMETRIC MODULATORS",
-            "申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW094133126",
-            "公開/公告號": "TWI360518B",
-            "專利名稱": "用於干涉調變器之製程控制監控;PROCESS CONTROL MONITORS FOR INTERFEROMETRIC MODULATORS",
-            "申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW093126925",
-            "公開/公告號": "TWI362842B",
-            "專利名稱": "毛刺降減技術;SPUR MITIGATION TECHNIQUES",
-            "申請人": "高通創銳訊科技股份有限公司;QUALCOMM ATHEROS, INC.",
-            "第一申請人": "高通創銳訊科技股份有限公司;QUALCOMM ATHEROS, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW093126926",
-            "公開/公告號": "TWI362856B",
-            "專利名稱": "無線維持/控制無線網路中網路介面卡的方法;METHOD OF WIRELESSLY MAINTAINING/CONTROLLING A NETWORK INTERFACE CARD IN A WIRELESS NETWORK",
-            "申請人": "高通創銳訊科技股份有限公司;QUALCOMM ATHEROS, INC.",
-            "第一申請人": "高通創銳訊科技股份有限公司;QUALCOMM ATHEROS, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW094104254",
-            "公開/公告號": "TWI366344B",
-            "專利名稱": "用於選擇差動輸出的相位選擇器及操作相位選擇器的方法及設計相位選擇器的方法;PHASE SELECTOR FOR SELECTING DIFFERENTIAL OUTPUT AND METHOD OF OPERATING PHASE SELECTOR AND METHOD OF DESIGNING PHASE SELECTOR",
-            "申請人": "高通創銳訊科技股份有限公司;QUALCOMM ATHEROS, INC.",
-            "第一申請人": "高通創銳訊科技股份有限公司;QUALCOMM ATHEROS, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW094129173",
-            "公開/公告號": "TWI370102B",
-            "專利名稱": "用以封裝一顯示器之方法及系統;METHOD AND SYSTEM FOR PACKAGING A DISPLAY",
-            "申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW093104264",
-            "公開/公告號": "TWI371171B",
-            "專利名稱": "可選擇忽略傳輸媒介上之共頻道傳輸之方法及裝置;METHOD AND APPARATUS FOR SELECTIVE DISREGARD OF CO-CHANNEL TRANSMISSIONS ON A MEDIUM",
-            "申請人": "高通安瑟斯公司;QUALCOMM ATHEROS, INC.",
-            "第一申請人": "高通安瑟斯公司;QUALCOMM ATHEROS, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW094130567",
-            "公開/公告號": "TWI370799B",
-            "專利名稱": "用以寫入資料至微機電系統顯示元件之方法及系統;METHOD AND SYSTEM FOR WRITING DATA TO MEMS DISPLAY ELEMENTS",
-            "申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW093133666",
-            "公開/公告號": "TWI372528B",
-            "專利名稱": "多輸入多輸出系統及方法;MULTIPLE-INPUT MULTIPLE-OUTPUT SYSTEM AND METHOD",
-            "申請人": "高通創銳訊科技股份有限公司;QUALCOMM ATHEROS, INC.",
-            "第一申請人": "高通創銳訊科技股份有限公司;QUALCOMM ATHEROS, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW093130580",
-            "公開/公告號": "TWI373217B",
-            "專利名稱": "高資料率寬頻封包化無線通訊信號之多天線發射器波束形成裝置及方法;APPARATUS AND METHOD OF MULTIPLE ANTENNA TRANSMITTER BEAMFORMING OF HIGH DATA RATE WIDEBAND PACKETIZED WIRELESS COMMUNICATION SIGNALS",
-            "申請人": "高通阿瑟羅斯股份有限公司;QUALCOMM ATHEROS, INC.",
-            "第一申請人": "高通阿瑟羅斯股份有限公司;QUALCOMM ATHEROS, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW094129122",
-            "公開/公告號": "TWI374852B",
-            "專利名稱": "驅動雙穩顯示裝置之方法、製程、及系統;METHOD, PROCESS, AND SYSTEM FOR DRIVING A BI-STABLE DISPLAY",
-            "申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW094131698",
-            "公開/公告號": "TWI374854B",
-            "專利名稱": "控制一微機電系統裝置內結構之機電行為;CONTROLLING ELECTROMECHANICAL BEHAVIOR OF STRUCTURES WITHIN A MICROELECTROMECHANICAL SYSTEMS DEVICE",
-            "申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW094104253",
-            "公開/公告號": "TWI376120B",
-            "專利名稱": "ＷＬＡＮ裝置中實現位置知悉;IMPLEMENTING LOCATION AWARENESS IN WLAN DEVICES",
-            "申請人": "高通創銳訊科技股份有限公司;QUALCOMM ATHEROS, INC.",
-            "第一申請人": "高通創銳訊科技股份有限公司;QUALCOMM ATHEROS, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW094128946",
-            "公開/公告號": "TWI375657B",
-            "專利名稱": "驅動微機電元件之設備、系統及方法;DEVICE,SYSTEM, AND METHOD OF DRIVING MEMS ELEMENTS",
-            "申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW094133193",
-            "公開/公告號": "TWI381234B",
-            "專利名稱": "用於調整一顯示器內之色彩之方法及裝置;METHOD AND DEVICE FOR MANIPULATING COLOR IN DISPLAY",
-            "申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW094126282",
-            "公開/公告號": "TWI382693B",
-            "專利名稱": "使用波束成型及多樣化之無線通信;WIRELESS COMMUNICATION USING BEAM FORMING AND DIVERSITY",
-            "申請人": "高通安瑟斯公司;QUALCOMM ATHEROS, INC.",
-            "第一申請人": "高通安瑟斯公司;QUALCOMM ATHEROS, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW094133408",
-            "公開/公告號": "TWI382216B",
-            "專利名稱": "用於將光導向顯示器有效區之光學膜;OPTICAL FILMS FOR DIRECTING LIGHT TOWARDS ACTIVE AREAS OF DISPLAYS",
-            "申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW093133669",
-            "公開/公告號": "TWI387246B",
-            "專利名稱": "適應性干擾豁免控制;ADAPTIVE INTERFERENCE IMMUNITY CONTROL",
-            "申請人": "高通安瑟斯公司;QUALCOMM ATHEROS, INC.",
-            "第一申請人": "高通安瑟斯公司;QUALCOMM ATHEROS, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW094132579",
-            "公開/公告號": "TWI386681B",
-            "專利名稱": "用於操縱顯示器中色彩之方法以及裝置;METHOD AND DEVICE FOR MANIPULATING COLOR IN A DISPLAY",
-            "申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW094132357",
-            "公開/公告號": "TWI387780B",
-            "專利名稱": "用於製造使用去除處理技術之干涉裝置之方法、顯示面板及顯示裝置;METHOD OF FABRICATING INTERFEROMETRIC DEVICES USING LIFT-OFF PROCESSING TECHNIQUES, DISPLAY PANEL, AND DISPLAY DEVICE",
-            "申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW094127353",
-            "公開/公告號": "TWI388914B",
-            "專利名稱": "干涉式調變器、包含具有整合濾色鏡之空間光線調變器陣列的顯示裝置、其製造方法及操作方法;INTERFEROMETRIC MODULATOR DISPLAY DEVICE HAVING AN ARRAY OF SPATIAL LIGHT MODULATORS WITH INTEGRATED COLOR FILTERS, AND MANUFACTURING METHOD AND OPERATING METHOD THEREOF",
-            "申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW094132663",
-            "公開/公告號": "TWI388915B",
-            "專利名稱": "顯示器用觸控螢幕;TOUCHSCREENS FOR DISPLAYS",
-            "申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW094133283",
-            "公開/公告號": "TWI389839B",
-            "專利名稱": "激勵微機電系統顯示元件之系統及方法;SYSTEMS AND METHODS OF ACTUATING MEMS DISPLAY ELEMENTS",
-            "申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW097130127",
-            "公開/公告號": "TWI390643B",
-            "專利名稱": "微機電系統裝置及其互連;MEMS DEVICE AND INTERCONNECTS FOR SAME",
-            "申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW094130738",
-            "公開/公告號": "TWI391317B",
-            "專利名稱": "機電系統及顯示器之方法及裝置;METHOD AND DEVICE OF ELECTROMECHANICAL SYSTEMS AND DISPLAYS",
-            "申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW094132852",
-            "公開/公告號": "TWI391706B",
-            "專利名稱": "於一顯示器中用以操縱色彩之方法及裝置;METHOD AND DEVICE FOR MANIPULATING COLOR IN A DISPLAY",
-            "申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW094127807",
-            "公開/公告號": "TWI397054B",
-            "專利名稱": "雙態顯示器之控制器及驅動器特性;CONTROLLER AND DRIVER FEATURES FOR BI-STABLE DISPLAY",
-            "申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW094132213",
-            "公開/公告號": "TWI402598B",
-            "專利名稱": "用以控制顯示器角度特色之光學膜;OPTICAL FILMS FOR CONTROLLING ANGULAR CHARACTERISTICS OF DISPLAYS",
-            "申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW097124776",
-            "公開/公告號": "TWI402536B",
-            "專利名稱": "具有與機械及電氣功能分離的光學功能之微機電裝置;MICROELECTROMECHANICAL DEVICE WITH OPTICAL FUNCTION SEPARATED FROM MECHANICAL AND ELECTRICAL FUNCTION",
-            "申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW094127143",
-            "公開/公告號": "TWI403769B",
-            "專利名稱": "照明使用背光之干涉調變器之系統及方法;SYSTEM AND METHOD OF ILLUMINATING INTERFEROMETRIC MODULATORS USING BACKLIGHTING",
-            "申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW094133428",
-            "公開/公告號": "TWI403456B",
-            "專利名稱": "微機電裝置、微機電開關、包含微機電開關之顯示系統、及操作及製造微機電開關之方法;MEMS DEVICE, MEMS SWITCH, DISPLAY SYSTEM COMPRISING MEMS SWITCH, AND METHODS OF OPERATING AND MAKING MEMS SWITCH",
-            "申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC."
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW095145715",
-            "公開/公告號": "TWI406230B",
-            "專利名稱": "用於寫入資料至微機電系統顯示元件之方法及系統;METHOD AND SYSTEM FOR WRITING DATA TO MEMS DISPLAY ELEMENTS",
-            "申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC",
-            "第一申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC"
-          },
-          {
-            "_資料國別": "TW",
-            "申請號": "TW094125846",
-            "公開/公告號": "TWI407145B",
-            "專利名稱": "用於干涉調變器之微機電操作的系統及方法;SYSTEM AND METHOD FOR MICRO-ELECTROMECHANICAL OPERATION OF AN INTERFEROMETRIC MODULATOR",
-            "申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC.",
-            "第一申請人": "高通微機電系統科技公司;QUALCOMM MEMS TECHNOLOGIES, INC."
+            "_資料國別": "US",
+            "申請號": "US11050932",
+            "公開/公告號": "US07587580B2",
+            "專利名稱": "Power efficient instruction prefetch mechanism",
+            "申請人": "QUALCOMM Corporated",
+            "第一申請人": "QUALCOMM Corporated"
           }
         ],
         "entity_resolution": {
           "enabled": true,
           "company": "Qualcomm",
           "target_names": [
-            "Qualcomm"
+            "Qualcomm",
+            "高通微機電系統科技公司",
+            "高通微機電系統技術公司",
+            "高通拓展技術股份有限公司",
+            "QUALCOMM FLARION TECHNOLOGIES, INC.",
+            "美商高通科技公司",
+            "高通科技公司",
+            "高通科技股份有限公司",
+            "高通安瑟斯公司",
+            "高通創銳訊科技股份有限公司",
+            "高通劍橋股份有限公司",
+            "高通技術國際有限公司",
+            "英商高通技術國際有限公司",
+            "高通連接經驗公司",
+            "奎拉康門斯技術公司",
+            "高通MEMS科技股份有限公司",
+            "美商高通開關股份有限公司",
+            "高樂肯弗雷瑞恩科技有限公司",
+            "高通亞瑟羅斯公司",
+            "高通艾瑟羅斯公司",
+            "高通阿瑟羅斯股份有限公司",
+            "高通光電科技公司",
+            "QUALCOMM AUTO LTD.",
+            "QUALCOMM ATHEROS TECHNOLOGY LTD.",
+            "QUALCOMM FYX, Inc."
           ],
           "anchor": "QUALCOMM Incorporated",
           "anchor_application_count": 59860,
-          "confirmed_entity_count": 26,
-          "candidate_entity_count": 26,
+          "confirmed_entity_count": 49,
+          "candidate_entity_count": 3,
           "excluded_target_entity_count": 1,
           "group_only_application_count": 0,
-          "candidate_application_count": 531,
-          "unresolved_target_text_application_count": 531,
-          "manual_aliases": [],
+          "candidate_application_count": 1,
+          "unresolved_target_text_application_count": 1,
+          "manual_aliases": [
+            "高通微機電系統科技公司",
+            "高通微機電系統技術公司",
+            "高通拓展技術股份有限公司",
+            "QUALCOMM FLARION TECHNOLOGIES, INC.",
+            "美商高通科技公司",
+            "高通科技公司",
+            "高通科技股份有限公司",
+            "高通安瑟斯公司",
+            "高通創銳訊科技股份有限公司",
+            "高通劍橋股份有限公司",
+            "高通技術國際有限公司",
+            "英商高通技術國際有限公司",
+            "高通連接經驗公司",
+            "奎拉康門斯技術公司",
+            "高通MEMS科技股份有限公司",
+            "美商高通開關股份有限公司",
+            "高樂肯弗雷瑞恩科技有限公司",
+            "高通亞瑟羅斯公司",
+            "高通艾瑟羅斯公司",
+            "高通阿瑟羅斯股份有限公司",
+            "高通光電科技公司",
+            "QUALCOMM AUTO LTD.",
+            "QUALCOMM ATHEROS TECHNOLOGY LTD.",
+            "QUALCOMM FYX, Inc."
+          ],
           "manual_excludes": [],
           "confirmed_entities": [
             {
@@ -595,6 +275,26 @@
               ]
             },
             {
+              "name": "高通微機電系統科技公司",
+              "match_aliases": [
+                "QUALCOMM MEMS TECHNOLOGIES, INC",
+                "QUALCOMM MEMS TECHNOLOGIES, INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 404,
+              "year_min": 2002,
+              "year_max": 2016,
+              "relative_to_anchor_pct": 0.675,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 19.25,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
               "name": "QUALCOMM Technologies, Inc.",
               "match_aliases": [],
               "local_name_available": true,
@@ -683,6 +383,44 @@
               ]
             },
             {
+              "name": "高通拓展技術股份有限公司",
+              "match_aliases": [
+                "QUALCOMM FLARION TECHNOLOGIES, INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 67,
+              "year_min": 2006,
+              "year_max": 2007,
+              "relative_to_anchor_pct": 0.112,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 3.42,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "高通微機電系統技術公司",
+              "match_aliases": [
+                "QUALCOMM MEMS TECHNOLOGIES, INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 34,
+              "year_min": 2013,
+              "year_max": 2013,
+              "relative_to_anchor_pct": 0.057,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 5.93,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
               "name": "Qualcomm Connected Experiences, Inc.",
               "match_aliases": [],
               "local_name_available": true,
@@ -740,6 +478,42 @@
                 "organization_marker",
                 "inventor_overlap>=25%",
                 "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "美商高通科技公司",
+              "match_aliases": [
+                "QUALCOMM TECHNOLOGIES, INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 11,
+              "year_min": 2021,
+              "year_max": 2024,
+              "relative_to_anchor_pct": 0.018,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 2.99,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "QUALCOMM AUTO LTD.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 9,
+              "year_min": 2020,
+              "year_max": 2024,
+              "relative_to_anchor_pct": 0.015,
+              "inventor_overlap_pct": 19.05,
+              "ipc_jaccard_pct": 2.99,
+              "reasons": [
+                "manual_alias"
               ]
             },
             {
@@ -809,6 +583,44 @@
               ]
             },
             {
+              "name": "高通安瑟斯公司",
+              "match_aliases": [
+                "QUALCOMM ATHEROS, INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 7,
+              "year_min": 2004,
+              "year_max": 2014,
+              "relative_to_anchor_pct": 0.012,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 1.71,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "高通劍橋股份有限公司",
+              "match_aliases": [
+                "QUALCOMM CAMBRIDGE LIMITED"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 6,
+              "year_min": 2005,
+              "year_max": 2005,
+              "relative_to_anchor_pct": 0.01,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.85,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
               "name": "Qualcomm Corporation",
               "match_aliases": [],
               "local_name_available": true,
@@ -827,6 +639,80 @@
                 "exact_core_name",
                 "inventor_overlap>=25%",
                 "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "高通創銳訊科技股份有限公司",
+              "match_aliases": [
+                "QUALCOMM ATHEROS, INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 5,
+              "year_min": 2004,
+              "year_max": 2005,
+              "relative_to_anchor_pct": 0.008,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 1.71,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "高通科技公司",
+              "match_aliases": [
+                "QUALCOMM TECHNOLOGIES, INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 5,
+              "year_min": 2012,
+              "year_max": 2016,
+              "relative_to_anchor_pct": 0.008,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 1.71,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "高通科技股份有限公司",
+              "match_aliases": [
+                "QUALCOMM TECHNOLOGIES, INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 5,
+              "year_min": 2011,
+              "year_max": 2011,
+              "relative_to_anchor_pct": 0.008,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.85,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "QUALCOMM ATHEROS TECHNOLOGY LTD.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 3,
+              "year_min": 2006,
+              "year_max": 2012,
+              "relative_to_anchor_pct": 0.005,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 2.56,
+              "reasons": [
+                "manual_alias"
               ]
             },
             {
@@ -890,6 +776,44 @@
               ]
             },
             {
+              "name": "高通技術國際有限公司",
+              "match_aliases": [
+                "QUALCOMM TECHNOLOGIES INTERNATIONAL, LTD."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 3,
+              "year_min": 2011,
+              "year_max": 2012,
+              "relative_to_anchor_pct": 0.005,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 1.71,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "高通連接經驗公司",
+              "match_aliases": [
+                "QUALCOMM CONNECTED EXPERIENCES, INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 3,
+              "year_min": 2014,
+              "year_max": 2014,
+              "relative_to_anchor_pct": 0.005,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 1.28,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
               "name": "Qualcomm",
               "match_aliases": [],
               "local_name_available": true,
@@ -908,6 +832,25 @@
                 "exact_core_name",
                 "inventor_overlap>=25%",
                 "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "奎拉康門斯技術公司",
+              "match_aliases": [
+                "QUALCOMM MEMS TECHNOLOGIES, INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 2,
+              "year_min": 2002,
+              "year_max": 2002,
+              "relative_to_anchor_pct": 0.003,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.85,
+              "reasons": [
+                "manual_alias"
               ]
             },
             {
@@ -933,6 +876,25 @@
               ]
             },
             {
+              "name": "高通MEMS科技股份有限公司",
+              "match_aliases": [
+                "QUALCOMM MEMS TECHNOLOGIES, INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 2,
+              "year_min": 2004,
+              "year_max": 2004,
+              "relative_to_anchor_pct": 0.003,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 1.28,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
               "name": "QUALCOMM (UK) LIMITED",
               "match_aliases": [],
               "local_name_available": true,
@@ -950,6 +912,23 @@
                 "organization_marker",
                 "inventor_overlap>=25%",
                 "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "QUALCOMM FYX, Inc.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2014,
+              "year_max": 2014,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 1.28,
+              "reasons": [
+                "manual_alias"
               ]
             },
             {
@@ -1031,242 +1010,142 @@
                 "inventor_overlap>=25%",
                 "year_overlap_or_adjacent"
               ]
-            }
-          ],
-          "candidate_entities": [
+            },
             {
-              "name": "高通微機電系統科技公司",
+              "name": "美商高通開關股份有限公司",
               "match_aliases": [
-                "QUALCOMM MEMS TECHNOLOGIES, INC",
-                "QUALCOMM MEMS TECHNOLOGIES, INC."
+                "QUALCOMM SWITCH CORP."
               ],
               "local_name_available": true,
               "entity_type": "organization",
-              "status": "CANDIDATE",
-              "score": 73.0,
-              "application_count": 404,
-              "year_min": 2002,
-              "year_max": 2016,
-              "relative_to_anchor_pct": 0.675,
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2017,
+              "year_max": 2017,
+              "relative_to_anchor_pct": 0.002,
               "inventor_overlap_pct": 0.0,
-              "ipc_jaccard_pct": 19.25,
+              "ipc_jaccard_pct": 1.28,
               "reasons": [
-                "name_match=0.90",
-                "organization_marker",
-                "frequency>=0.5%_of_anchor",
-                "ipc_overlap>=5%",
-                "year_overlap_or_adjacent"
+                "manual_alias"
               ]
             },
             {
-              "name": "高通拓展技術股份有限公司",
+              "name": "英商高通技術國際有限公司",
+              "match_aliases": [
+                "QUALCOMM TECHNOLOGIES INTERNATIONAL, LTD."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2014,
+              "year_max": 2014,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.85,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "高樂肯弗雷瑞恩科技有限公司",
               "match_aliases": [
                 "QUALCOMM FLARION TECHNOLOGIES, INC."
               ],
               "local_name_available": true,
               "entity_type": "organization",
-              "status": "CANDIDATE",
-              "score": 66.0,
-              "application_count": 67,
-              "year_min": 2006,
-              "year_max": 2007,
-              "relative_to_anchor_pct": 0.112,
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2002,
+              "year_max": 2002,
+              "relative_to_anchor_pct": 0.002,
               "inventor_overlap_pct": 0.0,
-              "ipc_jaccard_pct": 3.42,
+              "ipc_jaccard_pct": 0.43,
               "reasons": [
-                "name_match=0.90",
-                "organization_marker",
-                "frequency>=0.1%_of_anchor",
-                "year_overlap_or_adjacent"
+                "manual_alias"
               ]
             },
             {
-              "name": "高通微機電系統技術公司",
+              "name": "高通亞瑟羅斯公司",
+              "match_aliases": [
+                "QUALCOMM ATHEROS, INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2012,
+              "year_max": 2012,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.43,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "高通光電科技公司",
               "match_aliases": [
                 "QUALCOMM MEMS TECHNOLOGIES, INC."
               ],
               "local_name_available": true,
               "entity_type": "organization",
-              "status": "CANDIDATE",
-              "score": 63.0,
-              "application_count": 34,
-              "year_min": 2013,
-              "year_max": 2013,
-              "relative_to_anchor_pct": 0.057,
-              "inventor_overlap_pct": 0.0,
-              "ipc_jaccard_pct": 5.93,
-              "reasons": [
-                "name_match=0.90",
-                "organization_marker",
-                "ipc_overlap>=5%",
-                "year_overlap_or_adjacent"
-              ]
-            },
-            {
-              "name": "美商高通科技公司",
-              "match_aliases": [
-                "QUALCOMM TECHNOLOGIES, INC."
-              ],
-              "local_name_available": true,
-              "entity_type": "organization",
-              "status": "CANDIDATE",
-              "score": 61.0,
-              "application_count": 11,
-              "year_min": 2021,
-              "year_max": 2024,
-              "relative_to_anchor_pct": 0.018,
-              "inventor_overlap_pct": 0.0,
-              "ipc_jaccard_pct": 2.99,
-              "reasons": [
-                "name_match=0.90",
-                "organization_marker",
-                "year_overlap_or_adjacent"
-              ]
-            },
-            {
-              "name": "QUALCOMM AUTO LTD.",
-              "match_aliases": [],
-              "local_name_available": true,
-              "entity_type": "organization",
-              "status": "CANDIDATE",
-              "score": 71.0,
-              "application_count": 9,
-              "year_min": 2020,
-              "year_max": 2024,
-              "relative_to_anchor_pct": 0.015,
-              "inventor_overlap_pct": 19.05,
-              "ipc_jaccard_pct": 2.99,
-              "reasons": [
-                "name_match=0.90",
-                "organization_marker",
-                "inventor_overlap>=8%",
-                "year_overlap_or_adjacent"
-              ]
-            },
-            {
-              "name": "高通安瑟斯公司",
-              "match_aliases": [
-                "QUALCOMM ATHEROS, INC."
-              ],
-              "local_name_available": true,
-              "entity_type": "organization",
-              "status": "CANDIDATE",
-              "score": 61.0,
-              "application_count": 7,
-              "year_min": 2004,
-              "year_max": 2014,
-              "relative_to_anchor_pct": 0.012,
-              "inventor_overlap_pct": 0.0,
-              "ipc_jaccard_pct": 1.71,
-              "reasons": [
-                "name_match=0.90",
-                "organization_marker",
-                "year_overlap_or_adjacent"
-              ]
-            },
-            {
-              "name": "高通劍橋股份有限公司",
-              "match_aliases": [
-                "QUALCOMM CAMBRIDGE LIMITED"
-              ],
-              "local_name_available": true,
-              "entity_type": "organization",
-              "status": "CANDIDATE",
-              "score": 61.0,
-              "application_count": 6,
-              "year_min": 2005,
-              "year_max": 2005,
-              "relative_to_anchor_pct": 0.01,
-              "inventor_overlap_pct": 0.0,
-              "ipc_jaccard_pct": 0.85,
-              "reasons": [
-                "name_match=0.90",
-                "organization_marker",
-                "year_overlap_or_adjacent"
-              ]
-            },
-            {
-              "name": "高通創銳訊科技股份有限公司",
-              "match_aliases": [
-                "QUALCOMM ATHEROS, INC."
-              ],
-              "local_name_available": true,
-              "entity_type": "organization",
-              "status": "CANDIDATE",
-              "score": 61.0,
-              "application_count": 5,
-              "year_min": 2004,
-              "year_max": 2005,
-              "relative_to_anchor_pct": 0.008,
-              "inventor_overlap_pct": 0.0,
-              "ipc_jaccard_pct": 1.71,
-              "reasons": [
-                "name_match=0.90",
-                "organization_marker",
-                "year_overlap_or_adjacent"
-              ]
-            },
-            {
-              "name": "高通科技公司",
-              "match_aliases": [
-                "QUALCOMM TECHNOLOGIES, INC."
-              ],
-              "local_name_available": true,
-              "entity_type": "organization",
-              "status": "CANDIDATE",
-              "score": 61.0,
-              "application_count": 5,
-              "year_min": 2012,
-              "year_max": 2016,
-              "relative_to_anchor_pct": 0.008,
-              "inventor_overlap_pct": 0.0,
-              "ipc_jaccard_pct": 1.71,
-              "reasons": [
-                "name_match=0.90",
-                "organization_marker",
-                "year_overlap_or_adjacent"
-              ]
-            },
-            {
-              "name": "高通科技股份有限公司",
-              "match_aliases": [
-                "QUALCOMM TECHNOLOGIES, INC."
-              ],
-              "local_name_available": true,
-              "entity_type": "organization",
-              "status": "CANDIDATE",
-              "score": 61.0,
-              "application_count": 5,
-              "year_min": 2011,
-              "year_max": 2011,
-              "relative_to_anchor_pct": 0.008,
-              "inventor_overlap_pct": 0.0,
-              "ipc_jaccard_pct": 0.85,
-              "reasons": [
-                "name_match=0.90",
-                "organization_marker",
-                "year_overlap_or_adjacent"
-              ]
-            },
-            {
-              "name": "QUALCOMM ATHEROS TECHNOLOGY LTD.",
-              "match_aliases": [],
-              "local_name_available": true,
-              "entity_type": "organization",
-              "status": "CANDIDATE",
-              "score": 61.0,
-              "application_count": 3,
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
               "year_min": 2006,
-              "year_max": 2012,
-              "relative_to_anchor_pct": 0.005,
+              "year_max": 2006,
+              "relative_to_anchor_pct": 0.002,
               "inventor_overlap_pct": 0.0,
-              "ipc_jaccard_pct": 2.56,
+              "ipc_jaccard_pct": 0.85,
               "reasons": [
-                "name_match=0.90",
-                "organization_marker",
-                "year_overlap_or_adjacent"
+                "manual_alias"
               ]
             },
+            {
+              "name": "高通艾瑟羅斯公司",
+              "match_aliases": [
+                "QUALCOMM ATHEROS, INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2004,
+              "year_max": 2004,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.85,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "高通阿瑟羅斯股份有限公司",
+              "match_aliases": [
+                "QUALCOMM ATHEROS, INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2004,
+              "year_max": 2004,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.85,
+              "reasons": [
+                "manual_alias"
+              ]
+            }
+          ],
+          "candidate_entities": [
             {
               "name": "QUALCOMM Corporated",
               "match_aliases": [],
@@ -1284,109 +1163,6 @@
                 "name_match=0.90",
                 "entity_type_unknown",
                 "inventor_overlap>=25%",
-                "year_overlap_or_adjacent"
-              ]
-            },
-            {
-              "name": "高通技術國際有限公司",
-              "match_aliases": [
-                "QUALCOMM TECHNOLOGIES INTERNATIONAL, LTD."
-              ],
-              "local_name_available": true,
-              "entity_type": "organization",
-              "status": "CANDIDATE",
-              "score": 61.0,
-              "application_count": 3,
-              "year_min": 2011,
-              "year_max": 2012,
-              "relative_to_anchor_pct": 0.005,
-              "inventor_overlap_pct": 0.0,
-              "ipc_jaccard_pct": 1.71,
-              "reasons": [
-                "name_match=0.90",
-                "organization_marker",
-                "year_overlap_or_adjacent"
-              ]
-            },
-            {
-              "name": "高通連接經驗公司",
-              "match_aliases": [
-                "QUALCOMM CONNECTED EXPERIENCES, INC."
-              ],
-              "local_name_available": true,
-              "entity_type": "organization",
-              "status": "CANDIDATE",
-              "score": 61.0,
-              "application_count": 3,
-              "year_min": 2014,
-              "year_max": 2014,
-              "relative_to_anchor_pct": 0.005,
-              "inventor_overlap_pct": 0.0,
-              "ipc_jaccard_pct": 1.28,
-              "reasons": [
-                "name_match=0.90",
-                "organization_marker",
-                "year_overlap_or_adjacent"
-              ]
-            },
-            {
-              "name": "奎拉康門斯技術公司",
-              "match_aliases": [
-                "QUALCOMM MEMS TECHNOLOGIES, INC."
-              ],
-              "local_name_available": true,
-              "entity_type": "organization",
-              "status": "CANDIDATE",
-              "score": 61.0,
-              "application_count": 2,
-              "year_min": 2002,
-              "year_max": 2002,
-              "relative_to_anchor_pct": 0.003,
-              "inventor_overlap_pct": 0.0,
-              "ipc_jaccard_pct": 0.85,
-              "reasons": [
-                "name_match=0.90",
-                "organization_marker",
-                "year_overlap_or_adjacent"
-              ]
-            },
-            {
-              "name": "高通MEMS科技股份有限公司",
-              "match_aliases": [
-                "QUALCOMM MEMS TECHNOLOGIES, INC."
-              ],
-              "local_name_available": true,
-              "entity_type": "organization",
-              "status": "CANDIDATE",
-              "score": 61.0,
-              "application_count": 2,
-              "year_min": 2004,
-              "year_max": 2004,
-              "relative_to_anchor_pct": 0.003,
-              "inventor_overlap_pct": 0.0,
-              "ipc_jaccard_pct": 1.28,
-              "reasons": [
-                "name_match=0.90",
-                "organization_marker",
-                "year_overlap_or_adjacent"
-              ]
-            },
-            {
-              "name": "QUALCOMM FYX, Inc.",
-              "match_aliases": [],
-              "local_name_available": true,
-              "entity_type": "organization",
-              "status": "CANDIDATE",
-              "score": 61.0,
-              "application_count": 1,
-              "year_min": 2014,
-              "year_max": 2014,
-              "relative_to_anchor_pct": 0.002,
-              "inventor_overlap_pct": 0.0,
-              "ipc_jaccard_pct": 1.28,
-              "reasons": [
-                "name_match=0.90",
-                "organization_marker",
                 "year_overlap_or_adjacent"
               ]
             },
@@ -1411,111 +1187,6 @@
               ]
             },
             {
-              "name": "美商高通開關股份有限公司",
-              "match_aliases": [
-                "QUALCOMM SWITCH CORP."
-              ],
-              "local_name_available": true,
-              "entity_type": "organization",
-              "status": "CANDIDATE",
-              "score": 61.0,
-              "application_count": 1,
-              "year_min": 2017,
-              "year_max": 2017,
-              "relative_to_anchor_pct": 0.002,
-              "inventor_overlap_pct": 0.0,
-              "ipc_jaccard_pct": 1.28,
-              "reasons": [
-                "name_match=0.90",
-                "organization_marker",
-                "year_overlap_or_adjacent"
-              ]
-            },
-            {
-              "name": "英商高通技術國際有限公司",
-              "match_aliases": [
-                "QUALCOMM TECHNOLOGIES INTERNATIONAL, LTD."
-              ],
-              "local_name_available": true,
-              "entity_type": "organization",
-              "status": "CANDIDATE",
-              "score": 61.0,
-              "application_count": 1,
-              "year_min": 2014,
-              "year_max": 2014,
-              "relative_to_anchor_pct": 0.002,
-              "inventor_overlap_pct": 0.0,
-              "ipc_jaccard_pct": 0.85,
-              "reasons": [
-                "name_match=0.90",
-                "organization_marker",
-                "year_overlap_or_adjacent"
-              ]
-            },
-            {
-              "name": "高樂肯弗雷瑞恩科技有限公司",
-              "match_aliases": [
-                "QUALCOMM FLARION TECHNOLOGIES, INC."
-              ],
-              "local_name_available": true,
-              "entity_type": "organization",
-              "status": "CANDIDATE",
-              "score": 61.0,
-              "application_count": 1,
-              "year_min": 2002,
-              "year_max": 2002,
-              "relative_to_anchor_pct": 0.002,
-              "inventor_overlap_pct": 0.0,
-              "ipc_jaccard_pct": 0.43,
-              "reasons": [
-                "name_match=0.90",
-                "organization_marker",
-                "year_overlap_or_adjacent"
-              ]
-            },
-            {
-              "name": "高通亞瑟羅斯公司",
-              "match_aliases": [
-                "QUALCOMM ATHEROS, INC."
-              ],
-              "local_name_available": true,
-              "entity_type": "organization",
-              "status": "CANDIDATE",
-              "score": 61.0,
-              "application_count": 1,
-              "year_min": 2012,
-              "year_max": 2012,
-              "relative_to_anchor_pct": 0.002,
-              "inventor_overlap_pct": 0.0,
-              "ipc_jaccard_pct": 0.43,
-              "reasons": [
-                "name_match=0.90",
-                "organization_marker",
-                "year_overlap_or_adjacent"
-              ]
-            },
-            {
-              "name": "高通光電科技公司",
-              "match_aliases": [
-                "QUALCOMM MEMS TECHNOLOGIES, INC."
-              ],
-              "local_name_available": true,
-              "entity_type": "organization",
-              "status": "CANDIDATE",
-              "score": 61.0,
-              "application_count": 1,
-              "year_min": 2006,
-              "year_max": 2006,
-              "relative_to_anchor_pct": 0.002,
-              "inventor_overlap_pct": 0.0,
-              "ipc_jaccard_pct": 0.85,
-              "reasons": [
-                "name_match=0.90",
-                "organization_marker",
-                "year_overlap_or_adjacent"
-              ]
-            },
-            {
               "name": "高通創新中心公司",
               "match_aliases": [
                 "QUALCOMM INNOVATION CENTER, INC."
@@ -1527,48 +1198,6 @@
               "application_count": 1,
               "year_min": 2010,
               "year_max": 2010,
-              "relative_to_anchor_pct": 0.002,
-              "inventor_overlap_pct": 0.0,
-              "ipc_jaccard_pct": 0.85,
-              "reasons": [
-                "name_match=0.90",
-                "organization_marker",
-                "year_overlap_or_adjacent"
-              ]
-            },
-            {
-              "name": "高通艾瑟羅斯公司",
-              "match_aliases": [
-                "QUALCOMM ATHEROS, INC."
-              ],
-              "local_name_available": true,
-              "entity_type": "organization",
-              "status": "CANDIDATE",
-              "score": 61.0,
-              "application_count": 1,
-              "year_min": 2004,
-              "year_max": 2004,
-              "relative_to_anchor_pct": 0.002,
-              "inventor_overlap_pct": 0.0,
-              "ipc_jaccard_pct": 0.85,
-              "reasons": [
-                "name_match=0.90",
-                "organization_marker",
-                "year_overlap_or_adjacent"
-              ]
-            },
-            {
-              "name": "高通阿瑟羅斯股份有限公司",
-              "match_aliases": [
-                "QUALCOMM ATHEROS, INC."
-              ],
-              "local_name_available": true,
-              "entity_type": "organization",
-              "status": "CANDIDATE",
-              "score": 61.0,
-              "application_count": 1,
-              "year_min": 2004,
-              "year_max": 2004,
               "relative_to_anchor_pct": 0.002,
               "inventor_overlap_pct": 0.0,
               "ipc_jaccard_pct": 0.85,
@@ -1605,8 +1234,8 @@
     },
     {
       "id": "company_entity_resolution",
-      "status": "WARN",
-      "message": "企業實體辨識：CONFIRMED 26、CANDIDATE 26、目標字樣排除實體 1",
+      "status": "PASS",
+      "message": "企業實體辨識：CONFIRMED 49、CANDIDATE 3、目標字樣排除實體 1",
       "metrics": {
         "anchor": "QUALCOMM Incorporated",
         "anchor_application_count": 59860,
@@ -1732,6 +1361,26 @@
             ]
           },
           {
+            "name": "高通微機電系統科技公司",
+            "match_aliases": [
+              "QUALCOMM MEMS TECHNOLOGIES, INC",
+              "QUALCOMM MEMS TECHNOLOGIES, INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 404,
+            "year_min": 2002,
+            "year_max": 2016,
+            "relative_to_anchor_pct": 0.675,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 19.25,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
             "name": "QUALCOMM Technologies, Inc.",
             "match_aliases": [],
             "local_name_available": true,
@@ -1820,6 +1469,44 @@
             ]
           },
           {
+            "name": "高通拓展技術股份有限公司",
+            "match_aliases": [
+              "QUALCOMM FLARION TECHNOLOGIES, INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 67,
+            "year_min": 2006,
+            "year_max": 2007,
+            "relative_to_anchor_pct": 0.112,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 3.42,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "高通微機電系統技術公司",
+            "match_aliases": [
+              "QUALCOMM MEMS TECHNOLOGIES, INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 34,
+            "year_min": 2013,
+            "year_max": 2013,
+            "relative_to_anchor_pct": 0.057,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 5.93,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
             "name": "Qualcomm Connected Experiences, Inc.",
             "match_aliases": [],
             "local_name_available": true,
@@ -1877,6 +1564,42 @@
               "organization_marker",
               "inventor_overlap>=25%",
               "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "美商高通科技公司",
+            "match_aliases": [
+              "QUALCOMM TECHNOLOGIES, INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 11,
+            "year_min": 2021,
+            "year_max": 2024,
+            "relative_to_anchor_pct": 0.018,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 2.99,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "QUALCOMM AUTO LTD.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 9,
+            "year_min": 2020,
+            "year_max": 2024,
+            "relative_to_anchor_pct": 0.015,
+            "inventor_overlap_pct": 19.05,
+            "ipc_jaccard_pct": 2.99,
+            "reasons": [
+              "manual_alias"
             ]
           },
           {
@@ -1946,6 +1669,44 @@
             ]
           },
           {
+            "name": "高通安瑟斯公司",
+            "match_aliases": [
+              "QUALCOMM ATHEROS, INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 7,
+            "year_min": 2004,
+            "year_max": 2014,
+            "relative_to_anchor_pct": 0.012,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 1.71,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "高通劍橋股份有限公司",
+            "match_aliases": [
+              "QUALCOMM CAMBRIDGE LIMITED"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 6,
+            "year_min": 2005,
+            "year_max": 2005,
+            "relative_to_anchor_pct": 0.01,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.85,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
             "name": "Qualcomm Corporation",
             "match_aliases": [],
             "local_name_available": true,
@@ -1964,6 +1725,80 @@
               "exact_core_name",
               "inventor_overlap>=25%",
               "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "高通創銳訊科技股份有限公司",
+            "match_aliases": [
+              "QUALCOMM ATHEROS, INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 5,
+            "year_min": 2004,
+            "year_max": 2005,
+            "relative_to_anchor_pct": 0.008,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 1.71,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "高通科技公司",
+            "match_aliases": [
+              "QUALCOMM TECHNOLOGIES, INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 5,
+            "year_min": 2012,
+            "year_max": 2016,
+            "relative_to_anchor_pct": 0.008,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 1.71,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "高通科技股份有限公司",
+            "match_aliases": [
+              "QUALCOMM TECHNOLOGIES, INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 5,
+            "year_min": 2011,
+            "year_max": 2011,
+            "relative_to_anchor_pct": 0.008,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.85,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "QUALCOMM ATHEROS TECHNOLOGY LTD.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 3,
+            "year_min": 2006,
+            "year_max": 2012,
+            "relative_to_anchor_pct": 0.005,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 2.56,
+            "reasons": [
+              "manual_alias"
             ]
           },
           {
@@ -2027,6 +1862,44 @@
             ]
           },
           {
+            "name": "高通技術國際有限公司",
+            "match_aliases": [
+              "QUALCOMM TECHNOLOGIES INTERNATIONAL, LTD."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 3,
+            "year_min": 2011,
+            "year_max": 2012,
+            "relative_to_anchor_pct": 0.005,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 1.71,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "高通連接經驗公司",
+            "match_aliases": [
+              "QUALCOMM CONNECTED EXPERIENCES, INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 3,
+            "year_min": 2014,
+            "year_max": 2014,
+            "relative_to_anchor_pct": 0.005,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 1.28,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
             "name": "Qualcomm",
             "match_aliases": [],
             "local_name_available": true,
@@ -2045,6 +1918,25 @@
               "exact_core_name",
               "inventor_overlap>=25%",
               "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "奎拉康門斯技術公司",
+            "match_aliases": [
+              "QUALCOMM MEMS TECHNOLOGIES, INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 2,
+            "year_min": 2002,
+            "year_max": 2002,
+            "relative_to_anchor_pct": 0.003,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.85,
+            "reasons": [
+              "manual_alias"
             ]
           },
           {
@@ -2070,6 +1962,25 @@
             ]
           },
           {
+            "name": "高通MEMS科技股份有限公司",
+            "match_aliases": [
+              "QUALCOMM MEMS TECHNOLOGIES, INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 2,
+            "year_min": 2004,
+            "year_max": 2004,
+            "relative_to_anchor_pct": 0.003,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 1.28,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
             "name": "QUALCOMM (UK) LIMITED",
             "match_aliases": [],
             "local_name_available": true,
@@ -2087,6 +1998,23 @@
               "organization_marker",
               "inventor_overlap>=25%",
               "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "QUALCOMM FYX, Inc.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2014,
+            "year_max": 2014,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 1.28,
+            "reasons": [
+              "manual_alias"
             ]
           },
           {
@@ -2168,242 +2096,142 @@
               "inventor_overlap>=25%",
               "year_overlap_or_adjacent"
             ]
-          }
-        ],
-        "candidate_entities": [
+          },
           {
-            "name": "高通微機電系統科技公司",
+            "name": "美商高通開關股份有限公司",
             "match_aliases": [
-              "QUALCOMM MEMS TECHNOLOGIES, INC",
-              "QUALCOMM MEMS TECHNOLOGIES, INC."
+              "QUALCOMM SWITCH CORP."
             ],
             "local_name_available": true,
             "entity_type": "organization",
-            "status": "CANDIDATE",
-            "score": 73.0,
-            "application_count": 404,
-            "year_min": 2002,
-            "year_max": 2016,
-            "relative_to_anchor_pct": 0.675,
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2017,
+            "year_max": 2017,
+            "relative_to_anchor_pct": 0.002,
             "inventor_overlap_pct": 0.0,
-            "ipc_jaccard_pct": 19.25,
+            "ipc_jaccard_pct": 1.28,
             "reasons": [
-              "name_match=0.90",
-              "organization_marker",
-              "frequency>=0.5%_of_anchor",
-              "ipc_overlap>=5%",
-              "year_overlap_or_adjacent"
+              "manual_alias"
             ]
           },
           {
-            "name": "高通拓展技術股份有限公司",
+            "name": "英商高通技術國際有限公司",
+            "match_aliases": [
+              "QUALCOMM TECHNOLOGIES INTERNATIONAL, LTD."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2014,
+            "year_max": 2014,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.85,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "高樂肯弗雷瑞恩科技有限公司",
             "match_aliases": [
               "QUALCOMM FLARION TECHNOLOGIES, INC."
             ],
             "local_name_available": true,
             "entity_type": "organization",
-            "status": "CANDIDATE",
-            "score": 66.0,
-            "application_count": 67,
-            "year_min": 2006,
-            "year_max": 2007,
-            "relative_to_anchor_pct": 0.112,
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2002,
+            "year_max": 2002,
+            "relative_to_anchor_pct": 0.002,
             "inventor_overlap_pct": 0.0,
-            "ipc_jaccard_pct": 3.42,
+            "ipc_jaccard_pct": 0.43,
             "reasons": [
-              "name_match=0.90",
-              "organization_marker",
-              "frequency>=0.1%_of_anchor",
-              "year_overlap_or_adjacent"
+              "manual_alias"
             ]
           },
           {
-            "name": "高通微機電系統技術公司",
+            "name": "高通亞瑟羅斯公司",
+            "match_aliases": [
+              "QUALCOMM ATHEROS, INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2012,
+            "year_max": 2012,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.43,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "高通光電科技公司",
             "match_aliases": [
               "QUALCOMM MEMS TECHNOLOGIES, INC."
             ],
             "local_name_available": true,
             "entity_type": "organization",
-            "status": "CANDIDATE",
-            "score": 63.0,
-            "application_count": 34,
-            "year_min": 2013,
-            "year_max": 2013,
-            "relative_to_anchor_pct": 0.057,
-            "inventor_overlap_pct": 0.0,
-            "ipc_jaccard_pct": 5.93,
-            "reasons": [
-              "name_match=0.90",
-              "organization_marker",
-              "ipc_overlap>=5%",
-              "year_overlap_or_adjacent"
-            ]
-          },
-          {
-            "name": "美商高通科技公司",
-            "match_aliases": [
-              "QUALCOMM TECHNOLOGIES, INC."
-            ],
-            "local_name_available": true,
-            "entity_type": "organization",
-            "status": "CANDIDATE",
-            "score": 61.0,
-            "application_count": 11,
-            "year_min": 2021,
-            "year_max": 2024,
-            "relative_to_anchor_pct": 0.018,
-            "inventor_overlap_pct": 0.0,
-            "ipc_jaccard_pct": 2.99,
-            "reasons": [
-              "name_match=0.90",
-              "organization_marker",
-              "year_overlap_or_adjacent"
-            ]
-          },
-          {
-            "name": "QUALCOMM AUTO LTD.",
-            "match_aliases": [],
-            "local_name_available": true,
-            "entity_type": "organization",
-            "status": "CANDIDATE",
-            "score": 71.0,
-            "application_count": 9,
-            "year_min": 2020,
-            "year_max": 2024,
-            "relative_to_anchor_pct": 0.015,
-            "inventor_overlap_pct": 19.05,
-            "ipc_jaccard_pct": 2.99,
-            "reasons": [
-              "name_match=0.90",
-              "organization_marker",
-              "inventor_overlap>=8%",
-              "year_overlap_or_adjacent"
-            ]
-          },
-          {
-            "name": "高通安瑟斯公司",
-            "match_aliases": [
-              "QUALCOMM ATHEROS, INC."
-            ],
-            "local_name_available": true,
-            "entity_type": "organization",
-            "status": "CANDIDATE",
-            "score": 61.0,
-            "application_count": 7,
-            "year_min": 2004,
-            "year_max": 2014,
-            "relative_to_anchor_pct": 0.012,
-            "inventor_overlap_pct": 0.0,
-            "ipc_jaccard_pct": 1.71,
-            "reasons": [
-              "name_match=0.90",
-              "organization_marker",
-              "year_overlap_or_adjacent"
-            ]
-          },
-          {
-            "name": "高通劍橋股份有限公司",
-            "match_aliases": [
-              "QUALCOMM CAMBRIDGE LIMITED"
-            ],
-            "local_name_available": true,
-            "entity_type": "organization",
-            "status": "CANDIDATE",
-            "score": 61.0,
-            "application_count": 6,
-            "year_min": 2005,
-            "year_max": 2005,
-            "relative_to_anchor_pct": 0.01,
-            "inventor_overlap_pct": 0.0,
-            "ipc_jaccard_pct": 0.85,
-            "reasons": [
-              "name_match=0.90",
-              "organization_marker",
-              "year_overlap_or_adjacent"
-            ]
-          },
-          {
-            "name": "高通創銳訊科技股份有限公司",
-            "match_aliases": [
-              "QUALCOMM ATHEROS, INC."
-            ],
-            "local_name_available": true,
-            "entity_type": "organization",
-            "status": "CANDIDATE",
-            "score": 61.0,
-            "application_count": 5,
-            "year_min": 2004,
-            "year_max": 2005,
-            "relative_to_anchor_pct": 0.008,
-            "inventor_overlap_pct": 0.0,
-            "ipc_jaccard_pct": 1.71,
-            "reasons": [
-              "name_match=0.90",
-              "organization_marker",
-              "year_overlap_or_adjacent"
-            ]
-          },
-          {
-            "name": "高通科技公司",
-            "match_aliases": [
-              "QUALCOMM TECHNOLOGIES, INC."
-            ],
-            "local_name_available": true,
-            "entity_type": "organization",
-            "status": "CANDIDATE",
-            "score": 61.0,
-            "application_count": 5,
-            "year_min": 2012,
-            "year_max": 2016,
-            "relative_to_anchor_pct": 0.008,
-            "inventor_overlap_pct": 0.0,
-            "ipc_jaccard_pct": 1.71,
-            "reasons": [
-              "name_match=0.90",
-              "organization_marker",
-              "year_overlap_or_adjacent"
-            ]
-          },
-          {
-            "name": "高通科技股份有限公司",
-            "match_aliases": [
-              "QUALCOMM TECHNOLOGIES, INC."
-            ],
-            "local_name_available": true,
-            "entity_type": "organization",
-            "status": "CANDIDATE",
-            "score": 61.0,
-            "application_count": 5,
-            "year_min": 2011,
-            "year_max": 2011,
-            "relative_to_anchor_pct": 0.008,
-            "inventor_overlap_pct": 0.0,
-            "ipc_jaccard_pct": 0.85,
-            "reasons": [
-              "name_match=0.90",
-              "organization_marker",
-              "year_overlap_or_adjacent"
-            ]
-          },
-          {
-            "name": "QUALCOMM ATHEROS TECHNOLOGY LTD.",
-            "match_aliases": [],
-            "local_name_available": true,
-            "entity_type": "organization",
-            "status": "CANDIDATE",
-            "score": 61.0,
-            "application_count": 3,
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
             "year_min": 2006,
-            "year_max": 2012,
-            "relative_to_anchor_pct": 0.005,
+            "year_max": 2006,
+            "relative_to_anchor_pct": 0.002,
             "inventor_overlap_pct": 0.0,
-            "ipc_jaccard_pct": 2.56,
+            "ipc_jaccard_pct": 0.85,
             "reasons": [
-              "name_match=0.90",
-              "organization_marker",
-              "year_overlap_or_adjacent"
+              "manual_alias"
             ]
           },
+          {
+            "name": "高通艾瑟羅斯公司",
+            "match_aliases": [
+              "QUALCOMM ATHEROS, INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2004,
+            "year_max": 2004,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.85,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "高通阿瑟羅斯股份有限公司",
+            "match_aliases": [
+              "QUALCOMM ATHEROS, INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2004,
+            "year_max": 2004,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.85,
+            "reasons": [
+              "manual_alias"
+            ]
+          }
+        ],
+        "candidate_entities": [
           {
             "name": "QUALCOMM Corporated",
             "match_aliases": [],
@@ -2421,109 +2249,6 @@
               "name_match=0.90",
               "entity_type_unknown",
               "inventor_overlap>=25%",
-              "year_overlap_or_adjacent"
-            ]
-          },
-          {
-            "name": "高通技術國際有限公司",
-            "match_aliases": [
-              "QUALCOMM TECHNOLOGIES INTERNATIONAL, LTD."
-            ],
-            "local_name_available": true,
-            "entity_type": "organization",
-            "status": "CANDIDATE",
-            "score": 61.0,
-            "application_count": 3,
-            "year_min": 2011,
-            "year_max": 2012,
-            "relative_to_anchor_pct": 0.005,
-            "inventor_overlap_pct": 0.0,
-            "ipc_jaccard_pct": 1.71,
-            "reasons": [
-              "name_match=0.90",
-              "organization_marker",
-              "year_overlap_or_adjacent"
-            ]
-          },
-          {
-            "name": "高通連接經驗公司",
-            "match_aliases": [
-              "QUALCOMM CONNECTED EXPERIENCES, INC."
-            ],
-            "local_name_available": true,
-            "entity_type": "organization",
-            "status": "CANDIDATE",
-            "score": 61.0,
-            "application_count": 3,
-            "year_min": 2014,
-            "year_max": 2014,
-            "relative_to_anchor_pct": 0.005,
-            "inventor_overlap_pct": 0.0,
-            "ipc_jaccard_pct": 1.28,
-            "reasons": [
-              "name_match=0.90",
-              "organization_marker",
-              "year_overlap_or_adjacent"
-            ]
-          },
-          {
-            "name": "奎拉康門斯技術公司",
-            "match_aliases": [
-              "QUALCOMM MEMS TECHNOLOGIES, INC."
-            ],
-            "local_name_available": true,
-            "entity_type": "organization",
-            "status": "CANDIDATE",
-            "score": 61.0,
-            "application_count": 2,
-            "year_min": 2002,
-            "year_max": 2002,
-            "relative_to_anchor_pct": 0.003,
-            "inventor_overlap_pct": 0.0,
-            "ipc_jaccard_pct": 0.85,
-            "reasons": [
-              "name_match=0.90",
-              "organization_marker",
-              "year_overlap_or_adjacent"
-            ]
-          },
-          {
-            "name": "高通MEMS科技股份有限公司",
-            "match_aliases": [
-              "QUALCOMM MEMS TECHNOLOGIES, INC."
-            ],
-            "local_name_available": true,
-            "entity_type": "organization",
-            "status": "CANDIDATE",
-            "score": 61.0,
-            "application_count": 2,
-            "year_min": 2004,
-            "year_max": 2004,
-            "relative_to_anchor_pct": 0.003,
-            "inventor_overlap_pct": 0.0,
-            "ipc_jaccard_pct": 1.28,
-            "reasons": [
-              "name_match=0.90",
-              "organization_marker",
-              "year_overlap_or_adjacent"
-            ]
-          },
-          {
-            "name": "QUALCOMM FYX, Inc.",
-            "match_aliases": [],
-            "local_name_available": true,
-            "entity_type": "organization",
-            "status": "CANDIDATE",
-            "score": 61.0,
-            "application_count": 1,
-            "year_min": 2014,
-            "year_max": 2014,
-            "relative_to_anchor_pct": 0.002,
-            "inventor_overlap_pct": 0.0,
-            "ipc_jaccard_pct": 1.28,
-            "reasons": [
-              "name_match=0.90",
-              "organization_marker",
               "year_overlap_or_adjacent"
             ]
           },
@@ -2548,111 +2273,6 @@
             ]
           },
           {
-            "name": "美商高通開關股份有限公司",
-            "match_aliases": [
-              "QUALCOMM SWITCH CORP."
-            ],
-            "local_name_available": true,
-            "entity_type": "organization",
-            "status": "CANDIDATE",
-            "score": 61.0,
-            "application_count": 1,
-            "year_min": 2017,
-            "year_max": 2017,
-            "relative_to_anchor_pct": 0.002,
-            "inventor_overlap_pct": 0.0,
-            "ipc_jaccard_pct": 1.28,
-            "reasons": [
-              "name_match=0.90",
-              "organization_marker",
-              "year_overlap_or_adjacent"
-            ]
-          },
-          {
-            "name": "英商高通技術國際有限公司",
-            "match_aliases": [
-              "QUALCOMM TECHNOLOGIES INTERNATIONAL, LTD."
-            ],
-            "local_name_available": true,
-            "entity_type": "organization",
-            "status": "CANDIDATE",
-            "score": 61.0,
-            "application_count": 1,
-            "year_min": 2014,
-            "year_max": 2014,
-            "relative_to_anchor_pct": 0.002,
-            "inventor_overlap_pct": 0.0,
-            "ipc_jaccard_pct": 0.85,
-            "reasons": [
-              "name_match=0.90",
-              "organization_marker",
-              "year_overlap_or_adjacent"
-            ]
-          },
-          {
-            "name": "高樂肯弗雷瑞恩科技有限公司",
-            "match_aliases": [
-              "QUALCOMM FLARION TECHNOLOGIES, INC."
-            ],
-            "local_name_available": true,
-            "entity_type": "organization",
-            "status": "CANDIDATE",
-            "score": 61.0,
-            "application_count": 1,
-            "year_min": 2002,
-            "year_max": 2002,
-            "relative_to_anchor_pct": 0.002,
-            "inventor_overlap_pct": 0.0,
-            "ipc_jaccard_pct": 0.43,
-            "reasons": [
-              "name_match=0.90",
-              "organization_marker",
-              "year_overlap_or_adjacent"
-            ]
-          },
-          {
-            "name": "高通亞瑟羅斯公司",
-            "match_aliases": [
-              "QUALCOMM ATHEROS, INC."
-            ],
-            "local_name_available": true,
-            "entity_type": "organization",
-            "status": "CANDIDATE",
-            "score": 61.0,
-            "application_count": 1,
-            "year_min": 2012,
-            "year_max": 2012,
-            "relative_to_anchor_pct": 0.002,
-            "inventor_overlap_pct": 0.0,
-            "ipc_jaccard_pct": 0.43,
-            "reasons": [
-              "name_match=0.90",
-              "organization_marker",
-              "year_overlap_or_adjacent"
-            ]
-          },
-          {
-            "name": "高通光電科技公司",
-            "match_aliases": [
-              "QUALCOMM MEMS TECHNOLOGIES, INC."
-            ],
-            "local_name_available": true,
-            "entity_type": "organization",
-            "status": "CANDIDATE",
-            "score": 61.0,
-            "application_count": 1,
-            "year_min": 2006,
-            "year_max": 2006,
-            "relative_to_anchor_pct": 0.002,
-            "inventor_overlap_pct": 0.0,
-            "ipc_jaccard_pct": 0.85,
-            "reasons": [
-              "name_match=0.90",
-              "organization_marker",
-              "year_overlap_or_adjacent"
-            ]
-          },
-          {
             "name": "高通創新中心公司",
             "match_aliases": [
               "QUALCOMM INNOVATION CENTER, INC."
@@ -2664,48 +2284,6 @@
             "application_count": 1,
             "year_min": 2010,
             "year_max": 2010,
-            "relative_to_anchor_pct": 0.002,
-            "inventor_overlap_pct": 0.0,
-            "ipc_jaccard_pct": 0.85,
-            "reasons": [
-              "name_match=0.90",
-              "organization_marker",
-              "year_overlap_or_adjacent"
-            ]
-          },
-          {
-            "name": "高通艾瑟羅斯公司",
-            "match_aliases": [
-              "QUALCOMM ATHEROS, INC."
-            ],
-            "local_name_available": true,
-            "entity_type": "organization",
-            "status": "CANDIDATE",
-            "score": 61.0,
-            "application_count": 1,
-            "year_min": 2004,
-            "year_max": 2004,
-            "relative_to_anchor_pct": 0.002,
-            "inventor_overlap_pct": 0.0,
-            "ipc_jaccard_pct": 0.85,
-            "reasons": [
-              "name_match=0.90",
-              "organization_marker",
-              "year_overlap_or_adjacent"
-            ]
-          },
-          {
-            "name": "高通阿瑟羅斯股份有限公司",
-            "match_aliases": [
-              "QUALCOMM ATHEROS, INC."
-            ],
-            "local_name_available": true,
-            "entity_type": "organization",
-            "status": "CANDIDATE",
-            "score": 61.0,
-            "application_count": 1,
-            "year_min": 2004,
-            "year_max": 2004,
             "relative_to_anchor_pct": 0.002,
             "inventor_overlap_pct": 0.0,
             "ipc_jaccard_pct": 0.85,
@@ -2737,24 +2315,49 @@
             ]
           }
         ],
-        "candidate_application_count": 531,
-        "unresolved_target_text_application_count": 531,
+        "candidate_application_count": 1,
+        "unresolved_target_text_application_count": 1,
         "group_only_application_count": 0,
-        "candidate_share_pct": 0.699,
-        "manual_aliases": [],
+        "candidate_share_pct": 0.001,
+        "manual_aliases": [
+          "高通微機電系統科技公司",
+          "高通微機電系統技術公司",
+          "高通拓展技術股份有限公司",
+          "QUALCOMM FLARION TECHNOLOGIES, INC.",
+          "美商高通科技公司",
+          "高通科技公司",
+          "高通科技股份有限公司",
+          "高通安瑟斯公司",
+          "高通創銳訊科技股份有限公司",
+          "高通劍橋股份有限公司",
+          "高通技術國際有限公司",
+          "英商高通技術國際有限公司",
+          "高通連接經驗公司",
+          "奎拉康門斯技術公司",
+          "高通MEMS科技股份有限公司",
+          "美商高通開關股份有限公司",
+          "高樂肯弗雷瑞恩科技有限公司",
+          "高通亞瑟羅斯公司",
+          "高通艾瑟羅斯公司",
+          "高通阿瑟羅斯股份有限公司",
+          "高通光電科技公司",
+          "QUALCOMM AUTO LTD.",
+          "QUALCOMM ATHEROS TECHNOLOGY LTD.",
+          "QUALCOMM FYX, Inc."
+        ],
         "manual_excludes": []
       }
     },
     {
       "id": "applicant_normalization",
       "status": "PASS",
-      "message": "正規化後法人實體 43 個（僅 organization）",
+      "message": "正規化後法人實體 54 個（僅 organization）",
       "metrics": {
-        "entity_count": 43,
-        "alias_group_count": 13,
+        "entity_count": 54,
+        "alias_group_count": 19,
         "organization_only": true,
-        "source_entity_count": 257,
-        "organization_entity_count": 43,
+        "source_entity_count": 268,
+        "organization_entity_count": 54,
         "excluded_person_entity_count": 211,
         "excluded_unknown_entity_count": 4,
         "excluded_samples": [
@@ -2922,21 +2525,229 @@
             "corrections": "Incorprated->incorporated"
           }
         ],
-        "company_local_alias_correction_count": 0,
-        "company_local_alias_correction_samples": []
+        "company_local_alias_correction_count": 7335,
+        "company_local_alias_correction_samples": [
+          {
+            "_資料國別": "US",
+            "申請號": "US13178475",
+            "original": "Qualcomm Atherons, Inc.",
+            "normalized": "Qualcomm Atheros, Inc.",
+            "correction": "Qualcomm Atherons, Inc.->Qualcomm Atheros, Inc."
+          }
+        ],
+        "stat_refinement": {
+          "english_anchor_merges": [],
+          "bilingual_pair_merges": [
+            {
+              "country": "TW",
+              "original": "高通創銳訊科技股份有限公司",
+              "normalized": "高通安瑟斯公司",
+              "source_application_count": 5,
+              "evidence": {
+                "english_pair_key": "qualcomm atheros inc",
+                "source_pair_applications": 5,
+                "target_pair_applications": 6
+              }
+            },
+            {
+              "country": "TW",
+              "original": "奎康公司",
+              "normalized": "高通公司",
+              "source_application_count": 531,
+              "evidence": {
+                "english_pair_key": "qualcomm inc",
+                "source_pair_applications": 531,
+                "target_pair_applications": 6866
+              }
+            },
+            {
+              "country": "TW",
+              "original": "美商奎康公司",
+              "normalized": "高通公司",
+              "source_application_count": 2,
+              "evidence": {
+                "english_pair_key": "qualcomm inc",
+                "source_pair_applications": 2,
+                "target_pair_applications": 6866
+              }
+            },
+            {
+              "country": "TW",
+              "original": "美商高通公司",
+              "normalized": "高通公司",
+              "source_application_count": 6737,
+              "evidence": {
+                "english_pair_key": "qualcomm inc",
+                "source_pair_applications": 6737,
+                "target_pair_applications": 6866
+              }
+            },
+            {
+              "country": "TW",
+              "original": "美國高通公司",
+              "normalized": "高通公司",
+              "source_application_count": 7,
+              "evidence": {
+                "english_pair_key": "qualcomm inc",
+                "source_pair_applications": 7,
+                "target_pair_applications": 6866
+              }
+            },
+            {
+              "country": "TW",
+              "original": "美商.高通公司",
+              "normalized": "高通公司",
+              "source_application_count": 6,
+              "evidence": {
+                "english_pair_key": "qualcomm inc",
+                "source_pair_applications": 6,
+                "target_pair_applications": 6866
+              }
+            },
+            {
+              "country": "TW",
+              "original": "奎拉康門斯技術公司",
+              "normalized": "高通微機電系統科技公司",
+              "source_application_count": 2,
+              "evidence": {
+                "english_pair_key": "qualcomm mems technologies inc",
+                "source_pair_applications": 2,
+                "target_pair_applications": 404
+              }
+            },
+            {
+              "country": "TW",
+              "original": "高通MEMS科技股份有限公司",
+              "normalized": "高通微機電系統科技公司",
+              "source_application_count": 2,
+              "evidence": {
+                "english_pair_key": "qualcomm mems technologies inc",
+                "source_pair_applications": 2,
+                "target_pair_applications": 404
+              }
+            },
+            {
+              "country": "TW",
+              "original": "高通微機電系統技術公司",
+              "normalized": "高通微機電系統科技公司",
+              "source_application_count": 34,
+              "evidence": {
+                "english_pair_key": "qualcomm mems technologies inc",
+                "source_pair_applications": 34,
+                "target_pair_applications": 404
+              }
+            },
+            {
+              "country": "TW",
+              "original": "高通科技公司",
+              "normalized": "美商高通科技公司",
+              "source_application_count": 5,
+              "evidence": {
+                "english_pair_key": "qualcomm technologies inc",
+                "source_pair_applications": 5,
+                "target_pair_applications": 11
+              }
+            },
+            {
+              "country": "TW",
+              "original": "高通科技股份有限公司",
+              "normalized": "美商高通科技公司",
+              "source_application_count": 3,
+              "evidence": {
+                "english_pair_key": "qualcomm technologies inc",
+                "source_pair_applications": 3,
+                "target_pair_applications": 11
+              }
+            }
+          ],
+          "retained_candidates": [
+            {
+              "source": "Qualcomm",
+              "candidates": [
+                "Qualcomm Corporation",
+                "QUALCOMM Incorporated"
+              ],
+              "reason": "ambiguous_or_insufficient_suffix_anchor"
+            },
+            {
+              "source": "QUALCOMM MEMS Technologies",
+              "candidates": [
+                "Qualcomm Mems Technologies Co., Ltd.",
+                "QUALCOMM MEMS Technologies, Inc."
+              ],
+              "reason": "ambiguous_or_insufficient_suffix_anchor"
+            },
+            {
+              "source": "高通艾瑟羅斯公司",
+              "candidates": [
+                "高通安瑟斯公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "高通阿瑟羅斯股份有限公司",
+              "candidates": [
+                "高通安瑟斯公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "高樂肯弗雷瑞恩科技有限公司",
+              "candidates": [
+                "高通拓展技術股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "高通拓展技術股份有限公司",
+              "candidates": [
+                "高樂肯弗雷瑞恩科技有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "高通光電科技公司",
+              "candidates": [
+                "高通微機電系統科技公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "高通技術國際有限公司",
+              "candidates": [
+                "英商高通技術國際有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "英商高通技術國際有限公司",
+              "candidates": [
+                "高通技術國際有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            }
+          ],
+          "english_anchor_merge_count": 0,
+          "bilingual_pair_merge_count": 11,
+          "retained_candidate_count": 9,
+          "affected_application_count": 7334,
+          "minimum_pair_applications_per_name": 2
+        },
+        "invalid_legal_fragment_application_count": 0,
+        "invalid_legal_fragment_samples": []
       }
     },
     {
       "id": "grant_summary",
       "status": "PASS",
-      "message": "已核准／公告申請案 45,142 件（占專利池 59.83%）",
+      "message": "已核准／公告申請案 45,298 件（占專利池 59.62%）",
       "metrics": {
-        "grant_count": 45142,
-        "grant_share_pct": 59.83,
+        "grant_count": 45298,
+        "grant_share_pct": 59.62,
         "peak_application_year": 2021,
-        "peak_application_year_count": 6306,
+        "peak_application_year_count": 6310,
         "top_country": "US",
-        "top_country_count": 38745,
+        "top_country_count": 38757,
         "counting_basis": "application",
         "trend_basis": "application_year"
       }
@@ -2946,7 +2757,7 @@
       "status": "PASS",
       "message": "優先權來源解析率 98.81%",
       "metrics": {
-        "item_count": 137329,
+        "item_count": 138205,
         "unknown_item_count": 1641,
         "parse_rate_pct": 98.81,
         "unknown_samples": [
@@ -2974,9 +2785,9 @@
     {
       "id": "payload_optimization",
       "status": "PASS",
-      "message": "compact records 75,453 筆；raw_records 已移除",
+      "message": "compact records 75,983 筆；raw_records 已移除",
       "metrics": {
-        "record_count": 75453,
+        "record_count": 75983,
         "raw_records_present": false
       }
     },
@@ -2990,9 +2801,9 @@
         "registry_source": "C:\\mywebsite\\company_dashboard\\companies.json",
         "registry_output": "C:\\AI專利情報系統_v1\\10_專案資料\\P009_專利情報庫_QUALCOMM\\09_輸出檔\\companies.json",
         "registry_action": "updated",
-        "registry_company_count": 6,
-        "summary_bytes": 671198,
-        "records_bytes": 35178702,
+        "registry_company_count": 15,
+        "summary_bytes": 667498,
+        "records_bytes": 35454362,
         "classification_bytes": 188
       }
     }
