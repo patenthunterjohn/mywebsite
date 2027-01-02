@@ -1,0 +1,3056 @@
+{
+  "schema_version": "1.0",
+  "generator_version": "patent_html_pipeline_v2.6.8.8",
+  "build_id": "20270102_131019",
+  "company": "SK海力士",
+  "output_mode": "shared-site",
+  "status": "PASS",
+  "checks": [
+    {
+      "id": "patent_pool",
+      "status": "PASS",
+      "message": "公司專利池 86,862 件",
+      "metrics": {
+        "pool_size": 86862
+      }
+    },
+    {
+      "id": "company_filter",
+      "status": "PASS",
+      "message": "公司過濾後保留 86,862 件申請案",
+      "metrics": {
+        "enabled": true,
+        "company": "SK海力士",
+        "aliases": [
+          "주식회사 하이닉스반도체",
+          "현대전자산업 주식회사",
+          "에스케이하이닉스 주식회사",
+          "海力士半導體股份有限公司",
+          "韓商愛思開海力士有限公司",
+          "愛思開海力士有限公司",
+          "南韓商愛思開海力士有限公司",
+          "HYUNDAI ELECTRONICS IND. CO., LTD.",
+          "HYNIX SEMICONDUCTOR INC.",
+          "에스케이 하이닉스 낸드 프로덕트 솔루션즈 코포레이션",
+          "美商愛思開海力士存儲器產品解決方案公司(亦以思得名稱營業)",
+          "現代電子產業股份有限公司",
+          "하이닉스 세미컨덕터 아메리카 인코포레이티드",
+          "海力士半導體有限公司",
+          "현대 일렉트로닉스 아메리카",
+          "에스케이하이닉스 시스템아이씨 주식회사",
+          "HYUNDAI ELECTRONICS IND. CO.",
+          "南韓商SK海力士系統集成電路有限公司",
+          "HYUNDAI ELECTRONICS INDUSTRIES CO., LTD.",
+          "HYUNDAI ELECTRONICS CO., LTD.",
+          "HYUNDAI ELECTRONICS CO.",
+          "美商愛思開海力士記憶體公司",
+          "에스케이 하이닉스 메모리 솔루션즈 인크.",
+          "에스케이 하이닉스 메모리 솔루션 인코퍼레이티드",
+          "HYUNDAI ELECTRONICS INDUSTRY CO., LTD.",
+          "南韓商SK恩普士股份有限公司",
+          "海力士半導體美國公司",
+          "에스케이하이닉스 시스템아이씨 (우시) 씨오엘티디",
+          "HYUNDAI ELECTRONICS IND. CO.,TLD",
+          "HYUNDAI ELECTRONICS INDUSTRIES CO.",
+          "現代電子工業股份有限公司",
+          "하이닉스 세미컨덕터 매뉴팩쳐링 아메리카 인코포레이티드",
+          "HYUNDAI ELECTRONICS AMERICA",
+          "HYUNDAI ELECTRONICS AMERICA, INC.",
+          "HYUNDAI ELECTRONICS AMERICAN INC.",
+          "HYUNDAI ELECTRONICS CORP",
+          "HYUNDAI ELECTRONICS INC. CO.",
+          "HYUNDAI ELECTRONICS INC. CO.,LTD",
+          "HYUNDAI ELECTRONICS LTD.",
+          "SK海力士系統集成電路有限公司",
+          "亥尼斯半導體公司",
+          "海尼克斯半導體股份有限公司",
+          "韓商海力士半導體股份有限公司"
+        ],
+        "raw_row_count": 120237,
+        "kept_row_count": 120216,
+        "excluded_row_count": 21,
+        "raw_application_count": 86878,
+        "kept_application_count": 86862,
+        "excluded_application_count": 16,
+        "excluded_samples": [
+          {
+            "_資料國別": "TW",
+            "申請號": "TW06622384",
+            "公開/公告號": "TW026096U",
+            "專利名稱": "改良扳鉗",
+            "申請人": "海力士工具公司",
+            "第一申請人": "海力士工具公司"
+          },
+          {
+            "_資料國別": "KR",
+            "申請號": "KR1020140185688",
+            "公開/公告號": "KR1020160076042A",
+            "專利名稱": "안치함;ENSHRINE BOX",
+            "申請人": "(주)하이닉스몰드;HI-NIX MOLD;안환생;AN, HWAN SAENG",
+            "第一申請人": "(주)하이닉스몰드;HI-NIX MOLD"
+          },
+          {
+            "_資料國別": "KR",
+            "申請號": "KR1020130127660",
+            "公開/公告號": "KR1013687610000B1",
+            "專利名稱": "플랜지 요크의 가공방법;MACHINING PROCESS OF FLANGE YOKE",
+            "申請人": "주식회사 영남하이닉스;YOUNGNAM HIGHNICS CO., LTD.",
+            "第一申請人": "주식회사 영남하이닉스;YOUNGNAM HIGHNICS CO., LTD."
+          },
+          {
+            "_資料國別": "KR",
+            "申請號": "KR1020140005883",
+            "公開/公告號": "KR1015012060000B1",
+            "專利名稱": "친환경 인조대리석 도로용 화분;ECO-FRIENDLY JARDINIERE FOR STREET",
+            "申請人": "(주)하이닉스몰드;HI-NIX MOLD;안환생;AN, HWAN SAENG",
+            "第一申請人": "(주)하이닉스몰드;HI-NIX MOLD"
+          },
+          {
+            "_資料國別": "KR",
+            "申請號": "KR1020140185734",
+            "公開/公告號": "KR1015936130000B1",
+            "專利名稱": "소방시설 거치대;FIREFIGHTING SUPPORT",
+            "申請人": "(주)하이닉스몰드;HI-NIX MOLD;안환생;AN, HWAN SAENG",
+            "第一申請人": "(주)하이닉스몰드;HI-NIX MOLD"
+          },
+          {
+            "_資料國別": "KR",
+            "申請號": "KR2020080009098",
+            "公開/公告號": "KR2020100000540U",
+            "專利名稱": "순간전압강하의 영향을 테스트하기 위한 장치;Simulator for effect of instantaneous voltage-drop",
+            "申請人": "주식회사 하이닉스 엔지니어링",
+            "第一申請人": "주식회사 하이닉스 엔지니어링"
+          },
+          {
+            "_資料國別": "KR",
+            "申請號": "KR1020020045038",
+            "公開/公告號": "KR1020040011262A",
+            "專利名稱": "볼 스위치;A ball switch",
+            "申請人": "주식회사 하이닉스;HINICS CO., LTD.",
+            "第一申請人": "주식회사 하이닉스;HINICS CO., LTD."
+          },
+          {
+            "_資料國別": "KR",
+            "申請號": "KR1020050052730",
+            "公開/公告號": "KR1020050079954A",
+            "專利名稱": "조제 자동 계량 이송 시스템의 배관이음용 커플링 구조;PIPE CONNECTION FOR COUPLING STRUCTURE OF AUTOMATIC DOSING LIQUID PRODUCTS SYSTEM",
+            "申請人": "주식회사 영남하이닉스;YOUNGNAM HIGHNICS CO., LTD.",
+            "第一申請人": "주식회사 영남하이닉스;YOUNGNAM HIGHNICS CO., LTD."
+          },
+          {
+            "_資料國別": "KR",
+            "申請號": "KR1020010044297",
+            "公開/公告號": "KR1004378910000B1",
+            "專利名稱": "다방향을 갖는 볼 스위치 및 그 조작 방법",
+            "申請人": "주식회사 하이닉스",
+            "第一申請人": "주식회사 하이닉스"
+          },
+          {
+            "_資料國別": "KR",
+            "申請號": "KR1020010045566",
+            "公開/公告號": "KR1004023330000B1",
+            "專利名稱": "디스플레이와 볼 스위치를 갖는 리모트 컨트롤 장치",
+            "申請人": "주식회사 하이닉스",
+            "第一申請人": "주식회사 하이닉스"
+          },
+          {
+            "_資料國別": "KR",
+            "申請號": "KR1019997011316",
+            "公開/公告號": "KR1020010013321A",
+            "專利名稱": "주파수 변조된 입력 또는 중간 값들을 이용한아날로그-디지탈 변환;- Analogue-to-digital conversion using frequency-modulated input or intermediate values",
+            "申請人": "호빈 매츠 어링;HYNIX SEMICONDUCTOR INC.;란드 토르 스베레",
+            "第一申請人": "호빈 매츠 어링;HYNIX SEMICONDUCTOR INC."
+          },
+          {
+            "_資料國別": "KR",
+            "申請號": "KR2020020002004",
+            "公開/公告號": "KR2002742140000Y1",
+            "專利名稱": "욕조;A Bathtub",
+            "申請人": "(주)하이닉스",
+            "第一申請人": "(주)하이닉스"
+          },
+          {
+            "_資料國別": "KR",
+            "申請號": "KR19910017438U",
+            "公開/公告號": "KR930008954U",
+            "專利名稱": "옥상방수 장치",
+            "申請人": "주식회사 써니텍;현대전자산업개발 주식회사",
+            "第一申請人": "주식회사 써니텍"
+          },
+          {
+            "_資料國別": "KR",
+            "申請號": "KR2019910017438",
+            "公開/公告號": "KR2019940000148Y1",
+            "專利名稱": "옥상방수 장치;DEVICE FOR WATERPROOFING A FLAT ROOF",
+            "申請人": "주식회사 써니텍;현대전자산업개발 주식회사",
+            "第一申請人": "주식회사 써니텍"
+          },
+          {
+            "_資料國別": "KR",
+            "申請號": "KR2019900018816",
+            "公開/公告號": "KR2019940005347Y1",
+            "專利名稱": "패키이지 마킹잉크 제거장치;PACKAGE MARKING INK REMOVING DEVICE",
+            "申請人": "변광유;HYUNDAI ELECTRONICS CO., LTD.",
+            "第一申請人": "변광유;HYUNDAI ELECTRONICS CO., LTD."
+          },
+          {
+            "_資料國別": "KR",
+            "申請號": "KR1020230104784",
+            "公開/公告號": "KR1020250024606A",
+            "專利名稱": "폐 솔더 페이스트 재활용 방법;HOW TO RECYCLE WASTE SOLDER PASTE",
+            "申請人": "에코하이닉스 주식회사;ECOHYNIX CO., LTD.",
+            "第一申請人": "에코하이닉스 주식회사;ECOHYNIX CO., LTD."
+          }
+        ],
+        "kr_raw_application_count": 83735,
+        "kr_kept_application_count": 83720,
+        "entity_resolution": {
+          "enabled": true,
+          "company": "SK海力士",
+          "target_names": [
+            "SK海力士",
+            "HYNIX",
+            "海力士",
+            "海力硅",
+            "하이닉스",
+            "HYUNDAI ELECTRONICS",
+            "현대전자산업",
+            "現代電子"
+          ],
+          "anchor": "주식회사 하이닉스반도체",
+          "anchor_application_count": 41652,
+          "confirmed_entity_count": 43,
+          "candidate_entity_count": 12,
+          "excluded_target_entity_count": 5,
+          "group_only_application_count": 0,
+          "candidate_application_count": 4,
+          "unresolved_target_text_application_count": 16,
+          "manual_aliases": [],
+          "manual_excludes": [],
+          "profile": "sk_hynix_exact_name",
+          "profile_group_only_disabled": true,
+          "confirmed_entities": [
+            {
+              "name": "주식회사 하이닉스반도체",
+              "match_aliases": [
+                "AGENCY FOR DEFENSE DEVELOPMENT",
+                "AN, JEONG OH",
+                "DONGJIN SEMICHEM CO., LTD.",
+                "HYNIX SEMICONDUCTOR AMERICA INC.",
+                "HYNIX SEMICONDUCTOR AMERICA, INC.",
+                "HYNIX SEMICONDUCTOR INC.",
+                "HYUNDAI DISPLAY TECHNOLOGY INC.",
+                "KONICA CORPORATION",
+                "MAGNACHIP SEMICONDUCTOR, LTD.",
+                "SK HYNIX INC.",
+                "STMICROELECTRONICS, N.V."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 41652,
+              "year_min": 1992,
+              "year_max": 2012,
+              "relative_to_anchor_pct": 100.0,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 100.0,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "현대전자산업 주식회사",
+              "match_aliases": [
+                "HYNIX SEMICONDUCTOR INC.",
+                "HYUNDAI ELECTRONICS IND. CO.,LTD"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 31176,
+              "year_min": 1985,
+              "year_max": 2001,
+              "relative_to_anchor_pct": 74.849,
+              "inventor_overlap_pct": 28.82,
+              "ipc_jaccard_pct": 56.72,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "에스케이하이닉스 주식회사",
+              "match_aliases": [
+                "SK HYNIX INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 14638,
+              "year_min": 2002,
+              "year_max": 2026,
+              "relative_to_anchor_pct": 35.144,
+              "inventor_overlap_pct": 25.12,
+              "ipc_jaccard_pct": 47.98,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "海力士半導體股份有限公司",
+              "match_aliases": [
+                "HYNIX SEMICONDUCTOR INC.",
+                "HYNIX SYMICONDUCTOR INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1590,
+              "year_min": 2001,
+              "year_max": 2012,
+              "relative_to_anchor_pct": 3.817,
+              "inventor_overlap_pct": 0.21,
+              "ipc_jaccard_pct": 29.55,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "韓商愛思開海力士有限公司",
+              "match_aliases": [
+                "SK HYNIX INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 758,
+              "year_min": 2013,
+              "year_max": 2026,
+              "relative_to_anchor_pct": 1.82,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 20.0,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "愛思開海力士有限公司",
+              "match_aliases": [
+                "SK HYNIX INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 517,
+              "year_min": 2010,
+              "year_max": 2017,
+              "relative_to_anchor_pct": 1.241,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 12.57,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "南韓商愛思開海力士有限公司",
+              "match_aliases": [
+                "SK HYNIX INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 406,
+              "year_min": 2014,
+              "year_max": 2026,
+              "relative_to_anchor_pct": 0.975,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 18.86,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "HYUNDAI ELECTRONICS IND. CO., LTD.",
+              "match_aliases": [],
+              "local_name_available": false,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 237,
+              "year_min": 1991,
+              "year_max": 1998,
+              "relative_to_anchor_pct": 0.569,
+              "inventor_overlap_pct": 10.93,
+              "ipc_jaccard_pct": 22.86,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "HYNIX SEMICONDUCTOR INC.",
+              "match_aliases": [],
+              "local_name_available": false,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 77,
+              "year_min": 1993,
+              "year_max": 2005,
+              "relative_to_anchor_pct": 0.185,
+              "inventor_overlap_pct": 66.39,
+              "ipc_jaccard_pct": 8.82,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "에스케이 하이닉스 낸드 프로덕트 솔루션즈 코포레이션",
+              "match_aliases": [
+                "SK HYNIX NAND PRODUCT SOLUTIONS CORP."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 70,
+              "year_min": 2022,
+              "year_max": 2024,
+              "relative_to_anchor_pct": 0.168,
+              "inventor_overlap_pct": 0.79,
+              "ipc_jaccard_pct": 6.4,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "美商愛思開海力士存儲器產品解決方案公司(亦以思得名稱營業)",
+              "match_aliases": [
+                "SK HYNIX NAND PRODUCT SOLUTIONS CORP. (DBA SOLIDIGM)",
+                "SK HYNIX NAND PRODUCT SOLUTIONS CORP.(DBA SOLIDIGM)"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 49,
+              "year_min": 2023,
+              "year_max": 2026,
+              "relative_to_anchor_pct": 0.118,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 6.36,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "現代電子產業股份有限公司",
+              "match_aliases": [
+                "HYUNDAI ELECTRONICS INDUSTRIES CO LTD",
+                "HYUNDAI ELECTRONICS INDUSTRIES CO., LTD."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 35,
+              "year_min": 1997,
+              "year_max": 2001,
+              "relative_to_anchor_pct": 0.084,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 6.9,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "하이닉스 세미컨덕터 아메리카 인코포레이티드",
+              "match_aliases": [
+                "HYNIX SEMICONDUCTOR AMERICA, INC.",
+                "HYNIX SEMICONDUCTOR INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 33,
+              "year_min": 1995,
+              "year_max": 2003,
+              "relative_to_anchor_pct": 0.079,
+              "inventor_overlap_pct": 79.55,
+              "ipc_jaccard_pct": 11.76,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "海力士半導體有限公司",
+              "match_aliases": [
+                "HYNIX SEMICONDUCTOR INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 25,
+              "year_min": 2001,
+              "year_max": 2006,
+              "relative_to_anchor_pct": 0.06,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 6.36,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "현대 일렉트로닉스 아메리카",
+              "match_aliases": [
+                "HYUNDAI ELECTRONICS AMERICA, INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "unknown",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 25,
+              "year_min": 1996,
+              "year_max": 1997,
+              "relative_to_anchor_pct": 0.06,
+              "inventor_overlap_pct": 6.9,
+              "ipc_jaccard_pct": 8.24,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "에스케이하이닉스 시스템아이씨 주식회사",
+              "match_aliases": [
+                "SK HYNIX SYSTEM IC INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 19,
+              "year_min": 2012,
+              "year_max": 2022,
+              "relative_to_anchor_pct": 0.046,
+              "inventor_overlap_pct": 20.0,
+              "ipc_jaccard_pct": 2.94,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "HYUNDAI ELECTRONICS IND. CO.",
+              "match_aliases": [],
+              "local_name_available": false,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 12,
+              "year_min": 1991,
+              "year_max": 1994,
+              "relative_to_anchor_pct": 0.029,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 6.47,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "南韓商SK海力士系統集成電路有限公司",
+              "match_aliases": [
+                "SK HYNIX SYSTEM IC INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 12,
+              "year_min": 2014,
+              "year_max": 2020,
+              "relative_to_anchor_pct": 0.029,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 1.16,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "HYUNDAI ELECTRONICS INDUSTRIES CO., LTD.",
+              "match_aliases": [],
+              "local_name_available": false,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 9,
+              "year_min": 1993,
+              "year_max": 1994,
+              "relative_to_anchor_pct": 0.022,
+              "inventor_overlap_pct": 40.0,
+              "ipc_jaccard_pct": 2.35,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "HYUNDAI ELECTRONICS CO., LTD.",
+              "match_aliases": [],
+              "local_name_available": false,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 8,
+              "year_min": 1991,
+              "year_max": 1995,
+              "relative_to_anchor_pct": 0.019,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 5.29,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "HYUNDAI ELECTRONICS CO.",
+              "match_aliases": [],
+              "local_name_available": false,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 6,
+              "year_min": 1992,
+              "year_max": 1994,
+              "relative_to_anchor_pct": 0.014,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 1.76,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "美商愛思開海力士記憶體公司",
+              "match_aliases": [
+                "SK HYNIX NAND PRODUCT SOLUTIONS CORPORATION"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 6,
+              "year_min": 2023,
+              "year_max": 2024,
+              "relative_to_anchor_pct": 0.014,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 1.18,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "에스케이 하이닉스 메모리 솔루션즈 인크.",
+              "match_aliases": [
+                "SK HYNIX MEMORY SOLUTIONS INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 6,
+              "year_min": 2010,
+              "year_max": 2013,
+              "relative_to_anchor_pct": 0.014,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 2.94,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "에스케이 하이닉스 메모리 솔루션 인코퍼레이티드",
+              "match_aliases": [
+                "SK HYNIX MEMORY SOLUTIONS INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "unknown",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 5,
+              "year_min": 2013,
+              "year_max": 2014,
+              "relative_to_anchor_pct": 0.012,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 1.76,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "HYUNDAI ELECTRONICS INDUSTRY CO., LTD.",
+              "match_aliases": [],
+              "local_name_available": false,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 4,
+              "year_min": 1993,
+              "year_max": 1994,
+              "relative_to_anchor_pct": 0.01,
+              "inventor_overlap_pct": 25.0,
+              "ipc_jaccard_pct": 1.18,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "南韓商SK恩普士股份有限公司",
+              "match_aliases": [
+                "SK ENPULSE CO., LTD."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 4,
+              "year_min": 2022,
+              "year_max": 2024,
+              "relative_to_anchor_pct": 0.01,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 2.33,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "海力士半導體美國公司",
+              "match_aliases": [
+                "HYNIX SEMICONDUCTOR AMERICA, INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 4,
+              "year_min": 2002,
+              "year_max": 2003,
+              "relative_to_anchor_pct": 0.01,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 2.33,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "에스케이하이닉스 시스템아이씨 (우시) 씨오엘티디",
+              "match_aliases": [
+                "SK HYNIX SYSTEM IC (WUXI) CO., LTD."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 4,
+              "year_min": 2019,
+              "year_max": 2023,
+              "relative_to_anchor_pct": 0.01,
+              "inventor_overlap_pct": 14.29,
+              "ipc_jaccard_pct": 2.34,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "HYUNDAI ELECTRONICS IND. CO.,TLD",
+              "match_aliases": [],
+              "local_name_available": false,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 3,
+              "year_min": 1991,
+              "year_max": 1994,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 1.76,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "HYUNDAI ELECTRONICS INDUSTRIES CO.",
+              "match_aliases": [],
+              "local_name_available": false,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 3,
+              "year_min": 1991,
+              "year_max": 1994,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 1.18,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "現代電子工業股份有限公司",
+              "match_aliases": [
+                "HYUNDAI ELECTRONICS INDUSTRIES CO., LTD.",
+                "HYUNDAI ELECTRONICS INDUSTRIES CO., LTE."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 3,
+              "year_min": 2000,
+              "year_max": 2001,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 1.18,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "하이닉스 세미컨덕터 매뉴팩쳐링 아메리카 인코포레이티드",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 2,
+              "year_min": 2001,
+              "year_max": 2004,
+              "relative_to_anchor_pct": 0.005,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 2.35,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "HYUNDAI ELECTRONICS AMERICA",
+              "match_aliases": [],
+              "local_name_available": false,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 1990,
+              "year_max": 1990,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.59,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "HYUNDAI ELECTRONICS AMERICA, INC.",
+              "match_aliases": [],
+              "local_name_available": false,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 1997,
+              "year_max": 1997,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 1.18,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "HYUNDAI ELECTRONICS AMERICAN INC.",
+              "match_aliases": [],
+              "local_name_available": false,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 1993,
+              "year_max": 1993,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.59,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "HYUNDAI ELECTRONICS CORP",
+              "match_aliases": [],
+              "local_name_available": false,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 1993,
+              "year_max": 1993,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.59,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "HYUNDAI ELECTRONICS INC. CO.",
+              "match_aliases": [],
+              "local_name_available": false,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 1992,
+              "year_max": 1992,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.59,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "HYUNDAI ELECTRONICS INC. CO.,LTD",
+              "match_aliases": [],
+              "local_name_available": false,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 1994,
+              "year_max": 1994,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.59,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "HYUNDAI ELECTRONICS LTD.",
+              "match_aliases": [],
+              "local_name_available": false,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 1994,
+              "year_max": 1994,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.59,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "SK海力士系統集成電路有限公司",
+              "match_aliases": [
+                "SK HYNIX SYSTEM IC INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2013,
+              "year_max": 2013,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.0,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "亥尼斯半導體公司",
+              "match_aliases": [
+                "HYNIX SEMICONDUCTOR INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2001,
+              "year_max": 2001,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 1.17,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "海尼克斯半導體股份有限公司",
+              "match_aliases": [
+                "HYNIX SEMICONDUCTOR INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2007,
+              "year_max": 2007,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.58,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            },
+            {
+              "name": "韓商海力士半導體股份有限公司",
+              "match_aliases": [
+                "HYNIX SEMICONDUCTOR INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2005,
+              "year_max": 2005,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.59,
+              "reasons": [
+                "sk_hynix_profile_exact_name"
+              ]
+            }
+          ],
+          "candidate_entities": [
+            {
+              "name": "에스케이트리켐 주식회사",
+              "match_aliases": [
+                "SK TRICHEM"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 66.0,
+              "application_count": 14,
+              "year_min": 2020,
+              "year_max": 2024,
+              "relative_to_anchor_pct": 0.034,
+              "inventor_overlap_pct": 13.79,
+              "ipc_jaccard_pct": 2.34,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=8%"
+              ]
+            },
+            {
+              "name": "南韓商思科特利肯股份有限公司",
+              "match_aliases": [
+                "SK TRI CHEM CO., LTD.",
+                "SK TRICHEM",
+                "SK TRICHEM CO., LTD."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 56.0,
+              "application_count": 6,
+              "year_min": 2022,
+              "year_max": 2025,
+              "relative_to_anchor_pct": 0.014,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 1.16,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker"
+              ]
+            },
+            {
+              "name": "에스케이엔펄스 주식회사",
+              "match_aliases": [
+                "SK ENPULSE CO., LTD."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 66.0,
+              "application_count": 5,
+              "year_min": 2021,
+              "year_max": 2023,
+              "relative_to_anchor_pct": 0.012,
+              "inventor_overlap_pct": 12.5,
+              "ipc_jaccard_pct": 2.35,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=8%"
+              ]
+            },
+            {
+              "name": "에스케이건설 주식회사",
+              "match_aliases": [
+                "SK ENGINEERING & CONSTRUCTION LIMITED"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 71.0,
+              "application_count": 4,
+              "year_min": 2014,
+              "year_max": 2019,
+              "relative_to_anchor_pct": 0.01,
+              "inventor_overlap_pct": 13.25,
+              "ipc_jaccard_pct": 0.0,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=8%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "국방과학연구소",
+              "match_aliases": [
+                "HYNIX SEMICONDUCTOR INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 76.0,
+              "application_count": 3,
+              "year_min": 1996,
+              "year_max": 1997,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 1.18,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent",
+                "sk_hynix_requires_exact_name_review"
+              ]
+            },
+            {
+              "name": "에스케이머티리얼즈퍼포먼스 주식회사",
+              "match_aliases": [
+                "SK MATERIALS PERFORMANCE CO., LTD."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 66.0,
+              "application_count": 2,
+              "year_min": 2021,
+              "year_max": 2024,
+              "relative_to_anchor_pct": 0.005,
+              "inventor_overlap_pct": 16.67,
+              "ipc_jaccard_pct": 1.18,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=8%"
+              ]
+            },
+            {
+              "name": "현대전자산업개발 주식회사",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 2,
+              "year_min": 1991,
+              "year_max": 1991,
+              "relative_to_anchor_pct": 0.005,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.0,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "에스케이스페셜티 주식회사",
+              "match_aliases": [
+                "SK SPECIALTY CO., LTD."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 66.0,
+              "application_count": 1,
+              "year_min": 2024,
+              "year_max": 2024,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 18.75,
+              "ipc_jaccard_pct": 1.18,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=8%"
+              ]
+            },
+            {
+              "name": "에스케이텔레콤 주식회사",
+              "match_aliases": [
+                "SK TELECOM CO., LTD."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2013,
+              "year_max": 2013,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 75.0,
+              "ipc_jaccard_pct": 0.59,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent",
+                "sk_hynix_requires_exact_name_review"
+              ]
+            },
+            {
+              "name": "주식회사 하이닉스 엔지니어링",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2008,
+              "year_max": 2008,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.59,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "코니카가부시끼가이샤",
+              "match_aliases": [
+                "HYNIX SEMICONDUCTOR INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "unknown",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2002,
+              "year_max": 2002,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 1.18,
+              "reasons": [
+                "name_match=0.90",
+                "entity_type_unknown",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "호빈 매츠 어링",
+              "match_aliases": [
+                "HYNIX SEMICONDUCTOR INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "unknown",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 1999,
+              "year_max": 1999,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 33.33,
+              "ipc_jaccard_pct": 1.76,
+              "reasons": [
+                "name_match=0.90",
+                "entity_type_unknown",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            }
+          ],
+          "excluded_target_entities": [
+            {
+              "name": "주식회사 하이닉스",
+              "match_aliases": [
+                "HINICS CO., LTD."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "EXCLUDED",
+              "score": 0.0,
+              "application_count": 4,
+              "year_min": 2001,
+              "year_max": 2002,
+              "relative_to_anchor_pct": 0.01,
+              "inventor_overlap_pct": 33.33,
+              "ipc_jaccard_pct": 1.76,
+              "reasons": [
+                "sk_hynix_non_target_exact_name"
+              ]
+            },
+            {
+              "name": "(주)하이닉스몰드",
+              "match_aliases": [
+                "HI-NIX MOLD"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "EXCLUDED",
+              "score": 0.0,
+              "application_count": 3,
+              "year_min": 2014,
+              "year_max": 2014,
+              "relative_to_anchor_pct": 0.007,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.0,
+              "reasons": [
+                "sk_hynix_non_target_exact_name"
+              ]
+            },
+            {
+              "name": "주식회사 영남하이닉스",
+              "match_aliases": [
+                "YOUNGNAM HIGHNICS CO., LTD."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "EXCLUDED",
+              "score": 0.0,
+              "application_count": 2,
+              "year_min": 2005,
+              "year_max": 2013,
+              "relative_to_anchor_pct": 0.005,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.57,
+              "reasons": [
+                "sk_hynix_non_target_exact_name"
+              ]
+            },
+            {
+              "name": "海力士工具公司",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "EXCLUDED",
+              "score": 0.0,
+              "application_count": 1,
+              "year_min": 1977,
+              "year_max": 1977,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.59,
+              "reasons": [
+                "sk_hynix_non_target_exact_name"
+              ]
+            },
+            {
+              "name": "에코하이닉스 주식회사",
+              "match_aliases": [
+                "ECOHYNIX CO., LTD."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "EXCLUDED",
+              "score": 0.0,
+              "application_count": 1,
+              "year_min": 2023,
+              "year_max": 2023,
+              "relative_to_anchor_pct": 0.002,
+              "inventor_overlap_pct": 16.67,
+              "ipc_jaccard_pct": 0.58,
+              "reasons": [
+                "sk_hynix_non_target_exact_name"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "company_entity_resolution",
+      "status": "PASS",
+      "message": "企業實體辨識：CONFIRMED 43、CANDIDATE 12、目標字樣排除實體 5",
+      "metrics": {
+        "anchor": "주식회사 하이닉스반도체",
+        "anchor_application_count": 41652,
+        "confirmed_entities": [
+          {
+            "name": "주식회사 하이닉스반도체",
+            "match_aliases": [
+              "AGENCY FOR DEFENSE DEVELOPMENT",
+              "AN, JEONG OH",
+              "DONGJIN SEMICHEM CO., LTD.",
+              "HYNIX SEMICONDUCTOR AMERICA INC.",
+              "HYNIX SEMICONDUCTOR AMERICA, INC.",
+              "HYNIX SEMICONDUCTOR INC.",
+              "HYUNDAI DISPLAY TECHNOLOGY INC.",
+              "KONICA CORPORATION",
+              "MAGNACHIP SEMICONDUCTOR, LTD.",
+              "SK HYNIX INC.",
+              "STMICROELECTRONICS, N.V."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 41652,
+            "year_min": 1992,
+            "year_max": 2012,
+            "relative_to_anchor_pct": 100.0,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 100.0,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "현대전자산업 주식회사",
+            "match_aliases": [
+              "HYNIX SEMICONDUCTOR INC.",
+              "HYUNDAI ELECTRONICS IND. CO.,LTD"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 31176,
+            "year_min": 1985,
+            "year_max": 2001,
+            "relative_to_anchor_pct": 74.849,
+            "inventor_overlap_pct": 28.82,
+            "ipc_jaccard_pct": 56.72,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "에스케이하이닉스 주식회사",
+            "match_aliases": [
+              "SK HYNIX INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 14638,
+            "year_min": 2002,
+            "year_max": 2026,
+            "relative_to_anchor_pct": 35.144,
+            "inventor_overlap_pct": 25.12,
+            "ipc_jaccard_pct": 47.98,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "海力士半導體股份有限公司",
+            "match_aliases": [
+              "HYNIX SEMICONDUCTOR INC.",
+              "HYNIX SYMICONDUCTOR INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1590,
+            "year_min": 2001,
+            "year_max": 2012,
+            "relative_to_anchor_pct": 3.817,
+            "inventor_overlap_pct": 0.21,
+            "ipc_jaccard_pct": 29.55,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "韓商愛思開海力士有限公司",
+            "match_aliases": [
+              "SK HYNIX INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 758,
+            "year_min": 2013,
+            "year_max": 2026,
+            "relative_to_anchor_pct": 1.82,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 20.0,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "愛思開海力士有限公司",
+            "match_aliases": [
+              "SK HYNIX INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 517,
+            "year_min": 2010,
+            "year_max": 2017,
+            "relative_to_anchor_pct": 1.241,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 12.57,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "南韓商愛思開海力士有限公司",
+            "match_aliases": [
+              "SK HYNIX INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 406,
+            "year_min": 2014,
+            "year_max": 2026,
+            "relative_to_anchor_pct": 0.975,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 18.86,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "HYUNDAI ELECTRONICS IND. CO., LTD.",
+            "match_aliases": [],
+            "local_name_available": false,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 237,
+            "year_min": 1991,
+            "year_max": 1998,
+            "relative_to_anchor_pct": 0.569,
+            "inventor_overlap_pct": 10.93,
+            "ipc_jaccard_pct": 22.86,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "HYNIX SEMICONDUCTOR INC.",
+            "match_aliases": [],
+            "local_name_available": false,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 77,
+            "year_min": 1993,
+            "year_max": 2005,
+            "relative_to_anchor_pct": 0.185,
+            "inventor_overlap_pct": 66.39,
+            "ipc_jaccard_pct": 8.82,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "에스케이 하이닉스 낸드 프로덕트 솔루션즈 코포레이션",
+            "match_aliases": [
+              "SK HYNIX NAND PRODUCT SOLUTIONS CORP."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 70,
+            "year_min": 2022,
+            "year_max": 2024,
+            "relative_to_anchor_pct": 0.168,
+            "inventor_overlap_pct": 0.79,
+            "ipc_jaccard_pct": 6.4,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "美商愛思開海力士存儲器產品解決方案公司(亦以思得名稱營業)",
+            "match_aliases": [
+              "SK HYNIX NAND PRODUCT SOLUTIONS CORP. (DBA SOLIDIGM)",
+              "SK HYNIX NAND PRODUCT SOLUTIONS CORP.(DBA SOLIDIGM)"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 49,
+            "year_min": 2023,
+            "year_max": 2026,
+            "relative_to_anchor_pct": 0.118,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 6.36,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "現代電子產業股份有限公司",
+            "match_aliases": [
+              "HYUNDAI ELECTRONICS INDUSTRIES CO LTD",
+              "HYUNDAI ELECTRONICS INDUSTRIES CO., LTD."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 35,
+            "year_min": 1997,
+            "year_max": 2001,
+            "relative_to_anchor_pct": 0.084,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 6.9,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "하이닉스 세미컨덕터 아메리카 인코포레이티드",
+            "match_aliases": [
+              "HYNIX SEMICONDUCTOR AMERICA, INC.",
+              "HYNIX SEMICONDUCTOR INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 33,
+            "year_min": 1995,
+            "year_max": 2003,
+            "relative_to_anchor_pct": 0.079,
+            "inventor_overlap_pct": 79.55,
+            "ipc_jaccard_pct": 11.76,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "海力士半導體有限公司",
+            "match_aliases": [
+              "HYNIX SEMICONDUCTOR INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 25,
+            "year_min": 2001,
+            "year_max": 2006,
+            "relative_to_anchor_pct": 0.06,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 6.36,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "현대 일렉트로닉스 아메리카",
+            "match_aliases": [
+              "HYUNDAI ELECTRONICS AMERICA, INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "unknown",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 25,
+            "year_min": 1996,
+            "year_max": 1997,
+            "relative_to_anchor_pct": 0.06,
+            "inventor_overlap_pct": 6.9,
+            "ipc_jaccard_pct": 8.24,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "에스케이하이닉스 시스템아이씨 주식회사",
+            "match_aliases": [
+              "SK HYNIX SYSTEM IC INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 19,
+            "year_min": 2012,
+            "year_max": 2022,
+            "relative_to_anchor_pct": 0.046,
+            "inventor_overlap_pct": 20.0,
+            "ipc_jaccard_pct": 2.94,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "HYUNDAI ELECTRONICS IND. CO.",
+            "match_aliases": [],
+            "local_name_available": false,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 12,
+            "year_min": 1991,
+            "year_max": 1994,
+            "relative_to_anchor_pct": 0.029,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 6.47,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "南韓商SK海力士系統集成電路有限公司",
+            "match_aliases": [
+              "SK HYNIX SYSTEM IC INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 12,
+            "year_min": 2014,
+            "year_max": 2020,
+            "relative_to_anchor_pct": 0.029,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 1.16,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "HYUNDAI ELECTRONICS INDUSTRIES CO., LTD.",
+            "match_aliases": [],
+            "local_name_available": false,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 9,
+            "year_min": 1993,
+            "year_max": 1994,
+            "relative_to_anchor_pct": 0.022,
+            "inventor_overlap_pct": 40.0,
+            "ipc_jaccard_pct": 2.35,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "HYUNDAI ELECTRONICS CO., LTD.",
+            "match_aliases": [],
+            "local_name_available": false,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 8,
+            "year_min": 1991,
+            "year_max": 1995,
+            "relative_to_anchor_pct": 0.019,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 5.29,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "HYUNDAI ELECTRONICS CO.",
+            "match_aliases": [],
+            "local_name_available": false,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 6,
+            "year_min": 1992,
+            "year_max": 1994,
+            "relative_to_anchor_pct": 0.014,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 1.76,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "美商愛思開海力士記憶體公司",
+            "match_aliases": [
+              "SK HYNIX NAND PRODUCT SOLUTIONS CORPORATION"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 6,
+            "year_min": 2023,
+            "year_max": 2024,
+            "relative_to_anchor_pct": 0.014,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 1.18,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "에스케이 하이닉스 메모리 솔루션즈 인크.",
+            "match_aliases": [
+              "SK HYNIX MEMORY SOLUTIONS INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 6,
+            "year_min": 2010,
+            "year_max": 2013,
+            "relative_to_anchor_pct": 0.014,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 2.94,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "에스케이 하이닉스 메모리 솔루션 인코퍼레이티드",
+            "match_aliases": [
+              "SK HYNIX MEMORY SOLUTIONS INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "unknown",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 5,
+            "year_min": 2013,
+            "year_max": 2014,
+            "relative_to_anchor_pct": 0.012,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 1.76,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "HYUNDAI ELECTRONICS INDUSTRY CO., LTD.",
+            "match_aliases": [],
+            "local_name_available": false,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 4,
+            "year_min": 1993,
+            "year_max": 1994,
+            "relative_to_anchor_pct": 0.01,
+            "inventor_overlap_pct": 25.0,
+            "ipc_jaccard_pct": 1.18,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "南韓商SK恩普士股份有限公司",
+            "match_aliases": [
+              "SK ENPULSE CO., LTD."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 4,
+            "year_min": 2022,
+            "year_max": 2024,
+            "relative_to_anchor_pct": 0.01,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 2.33,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "海力士半導體美國公司",
+            "match_aliases": [
+              "HYNIX SEMICONDUCTOR AMERICA, INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 4,
+            "year_min": 2002,
+            "year_max": 2003,
+            "relative_to_anchor_pct": 0.01,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 2.33,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "에스케이하이닉스 시스템아이씨 (우시) 씨오엘티디",
+            "match_aliases": [
+              "SK HYNIX SYSTEM IC (WUXI) CO., LTD."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 4,
+            "year_min": 2019,
+            "year_max": 2023,
+            "relative_to_anchor_pct": 0.01,
+            "inventor_overlap_pct": 14.29,
+            "ipc_jaccard_pct": 2.34,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "HYUNDAI ELECTRONICS IND. CO.,TLD",
+            "match_aliases": [],
+            "local_name_available": false,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 3,
+            "year_min": 1991,
+            "year_max": 1994,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 1.76,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "HYUNDAI ELECTRONICS INDUSTRIES CO.",
+            "match_aliases": [],
+            "local_name_available": false,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 3,
+            "year_min": 1991,
+            "year_max": 1994,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 1.18,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "現代電子工業股份有限公司",
+            "match_aliases": [
+              "HYUNDAI ELECTRONICS INDUSTRIES CO., LTD.",
+              "HYUNDAI ELECTRONICS INDUSTRIES CO., LTE."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 3,
+            "year_min": 2000,
+            "year_max": 2001,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 1.18,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "하이닉스 세미컨덕터 매뉴팩쳐링 아메리카 인코포레이티드",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 2,
+            "year_min": 2001,
+            "year_max": 2004,
+            "relative_to_anchor_pct": 0.005,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 2.35,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "HYUNDAI ELECTRONICS AMERICA",
+            "match_aliases": [],
+            "local_name_available": false,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 1990,
+            "year_max": 1990,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.59,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "HYUNDAI ELECTRONICS AMERICA, INC.",
+            "match_aliases": [],
+            "local_name_available": false,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 1997,
+            "year_max": 1997,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 1.18,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "HYUNDAI ELECTRONICS AMERICAN INC.",
+            "match_aliases": [],
+            "local_name_available": false,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 1993,
+            "year_max": 1993,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.59,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "HYUNDAI ELECTRONICS CORP",
+            "match_aliases": [],
+            "local_name_available": false,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 1993,
+            "year_max": 1993,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.59,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "HYUNDAI ELECTRONICS INC. CO.",
+            "match_aliases": [],
+            "local_name_available": false,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 1992,
+            "year_max": 1992,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.59,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "HYUNDAI ELECTRONICS INC. CO.,LTD",
+            "match_aliases": [],
+            "local_name_available": false,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 1994,
+            "year_max": 1994,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.59,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "HYUNDAI ELECTRONICS LTD.",
+            "match_aliases": [],
+            "local_name_available": false,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 1994,
+            "year_max": 1994,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.59,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "SK海力士系統集成電路有限公司",
+            "match_aliases": [
+              "SK HYNIX SYSTEM IC INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2013,
+            "year_max": 2013,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.0,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "亥尼斯半導體公司",
+            "match_aliases": [
+              "HYNIX SEMICONDUCTOR INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2001,
+            "year_max": 2001,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 1.17,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "海尼克斯半導體股份有限公司",
+            "match_aliases": [
+              "HYNIX SEMICONDUCTOR INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2007,
+            "year_max": 2007,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.58,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          },
+          {
+            "name": "韓商海力士半導體股份有限公司",
+            "match_aliases": [
+              "HYNIX SEMICONDUCTOR INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2005,
+            "year_max": 2005,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.59,
+            "reasons": [
+              "sk_hynix_profile_exact_name"
+            ]
+          }
+        ],
+        "candidate_entities": [
+          {
+            "name": "에스케이트리켐 주식회사",
+            "match_aliases": [
+              "SK TRICHEM"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 66.0,
+            "application_count": 14,
+            "year_min": 2020,
+            "year_max": 2024,
+            "relative_to_anchor_pct": 0.034,
+            "inventor_overlap_pct": 13.79,
+            "ipc_jaccard_pct": 2.34,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=8%"
+            ]
+          },
+          {
+            "name": "南韓商思科特利肯股份有限公司",
+            "match_aliases": [
+              "SK TRI CHEM CO., LTD.",
+              "SK TRICHEM",
+              "SK TRICHEM CO., LTD."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 56.0,
+            "application_count": 6,
+            "year_min": 2022,
+            "year_max": 2025,
+            "relative_to_anchor_pct": 0.014,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 1.16,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker"
+            ]
+          },
+          {
+            "name": "에스케이엔펄스 주식회사",
+            "match_aliases": [
+              "SK ENPULSE CO., LTD."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 66.0,
+            "application_count": 5,
+            "year_min": 2021,
+            "year_max": 2023,
+            "relative_to_anchor_pct": 0.012,
+            "inventor_overlap_pct": 12.5,
+            "ipc_jaccard_pct": 2.35,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=8%"
+            ]
+          },
+          {
+            "name": "에스케이건설 주식회사",
+            "match_aliases": [
+              "SK ENGINEERING & CONSTRUCTION LIMITED"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 71.0,
+            "application_count": 4,
+            "year_min": 2014,
+            "year_max": 2019,
+            "relative_to_anchor_pct": 0.01,
+            "inventor_overlap_pct": 13.25,
+            "ipc_jaccard_pct": 0.0,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=8%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "국방과학연구소",
+            "match_aliases": [
+              "HYNIX SEMICONDUCTOR INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 76.0,
+            "application_count": 3,
+            "year_min": 1996,
+            "year_max": 1997,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 1.18,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent",
+              "sk_hynix_requires_exact_name_review"
+            ]
+          },
+          {
+            "name": "에스케이머티리얼즈퍼포먼스 주식회사",
+            "match_aliases": [
+              "SK MATERIALS PERFORMANCE CO., LTD."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 66.0,
+            "application_count": 2,
+            "year_min": 2021,
+            "year_max": 2024,
+            "relative_to_anchor_pct": 0.005,
+            "inventor_overlap_pct": 16.67,
+            "ipc_jaccard_pct": 1.18,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=8%"
+            ]
+          },
+          {
+            "name": "현대전자산업개발 주식회사",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 2,
+            "year_min": 1991,
+            "year_max": 1991,
+            "relative_to_anchor_pct": 0.005,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.0,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "에스케이스페셜티 주식회사",
+            "match_aliases": [
+              "SK SPECIALTY CO., LTD."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 66.0,
+            "application_count": 1,
+            "year_min": 2024,
+            "year_max": 2024,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 18.75,
+            "ipc_jaccard_pct": 1.18,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=8%"
+            ]
+          },
+          {
+            "name": "에스케이텔레콤 주식회사",
+            "match_aliases": [
+              "SK TELECOM CO., LTD."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2013,
+            "year_max": 2013,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 75.0,
+            "ipc_jaccard_pct": 0.59,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent",
+              "sk_hynix_requires_exact_name_review"
+            ]
+          },
+          {
+            "name": "주식회사 하이닉스 엔지니어링",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2008,
+            "year_max": 2008,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.59,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "코니카가부시끼가이샤",
+            "match_aliases": [
+              "HYNIX SEMICONDUCTOR INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "unknown",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2002,
+            "year_max": 2002,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 1.18,
+            "reasons": [
+              "name_match=0.90",
+              "entity_type_unknown",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "호빈 매츠 어링",
+            "match_aliases": [
+              "HYNIX SEMICONDUCTOR INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "unknown",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 1999,
+            "year_max": 1999,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 33.33,
+            "ipc_jaccard_pct": 1.76,
+            "reasons": [
+              "name_match=0.90",
+              "entity_type_unknown",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          }
+        ],
+        "excluded_target_entities": [
+          {
+            "name": "주식회사 하이닉스",
+            "match_aliases": [
+              "HINICS CO., LTD."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "EXCLUDED",
+            "score": 0.0,
+            "application_count": 4,
+            "year_min": 2001,
+            "year_max": 2002,
+            "relative_to_anchor_pct": 0.01,
+            "inventor_overlap_pct": 33.33,
+            "ipc_jaccard_pct": 1.76,
+            "reasons": [
+              "sk_hynix_non_target_exact_name"
+            ]
+          },
+          {
+            "name": "(주)하이닉스몰드",
+            "match_aliases": [
+              "HI-NIX MOLD"
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "EXCLUDED",
+            "score": 0.0,
+            "application_count": 3,
+            "year_min": 2014,
+            "year_max": 2014,
+            "relative_to_anchor_pct": 0.007,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.0,
+            "reasons": [
+              "sk_hynix_non_target_exact_name"
+            ]
+          },
+          {
+            "name": "주식회사 영남하이닉스",
+            "match_aliases": [
+              "YOUNGNAM HIGHNICS CO., LTD."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "EXCLUDED",
+            "score": 0.0,
+            "application_count": 2,
+            "year_min": 2005,
+            "year_max": 2013,
+            "relative_to_anchor_pct": 0.005,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.57,
+            "reasons": [
+              "sk_hynix_non_target_exact_name"
+            ]
+          },
+          {
+            "name": "海力士工具公司",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "EXCLUDED",
+            "score": 0.0,
+            "application_count": 1,
+            "year_min": 1977,
+            "year_max": 1977,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.59,
+            "reasons": [
+              "sk_hynix_non_target_exact_name"
+            ]
+          },
+          {
+            "name": "에코하이닉스 주식회사",
+            "match_aliases": [
+              "ECOHYNIX CO., LTD."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "EXCLUDED",
+            "score": 0.0,
+            "application_count": 1,
+            "year_min": 2023,
+            "year_max": 2023,
+            "relative_to_anchor_pct": 0.002,
+            "inventor_overlap_pct": 16.67,
+            "ipc_jaccard_pct": 0.58,
+            "reasons": [
+              "sk_hynix_non_target_exact_name"
+            ]
+          }
+        ],
+        "candidate_application_count": 4,
+        "unresolved_target_text_application_count": 16,
+        "group_only_application_count": 0,
+        "candidate_share_pct": 0.005,
+        "manual_aliases": [],
+        "manual_excludes": []
+      }
+    },
+    {
+      "id": "applicant_normalization",
+      "status": "PASS",
+      "message": "正規化後法人實體 224 個（僅 organization）",
+      "metrics": {
+        "entity_count": 224,
+        "alias_group_count": 13,
+        "organization_only": true,
+        "source_entity_count": 258,
+        "organization_entity_count": 224,
+        "excluded_person_entity_count": 0,
+        "excluded_unknown_entity_count": 34,
+        "excluded_samples": [
+          {
+            "name": "韓國科學技術院",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "고쿠리츠 다이가쿠 호진 도호쿠 다이가쿠",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "가부시끼가이샤 도시바",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "도시바 메모리 가부시키가이샤",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "특허법인 신성",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "키오시아 가부시키가이샤",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "유천열",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "노스이스턴 유니버시티",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "이근수",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "더 트러스티스 오브 컬럼비아 유니버시티 인 더 시티 오브 뉴욕",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "안진홍",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "배학열",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "오일권",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "이동욱",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "조경준",
+            "entity_type": "unknown"
+          }
+        ],
+        "typo_correction_count": 0,
+        "typo_correction_samples": [],
+        "company_local_alias_correction_count": 7930,
+        "company_local_alias_correction_samples": [
+          {
+            "_資料國別": "KR",
+            "申請號": "KR1020130130614",
+            "original": "에스케이하이닉스주식회사",
+            "normalized": "에스케이하이닉스 주식회사",
+            "correction": "에스케이하이닉스주식회사->에스케이하이닉스 주식회사"
+          },
+          {
+            "_資料國別": "KR",
+            "申請號": "KR1020150066762",
+            "original": "에스케이하이닉스(주)",
+            "normalized": "에스케이하이닉스 주식회사",
+            "correction": "에스케이하이닉스(주)->에스케이하이닉스 주식회사"
+          },
+          {
+            "_資料國別": "KR",
+            "申請號": "KR1020150162225",
+            "original": "에이치제이에스이엔지(주)",
+            "normalized": "에이치제이에스이엔지 주식회사",
+            "correction": "에이치제이에스이엔지(주)->에이치제이에스이엔지 주식회사"
+          },
+          {
+            "_資料國別": "KR",
+            "申請號": "KR1020160002482",
+            "original": "에스케이하이닉스(주)",
+            "normalized": "에스케이하이닉스 주식회사",
+            "correction": "에스케이하이닉스(주)->에스케이하이닉스 주식회사"
+          },
+          {
+            "_資料國別": "KR",
+            "申請號": "KR1020160018389",
+            "original": "(주)에이치아이티에스",
+            "normalized": "주식회사 에이치아이티에스",
+            "correction": "(주)에이치아이티에스->주식회사 에이치아이티에스"
+          },
+          {
+            "_資料國別": "KR",
+            "申請號": "KR1020160039926",
+            "original": "한국에스엠씨공압(주)",
+            "normalized": "한국에스엠씨공압 주식회사",
+            "correction": "한국에스엠씨공압(주)->한국에스엠씨공압 주식회사"
+          },
+          {
+            "_資料國別": "KR",
+            "申請號": "KR1020160054654",
+            "original": "(주)테크윙",
+            "normalized": "주식회사 테크윙",
+            "correction": "(주)테크윙->주식회사 테크윙"
+          },
+          {
+            "_資料國別": "KR",
+            "申請號": "KR1020170105194",
+            "original": "(주)넥썸",
+            "normalized": "주식회사 넥썸",
+            "correction": "(주)넥썸->주식회사 넥썸"
+          },
+          {
+            "_資料國別": "KR",
+            "申請號": "KR1020180065440",
+            "original": "(주)엘오티베큠",
+            "normalized": "주식회사 엘오티베큠",
+            "correction": "(주)엘오티베큠->주식회사 엘오티베큠"
+          },
+          {
+            "_資料國別": "KR",
+            "申請號": "KR1020190069264",
+            "original": "제너셈(주)",
+            "normalized": "제너셈 주식회사",
+            "correction": "제너셈(주)->제너셈 주식회사"
+          },
+          {
+            "_資料國別": "KR",
+            "申請號": "KR1020190069270",
+            "original": "제너셈(주)",
+            "normalized": "제너셈 주식회사",
+            "correction": "제너셈(주)->제너셈 주식회사"
+          },
+          {
+            "_資料國別": "KR",
+            "申請號": "KR1020190085692",
+            "original": "에이치제이에스이엔지(주)",
+            "normalized": "에이치제이에스이엔지 주식회사",
+            "correction": "에이치제이에스이엔지(주)->에이치제이에스이엔지 주식회사"
+          },
+          {
+            "_資料國別": "KR",
+            "申請號": "KR1020190123921",
+            "original": "(주)엘오티베큠",
+            "normalized": "주식회사 엘오티베큠",
+            "correction": "(주)엘오티베큠->주식회사 엘오티베큠"
+          },
+          {
+            "_資料國別": "KR",
+            "申請號": "KR1020130019053",
+            "original": "삼일테크(주)",
+            "normalized": "삼일테크 주식회사",
+            "correction": "삼일테크(주)->삼일테크 주식회사"
+          },
+          {
+            "_資料國別": "KR",
+            "申請號": "KR1020140101687",
+            "original": "에스케이하이닉스(주)",
+            "normalized": "에스케이하이닉스 주식회사",
+            "correction": "에스케이하이닉스(주)->에스케이하이닉스 주식회사"
+          },
+          {
+            "_資料國別": "KR",
+            "申請號": "KR1020140101687",
+            "original": "에스케이건설(주)",
+            "normalized": "에스케이건설 주식회사",
+            "correction": "에스케이건설(주)->에스케이건설 주식회사"
+          },
+          {
+            "_資料國別": "KR",
+            "申請號": "KR1020140101687",
+            "original": "삼표이앤씨(주)",
+            "normalized": "삼표이앤씨 주식회사",
+            "correction": "삼표이앤씨(주)->삼표이앤씨 주식회사"
+          },
+          {
+            "_資料國別": "KR",
+            "申請號": "KR1020140101687",
+            "original": "(주)센벡스",
+            "normalized": "주식회사 센벡스",
+            "correction": "(주)센벡스->주식회사 센벡스"
+          },
+          {
+            "_資料國別": "KR",
+            "申請號": "KR1020150029340",
+            "original": "(주)명성씨.엠.아이",
+            "normalized": "주식회사 명성씨.엠.아이",
+            "correction": "(주)명성씨.엠.아이->주식회사 명성씨.엠.아이"
+          },
+          {
+            "_資料國別": "KR",
+            "申請號": "KR1020150029340",
+            "original": "에스케이하이닉스(주)",
+            "normalized": "에스케이하이닉스 주식회사",
+            "correction": "에스케이하이닉스(주)->에스케이하이닉스 주식회사"
+          }
+        ],
+        "stat_refinement": {
+          "english_anchor_merges": [],
+          "bilingual_pair_merges": [
+            {
+              "country": "TW",
+              "original": "海力士半導體有限公司",
+              "normalized": "海力士半導體股份有限公司",
+              "source_application_count": 22,
+              "evidence": {
+                "english_pair_key": "hynix semiconductor inc",
+                "source_pair_applications": 16,
+                "target_pair_applications": 1515
+              }
+            },
+            {
+              "country": "TW",
+              "original": "愛思開海力士有限公司",
+              "normalized": "韓商愛思開海力士有限公司",
+              "source_application_count": 257,
+              "evidence": {
+                "english_pair_key": "sk hynix inc",
+                "source_pair_applications": 252,
+                "target_pair_applications": 746
+              }
+            },
+            {
+              "country": "TW",
+              "original": "南韓商愛思開海力士有限公司",
+              "normalized": "韓商愛思開海力士有限公司",
+              "source_application_count": 406,
+              "evidence": {
+                "english_pair_key": "sk hynix inc",
+                "source_pair_applications": 384,
+                "target_pair_applications": 746
+              }
+            }
+          ],
+          "retained_candidates": [
+            {
+              "source": "現代電子工業股份有限公司",
+              "candidates": [],
+              "reason": "conflicting_bilingual_pairs: <AMBIGUOUS_OR_INCOMPLETE> | hyundai electronics industries co ltd"
+            },
+            {
+              "source": "南韓商思科特利肯股份有限公司",
+              "candidates": [],
+              "reason": "conflicting_bilingual_pairs: <AMBIGUOUS_OR_INCOMPLETE> | sk tri chem co ltd | sk trichem co ltd"
+            },
+            {
+              "source": "東芝股份有限公司",
+              "candidates": [
+                "美商愛思開海力士存儲器產品解決方案公司(亦以思得名稱營業)"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "美商愛思開海力士存儲器產品解決方案公司(亦以思得名稱營業)",
+              "candidates": [
+                "東芝股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "東進半化學股份有限公司",
+              "candidates": [
+                "東進山米肯股份有限公司",
+                "南韓商東進世美肯股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "東進山米肯股份有限公司",
+              "candidates": [
+                "東進半化學股份有限公司",
+                "南韓商東進世美肯股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "南韓商東進世美肯股份有限公司",
+              "candidates": [
+                "東進半化學股份有限公司",
+                "東進山米肯股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "南韓商EGTM有限公司",
+              "candidates": [
+                "南韓商EGTM股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "南韓商EGTM股份有限公司",
+              "candidates": [
+                "南韓商EGTM有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "韓商海力士半導體股份有限公司",
+              "candidates": [
+                "海力士半導體股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "亥尼斯半導體公司",
+              "candidates": [
+                "海力士半導體股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "海尼克斯半導體股份有限公司",
+              "candidates": [
+                "海力士半導體股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "希特隆股份有限公司",
+              "candidates": [
+                "西爾川股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "西爾川股份有限公司",
+              "candidates": [
+                "希特隆股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "SK海力士系統集成電路有限公司",
+              "candidates": [
+                "南韓商SK海力士系統集成電路有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "南韓商SK海力士系統集成電路有限公司",
+              "candidates": [
+                "SK海力士系統集成電路有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "韓國首爾步瑞股份有限公司",
+              "candidates": [
+                "南韓商秀博瑞殷股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "南韓商秀博瑞殷股份有限公司",
+              "candidates": [
+                "韓國首爾步瑞股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "日商東芝記憶體股份有限公司",
+              "candidates": [
+                "東芝記憶體股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "東芝記憶體股份有限公司",
+              "candidates": [
+                "日商東芝記憶體股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            }
+          ],
+          "english_anchor_merge_count": 0,
+          "bilingual_pair_merge_count": 3,
+          "retained_candidate_count": 20,
+          "affected_application_count": 685,
+          "minimum_pair_applications_per_name": 2
+        },
+        "invalid_legal_fragment_application_count": 0,
+        "invalid_legal_fragment_samples": []
+      }
+    },
+    {
+      "id": "kr_country_coverage",
+      "status": "PASS",
+      "message": "KR 原始去重 83,735 件／納入 83,720 件／韓文法人 176 個",
+      "metrics": {
+        "raw_application_count": 83735,
+        "kept_application_count": 83720,
+        "retention_pct": 99.98,
+        "applicant_entity_count": 176,
+        "note": "保留比例低時應人工檢視排除名單；不是要求全部原始記錄納入。"
+      }
+    },
+    {
+      "id": "grant_summary",
+      "status": "PASS",
+      "message": "已核准／公告申請案 43,066 件（占專利池 49.58%）",
+      "metrics": {
+        "grant_count": 43066,
+        "grant_share_pct": 49.58,
+        "peak_application_year": 1997,
+        "peak_application_year_count": 3172,
+        "top_country": "KR",
+        "top_country_count": 40752,
+        "counting_basis": "application",
+        "trend_basis": "application_year"
+      }
+    },
+    {
+      "id": "priority_normalization",
+      "status": "PASS",
+      "message": "優先權來源解析率 99.98%",
+      "metrics": {
+        "item_count": 87330,
+        "unknown_item_count": 14,
+        "parse_rate_pct": 99.98,
+        "unknown_samples": [
+          "IT 102015000018974 20150528",
+          "IT 102015000018428 20150527",
+          "IT 102015000020145 20150603",
+          "IT 102015000020953 20150605",
+          "IT 102015000036057 20150720",
+          "IT 102015000045673 20150820",
+          "IT 102015000072011 20151112",
+          "IT 102016000018123 20160222",
+          "IT 102016000018085 20160222",
+          "IT 102016000101497 20161010"
+        ]
+      }
+    },
+    {
+      "id": "classification_match",
+      "status": "PASS",
+      "message": "未指定分類檔；IPC Domain 僅顯示專利清單",
+      "metrics": {
+        "enabled": false
+      }
+    },
+    {
+      "id": "payload_optimization",
+      "status": "PASS",
+      "message": "compact records 86,862 筆；raw_records 已移除",
+      "metrics": {
+        "record_count": 86862,
+        "raw_records_present": false
+      }
+    },
+    {
+      "id": "shared_site_bundle",
+      "status": "PASS",
+      "message": "shared-site 公司資料已新增：data/skhynix/；輸出 companies.json 已同步",
+      "metrics": {
+        "slug": "skhynix",
+        "output_root": "C:\\AI專利情報系統_v1\\10_專案資料\\P017_專利情報庫_SK海力士\\09_輸出檔",
+        "registry_source": "C:\\mywebsite\\company_dashboard\\companies.json",
+        "registry_output": "C:\\AI專利情報系統_v1\\10_專案資料\\P017_專利情報庫_SK海力士\\09_輸出檔\\companies.json",
+        "registry_action": "added",
+        "registry_company_count": 13,
+        "summary_bytes": 817130,
+        "records_bytes": 36390569,
+        "classification_bytes": 191
+      }
+    }
+  ],
+  "shared_site": {
+    "output_root": "C:\\AI專利情報系統_v1\\10_專案資料\\P017_專利情報庫_SK海力士\\09_輸出檔",
+    "slug": "skhynix",
+    "company_url": "company.html?c=skhynix",
+    "data_path": "data/skhynix",
+    "registry_source": "C:\\mywebsite\\company_dashboard\\companies.json",
+    "registry_output": "C:\\AI專利情報系統_v1\\10_專案資料\\P017_專利情報庫_SK海力士\\09_輸出檔\\companies.json"
+  }
+}
