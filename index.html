@@ -571,8 +571,19 @@ section { padding: 58px 0; }
     }
     .company-intel-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
       gap: 14px;
+      scroll-margin-top: 100px;
+    }
+    .company-intel-pagination[hidden] { display: none; }
+    .company-intel-pagination .guide-page-btn.active {
+      background: var(--accent-2);
+      border-color: var(--accent-2);
+      color: #fff;
+    }
+    .company-intel-pagination .guide-page-btn:focus-visible {
+      outline: 2px solid var(--accent-2);
+      outline-offset: 2px;
     }
     .company-intel-card {
       display: flex;
@@ -686,7 +697,11 @@ section { padding: 58px 0; }
 <div class="company-intel-grid" id="companyIntelGrid" aria-live="polite">
 <div class="company-intel-message">讀取企業情報中…</div>
 </div>
-<p class="company-intel-note" id="companyIntelNote"></p>
+<p class="company-intel-note" id="companyIntelNote" aria-live="polite"></p>
+<nav aria-label="企業情報分頁" class="guide-pagination company-intel-pagination" id="companyIntelPagination" hidden>
+<div class="guide-page-info" id="companyIntelPageInfo"></div>
+<div class="guide-page-controls" id="companyIntelPageControls"></div>
+</nav>
 </div>
 </section>
 <section class="guide-section" id="patent-guide">
@@ -1429,17 +1444,80 @@ section { padding: 58px 0; }
       const count = document.getElementById('companyIntelCount');
       const note = document.getElementById('companyIntelNote');
       const search = document.getElementById('companyIntelSearch');
-      const defaultLimit = 12;
-      const searchLimit = 30;
+      const pagination = document.getElementById('companyIntelPagination');
+      const pageInfo = document.getElementById('companyIntelPageInfo');
+      const pageControls = document.getElementById('companyIntelPageControls');
+      const pageSize = 12;
       let companies = [];
+      let currentPage = 1;
+
+      function renderPagination(totalPages) {
+        pageControls.replaceChildren();
+        pagination.hidden = totalPages <= 1;
+        if (pagination.hidden) {
+          pageInfo.textContent = '';
+          return;
+        }
+        pageInfo.textContent = `第 ${currentPage} / ${totalPages} 頁`;
+
+        function makeButton(label, page, disabled = false, active = false) {
+          const button = document.createElement('button');
+          button.type = 'button';
+          button.className = 'guide-page-btn' + (active ? ' active' : '');
+          button.textContent = label;
+          button.disabled = disabled;
+          if (active) button.setAttribute('aria-current', 'page');
+          if (/^\d+$/.test(label)) button.setAttribute('aria-label', `第 ${page} 頁`);
+          button.addEventListener('click', () => {
+            if (button.disabled || page === currentPage) return;
+            currentPage = page;
+            render();
+            const current = pageControls.querySelector('[aria-current="page"]');
+            if (current) current.focus({ preventScroll: true });
+            grid.scrollIntoView({
+              behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
+              block: 'start'
+            });
+          });
+          return button;
+        }
+
+        pageControls.appendChild(makeButton('上一頁', currentPage - 1, currentPage === 1));
+        const pages = [];
+        if (totalPages <= 7) {
+          for (let i = 1; i <= totalPages; i++) pages.push(i);
+        } else {
+          pages.push(1);
+          const from = Math.max(2, currentPage - 2);
+          const to = Math.min(totalPages - 1, currentPage + 2);
+          if (from > 2) pages.push('…');
+          for (let i = from; i <= to; i++) pages.push(i);
+          if (to < totalPages - 1) pages.push('…');
+          pages.push(totalPages);
+        }
+        pages.forEach((page) => {
+          if (page === '…') {
+            const ellipsis = document.createElement('span');
+            ellipsis.className = 'guide-page-info';
+            ellipsis.textContent = page;
+            ellipsis.setAttribute('aria-hidden', 'true');
+            pageControls.appendChild(ellipsis);
+          } else {
+            pageControls.appendChild(makeButton(String(page), page, false, page === currentPage));
+          }
+        });
+        pageControls.appendChild(makeButton('下一頁', currentPage + 1, currentPage === totalPages));
+      }
 
       function render() {
         const q = (search.value || '').trim().toLowerCase();
         const filtered = q
           ? companies.filter((c) => `${c.name || ''} ${c.slug || ''}`.toLowerCase().includes(q))
           : companies;
-        const limit = q ? searchLimit : defaultLimit;
-        const shown = filtered.slice(0, limit);
+        const totalPages = Math.max(1, Math.ceil(filtered.length / pageSize));
+        currentPage = Math.max(1, Math.min(currentPage, totalPages));
+        const start = (currentPage - 1) * pageSize;
+        const shown = filtered.slice(start, start + pageSize);
 
         grid.innerHTML = '';
         if (!shown.length) {
@@ -1482,11 +1560,10 @@ section { padding: 58px 0; }
           ? `符合 ${filtered.length.toLocaleString('zh-TW')} 家｜共 ${companies.length.toLocaleString('zh-TW')} 家`
           : `共 ${companies.length.toLocaleString('zh-TW')} 家企業`;
 
-        if (filtered.length > shown.length) {
-          note.textContent = `目前顯示前 ${shown.length} 家；可使用上方搜尋快速找到其他企業。`;
-        } else {
-          note.textContent = '';
-        }
+        note.textContent = filtered.length
+          ? `顯示第 ${(start + 1).toLocaleString('zh-TW')}–${(start + shown.length).toLocaleString('zh-TW')} 家，共 ${filtered.length.toLocaleString('zh-TW')} 家`
+          : '';
+        renderPagination(totalPages);
       }
 
       fetch(manifestUrl, { cache: 'no-store' })
@@ -1499,6 +1576,7 @@ section { padding: 58px 0; }
           render();
         })
         .catch((err) => {
+          pagination.hidden = true;
           count.textContent = '公司清單讀取失敗';
           note.textContent = `請確認 ${manifestUrl} 已上傳至網站。`;
           grid.innerHTML = '';
@@ -1508,7 +1586,10 @@ section { padding: 58px 0; }
           grid.appendChild(msg);
         });
 
-      search.addEventListener('input', render);
+      search.addEventListener('input', () => {
+        currentPage = 1;
+        render();
+      });
     })();
   </script>
 <script>
