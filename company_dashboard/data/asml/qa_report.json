@@ -1,0 +1,2781 @@
+{
+  "schema_version": "1.0",
+  "generator_version": "patent_html_pipeline_v2.6.8.9",
+  "build_id": "20270102_175402",
+  "company": "ASML",
+  "output_mode": "shared-site",
+  "status": "PASS",
+  "checks": [
+    {
+      "id": "patent_pool",
+      "status": "PASS",
+      "message": "公司專利池 11,196 件",
+      "metrics": {
+        "pool_size": 11196
+      }
+    },
+    {
+      "id": "company_filter",
+      "status": "PASS",
+      "message": "公司過濾後保留 11,196 件申請案",
+      "metrics": {
+        "enabled": true,
+        "company": "ASML",
+        "aliases": [
+          "ASML Netherlands B.V.",
+          "荷蘭商ASML荷蘭公司",
+          "ASML荷蘭公司",
+          "ASML Holding N.V.",
+          "ASML控股公司",
+          "荷蘭商ASML控股公司",
+          "ASML Masktools B.V.",
+          "ASML遮蓋器具公司",
+          "ASML US, Inc.",
+          "艾斯摩控股股份有限公司",
+          "ASM Lithography B.V.",
+          "艾斯摩美國股份有限公司",
+          "ASML Netherland B.V.",
+          "艾司摩爾荷蘭股份有限公司",
+          "ASML Holdings N.V.",
+          "ASML Masktools Netherlands B.V.",
+          "ASML Netherlands",
+          "ASM Lithography",
+          "ASML US, LLC",
+          "ASML美國公司",
+          "ASML Mask Tools B.V.",
+          "ASML NETHERLANS B.V.",
+          "ASML Netheriands B. V.",
+          "艾斯摩荷蘭有限公司",
+          "ASML Lithography B.V.",
+          "ASML Masktooks B.V.",
+          "ASML NETHELANDS B.V.",
+          "ASML Netherlands B.V. and ASML Holding N.V.",
+          "ASML Netherlands N.V.",
+          "ASML US, LLC f/k/a ASML US, INC.",
+          "艾司摩爾荷蘭公司",
+          "艾斯門石版印刷公司",
+          "ASML Hoding N.V.",
+          "ASML Hodling N.V.",
+          "ASML Holding B.V.",
+          "ASML Metherlands B.V.",
+          "ASML NERHERLANDS B.V.",
+          "ASML NETERLANDS B.V.",
+          "ASML NETHEDRLANDS B.V.",
+          "ASML NETHERLANDE B.V.",
+          "ASML NETRLAND B.V.",
+          "ASML NITHERLANDS B.V.",
+          "ASML Neitherlands B.V.",
+          "ASML Nertherlands B.V.",
+          "ASML Nethderlands B.V.",
+          "ASML Nethertands B.V.",
+          "ASML Nethlands B. V.",
+          "ASML Nethlerlands B.V.",
+          "ASML US, INC. LLC",
+          "ASML US, Inc. to ASML Holding N.V.",
+          "ASML遮蓋器具荷蘭公司",
+          "Carl Zeiss SMT AG and ASML Netherlands",
+          "PHILIPS CORPORATION and ASM LITHOGRAPHY B.V.",
+          "美商AMSL荷蘭公司",
+          "美商ASML美國公司",
+          "荷蘭ASML荷蘭公司",
+          "荷蘭商艾司摩爾荷蘭公司"
+        ],
+        "raw_row_count": 18447,
+        "kept_row_count": 18444,
+        "excluded_row_count": 3,
+        "raw_application_count": 11199,
+        "kept_application_count": 11196,
+        "excluded_application_count": 3,
+        "excluded_samples": [
+          {
+            "_資料國別": "TW",
+            "申請號": "TW111107833",
+            "公開/公告號": "TW202246733A",
+            "專利名稱": "用於量測平面粗度及/或瑕疵的量測裝置及方法;MEASURING APPARATUS AND METHOD FOR ROUGHNESS AND/OR DEFECT MEASUREMENT ON A SURFACE",
+            "申請人": "荷蘭商艾司摩爾控股公司 尼德蘭王國;ASML NETHERLANDS B.V.",
+            "第一申請人": "荷蘭商艾司摩爾控股公司 尼德蘭王國;ASML NETHERLANDS B.V."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US624893",
+            "公開/公告號": "US06788383B1",
+            "專利名稱": "Lithographic apparatus, device manufacturing methods, and computer-readable storage medium",
+            "申請人": "ASML Netherlands BVV.",
+            "第一申請人": "ASML Netherlands BVV."
+          },
+          {
+            "_資料國別": "US",
+            "申請號": "US13124501",
+            "公開/公告號": "US20110199600A1",
+            "專利名稱": "COLLECTOR ASSEMBLY, RADIATION SOURCE, LITHOGRAPHIC APPARATUS AND DEVICE MANUFACTURING METHOD",
+            "申請人": "ASML NETHERLANDS B.B.",
+            "第一申請人": "ASML NETHERLANDS B.B."
+          }
+        ],
+        "entity_resolution": {
+          "enabled": true,
+          "company": "ASML",
+          "target_names": [
+            "ASML",
+            "ASM Lithography",
+            "艾司摩爾",
+            "阿斯麥",
+            "阿斯麦"
+          ],
+          "anchor": "ASML Netherlands B.V.",
+          "anchor_application_count": 6154,
+          "confirmed_entity_count": 57,
+          "candidate_entity_count": 4,
+          "excluded_target_entity_count": 3,
+          "group_only_application_count": 0,
+          "candidate_application_count": 2,
+          "unresolved_target_text_application_count": 3,
+          "manual_aliases": [
+            "ASM LITHOGRAPHY",
+            "艾司摩爾",
+            "阿斯麥"
+          ],
+          "manual_excludes": [],
+          "profile": "asml_qa_verified_names",
+          "confirmed_entities": [
+            {
+              "name": "ASML Netherlands B.V.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 6154,
+              "year_min": 1998,
+              "year_max": 2026,
+              "relative_to_anchor_pct": 100.0,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 100.0,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "荷蘭商ASML荷蘭公司",
+              "match_aliases": [
+                "ASML NETHERLANDS B. V.",
+                "ASML NETHERLANDS B.V."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 2549,
+              "year_min": 2005,
+              "year_max": 2026,
+              "relative_to_anchor_pct": 41.42,
+              "inventor_overlap_pct": 0.52,
+              "ipc_jaccard_pct": 44.5,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "ASML荷蘭公司",
+              "match_aliases": [
+                "ASML NETHERLANDS B. V.",
+                "ASML NETHERLANDS B.V."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1614,
+              "year_min": 1996,
+              "year_max": 2017,
+              "relative_to_anchor_pct": 26.227,
+              "inventor_overlap_pct": 2.72,
+              "ipc_jaccard_pct": 31.58,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "ASML Holding N.V.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 747,
+              "year_min": 1999,
+              "year_max": 2026,
+              "relative_to_anchor_pct": 12.138,
+              "inventor_overlap_pct": 71.89,
+              "ipc_jaccard_pct": 43.6,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "ASML控股公司",
+              "match_aliases": [
+                "ASML HOLDING N. V.",
+                "ASML HOLDING N.V."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 126,
+              "year_min": 2003,
+              "year_max": 2017,
+              "relative_to_anchor_pct": 2.047,
+              "inventor_overlap_pct": 4.0,
+              "ipc_jaccard_pct": 8.87,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "荷蘭商ASML控股公司",
+              "match_aliases": [
+                "ASML HOLDING N. V.",
+                "ASML HOLDING N.V."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 110,
+              "year_min": 2015,
+              "year_max": 2022,
+              "relative_to_anchor_pct": 1.787,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 9.85,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "ASML Masktools B.V.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 86,
+              "year_min": 2000,
+              "year_max": 2012,
+              "relative_to_anchor_pct": 1.397,
+              "inventor_overlap_pct": 30.23,
+              "ipc_jaccard_pct": 8.87,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "ASML遮蓋器具公司",
+              "match_aliases": [
+                "ASML MASKTOOLS B.V.",
+                "ASML MASKTOOLS INC.",
+                "ASML MASKTOOLS, INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 52,
+              "year_min": 1998,
+              "year_max": 2007,
+              "relative_to_anchor_pct": 0.845,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 3.92,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "ASML US, Inc.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 46,
+              "year_min": 1998,
+              "year_max": 2005,
+              "relative_to_anchor_pct": 0.747,
+              "inventor_overlap_pct": 17.78,
+              "ipc_jaccard_pct": 16.18,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "艾斯摩控股股份有限公司",
+              "match_aliases": [
+                "ASML HOLDING N.V."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 46,
+              "year_min": 2003,
+              "year_max": 2006,
+              "relative_to_anchor_pct": 0.747,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 5.91,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "ASM Lithography B.V.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 40,
+              "year_min": 1986,
+              "year_max": 2002,
+              "relative_to_anchor_pct": 0.65,
+              "inventor_overlap_pct": 66.67,
+              "ipc_jaccard_pct": 9.8,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "艾斯摩美國股份有限公司",
+              "match_aliases": [
+                "ASML US, INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 39,
+              "year_min": 2002,
+              "year_max": 2003,
+              "relative_to_anchor_pct": 0.634,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 6.9,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "ASML Netherland B.V.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 35,
+              "year_min": 2001,
+              "year_max": 2025,
+              "relative_to_anchor_pct": 0.569,
+              "inventor_overlap_pct": 95.68,
+              "ipc_jaccard_pct": 11.27,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "艾司摩爾荷蘭股份有限公司",
+              "match_aliases": [
+                "ASML NETHERLANDS B. V."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 22,
+              "year_min": 2007,
+              "year_max": 2015,
+              "relative_to_anchor_pct": 0.357,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 3.94,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "ASML Holdings N.V.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 18,
+              "year_min": 2000,
+              "year_max": 2010,
+              "relative_to_anchor_pct": 0.292,
+              "inventor_overlap_pct": 61.11,
+              "ipc_jaccard_pct": 9.85,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "ASML Masktools Netherlands B.V.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 12,
+              "year_min": 1998,
+              "year_max": 2006,
+              "relative_to_anchor_pct": 0.195,
+              "inventor_overlap_pct": 33.33,
+              "ipc_jaccard_pct": 2.46,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "ASML Netherlands",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "unknown",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 10,
+              "year_min": 2003,
+              "year_max": 2008,
+              "relative_to_anchor_pct": 0.162,
+              "inventor_overlap_pct": 71.88,
+              "ipc_jaccard_pct": 4.93,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "ASM Lithography",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "unknown",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 6,
+              "year_min": 1986,
+              "year_max": 1998,
+              "relative_to_anchor_pct": 0.097,
+              "inventor_overlap_pct": 33.33,
+              "ipc_jaccard_pct": 3.94,
+              "reasons": [
+                "manual_alias"
+              ]
+            },
+            {
+              "name": "ASML US, LLC",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 6,
+              "year_min": 2002,
+              "year_max": 2018,
+              "relative_to_anchor_pct": 0.097,
+              "inventor_overlap_pct": 35.71,
+              "ipc_jaccard_pct": 1.97,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "ASML美國公司",
+              "match_aliases": [
+                "ASML US, INC."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 4,
+              "year_min": 2002,
+              "year_max": 2003,
+              "relative_to_anchor_pct": 0.065,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 1.48,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "ASML Mask Tools B.V.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 3,
+              "year_min": 2010,
+              "year_max": 2011,
+              "relative_to_anchor_pct": 0.049,
+              "inventor_overlap_pct": 60.0,
+              "ipc_jaccard_pct": 0.99,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "ASML NETHERLANS B.V.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 3,
+              "year_min": 2009,
+              "year_max": 2021,
+              "relative_to_anchor_pct": 0.049,
+              "inventor_overlap_pct": 88.89,
+              "ipc_jaccard_pct": 1.48,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "ASML Netheriands B. V.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 3,
+              "year_min": 2021,
+              "year_max": 2024,
+              "relative_to_anchor_pct": 0.049,
+              "inventor_overlap_pct": 75.0,
+              "ipc_jaccard_pct": 1.97,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "艾斯摩荷蘭有限公司",
+              "match_aliases": [
+                "ASML NETHERLANDS B.V."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 3,
+              "year_min": 2003,
+              "year_max": 2003,
+              "relative_to_anchor_pct": 0.049,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.99,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "ASML Lithography B.V.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 2,
+              "year_min": 1997,
+              "year_max": 2002,
+              "relative_to_anchor_pct": 0.032,
+              "inventor_overlap_pct": 62.5,
+              "ipc_jaccard_pct": 1.97,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "ASML Masktooks B.V.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 2,
+              "year_min": 2004,
+              "year_max": 2006,
+              "relative_to_anchor_pct": 0.032,
+              "inventor_overlap_pct": 66.67,
+              "ipc_jaccard_pct": 1.97,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "ASML NETHELANDS B.V.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 2,
+              "year_min": 2016,
+              "year_max": 2017,
+              "relative_to_anchor_pct": 0.032,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 2.46,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "ASML Netherlands B.V. and ASML Holding N.V.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 2,
+              "year_min": 2008,
+              "year_max": 2008,
+              "relative_to_anchor_pct": 0.032,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 1.48,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "ASML Netherlands N.V.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 2,
+              "year_min": 2012,
+              "year_max": 2013,
+              "relative_to_anchor_pct": 0.032,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 1.48,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "ASML US, LLC f/k/a ASML US, INC.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 2,
+              "year_min": 2018,
+              "year_max": 2018,
+              "relative_to_anchor_pct": 0.032,
+              "inventor_overlap_pct": 16.67,
+              "ipc_jaccard_pct": 0.49,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "艾司摩爾荷蘭公司",
+              "match_aliases": [
+                "ASML NETHERLANDS B. V.",
+                "ASML NETHERLANDS B.V."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 2,
+              "year_min": 2008,
+              "year_max": 2015,
+              "relative_to_anchor_pct": 0.032,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.99,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "艾斯門石版印刷公司",
+              "match_aliases": [
+                "ASM LITHOGRAPHY B.V."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 2,
+              "year_min": 1999,
+              "year_max": 2000,
+              "relative_to_anchor_pct": 0.032,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.49,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "ASML Hoding N.V.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2005,
+              "year_max": 2005,
+              "relative_to_anchor_pct": 0.016,
+              "inventor_overlap_pct": 33.33,
+              "ipc_jaccard_pct": 1.48,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "ASML Hodling N.V.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2008,
+              "year_max": 2008,
+              "relative_to_anchor_pct": 0.016,
+              "inventor_overlap_pct": 33.33,
+              "ipc_jaccard_pct": 2.46,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "ASML Holding B.V.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2006,
+              "year_max": 2006,
+              "relative_to_anchor_pct": 0.016,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.49,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "ASML Metherlands B.V.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2005,
+              "year_max": 2005,
+              "relative_to_anchor_pct": 0.016,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.49,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "ASML NERHERLANDS B.V.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2019,
+              "year_max": 2019,
+              "relative_to_anchor_pct": 0.016,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.49,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "ASML NETERLANDS B.V.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2011,
+              "year_max": 2011,
+              "relative_to_anchor_pct": 0.016,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.49,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "ASML NETHEDRLANDS B.V.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2004,
+              "year_max": 2004,
+              "relative_to_anchor_pct": 0.016,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 1.48,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "ASML NETHERLANDE B.V.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2018,
+              "year_max": 2018,
+              "relative_to_anchor_pct": 0.016,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 1.48,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "ASML NETRLAND B.V.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2014,
+              "year_max": 2014,
+              "relative_to_anchor_pct": 0.016,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.99,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "ASML NITHERLANDS B.V.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2004,
+              "year_max": 2004,
+              "relative_to_anchor_pct": 0.016,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.49,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "ASML Neitherlands B.V.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2011,
+              "year_max": 2011,
+              "relative_to_anchor_pct": 0.016,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.49,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "ASML Nertherlands B.V.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2004,
+              "year_max": 2004,
+              "relative_to_anchor_pct": 0.016,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.49,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "ASML Nethderlands B.V.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2005,
+              "year_max": 2005,
+              "relative_to_anchor_pct": 0.016,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.49,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "ASML Nethertands B.V.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2017,
+              "year_max": 2017,
+              "relative_to_anchor_pct": 0.016,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.99,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "ASML Nethlands B. V.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2020,
+              "year_max": 2020,
+              "relative_to_anchor_pct": 0.016,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.49,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "ASML Nethlerlands B.V.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2006,
+              "year_max": 2006,
+              "relative_to_anchor_pct": 0.016,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.49,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "ASML US, INC. LLC",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2018,
+              "year_max": 2018,
+              "relative_to_anchor_pct": 0.016,
+              "inventor_overlap_pct": 33.33,
+              "ipc_jaccard_pct": 1.48,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "ASML US, Inc. to ASML Holding N.V.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2004,
+              "year_max": 2004,
+              "relative_to_anchor_pct": 0.016,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.98,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "ASML遮蓋器具荷蘭公司",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2000,
+              "year_max": 2000,
+              "relative_to_anchor_pct": 0.016,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.49,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "Carl Zeiss SMT AG and ASML Netherlands",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2005,
+              "year_max": 2005,
+              "relative_to_anchor_pct": 0.016,
+              "inventor_overlap_pct": 45.45,
+              "ipc_jaccard_pct": 0.49,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "PHILIPS CORPORATION and ASM LITHOGRAPHY B.V.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 76.0,
+              "application_count": 1,
+              "year_min": 2001,
+              "year_max": 2001,
+              "relative_to_anchor_pct": 0.016,
+              "inventor_overlap_pct": 50.0,
+              "ipc_jaccard_pct": 1.48,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "美商AMSL荷蘭公司",
+              "match_aliases": [
+                "ASML NETHERLANDS B.V."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2017,
+              "year_max": 2017,
+              "relative_to_anchor_pct": 0.016,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.99,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "美商ASML美國公司",
+              "match_aliases": [
+                "ASML US, LLC"
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2019,
+              "year_max": 2019,
+              "relative_to_anchor_pct": 0.016,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.99,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "荷蘭ASML荷蘭公司",
+              "match_aliases": [
+                "ASML NETHERLANDS B.V."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2016,
+              "year_max": 2016,
+              "relative_to_anchor_pct": 0.016,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.99,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            },
+            {
+              "name": "荷蘭商艾司摩爾荷蘭公司",
+              "match_aliases": [
+                "ASML NETHERLANDS B.V."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CONFIRMED",
+              "score": 100.0,
+              "application_count": 1,
+              "year_min": 2015,
+              "year_max": 2015,
+              "relative_to_anchor_pct": 0.016,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.49,
+              "reasons": [
+                "asml_qa_verified_exact_name"
+              ]
+            }
+          ],
+          "candidate_entities": [
+            {
+              "name": "ASML Lithography Division",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "unknown",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 2,
+              "year_min": 2001,
+              "year_max": 2004,
+              "relative_to_anchor_pct": 0.032,
+              "inventor_overlap_pct": 75.0,
+              "ipc_jaccard_pct": 1.48,
+              "reasons": [
+                "name_match=0.90",
+                "entity_type_unknown",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "ASML NETHERLANDS B.V. P.O.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "unknown",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2022,
+              "year_max": 2022,
+              "relative_to_anchor_pct": 0.016,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.99,
+              "reasons": [
+                "name_match=0.90",
+                "entity_type_unknown",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "ASML Netherlands BVV.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "unknown",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2003,
+              "year_max": 2003,
+              "relative_to_anchor_pct": 0.016,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.49,
+              "reasons": [
+                "name_match=0.90",
+                "entity_type_unknown",
+                "inventor_overlap>=25%",
+                "year_overlap_or_adjacent"
+              ]
+            },
+            {
+              "name": "荷蘭商艾司摩爾控股公司 尼德蘭王國",
+              "match_aliases": [
+                "ASML NETHERLANDS B.V."
+              ],
+              "local_name_available": true,
+              "entity_type": "organization",
+              "status": "CANDIDATE",
+              "score": 61.0,
+              "application_count": 1,
+              "year_min": 2022,
+              "year_max": 2022,
+              "relative_to_anchor_pct": 0.016,
+              "inventor_overlap_pct": 0.0,
+              "ipc_jaccard_pct": 0.99,
+              "reasons": [
+                "name_match=0.90",
+                "organization_marker",
+                "year_overlap_or_adjacent"
+              ]
+            }
+          ],
+          "excluded_target_entities": [
+            {
+              "name": "ASML NETHERLANDS B.B.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "person",
+              "status": "EXCLUDED",
+              "score": 0.0,
+              "application_count": 1,
+              "year_min": 2009,
+              "year_max": 2009,
+              "relative_to_anchor_pct": 0.016,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.49,
+              "reasons": [
+                "natural_person_pattern"
+              ]
+            },
+            {
+              "name": "ASML NETHERLANDS R.V.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "person",
+              "status": "EXCLUDED",
+              "score": 0.0,
+              "application_count": 1,
+              "year_min": 2017,
+              "year_max": 2017,
+              "relative_to_anchor_pct": 0.016,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 0.99,
+              "reasons": [
+                "natural_person_pattern"
+              ]
+            },
+            {
+              "name": "ASML Netherlands B.",
+              "match_aliases": [],
+              "local_name_available": true,
+              "entity_type": "person",
+              "status": "EXCLUDED",
+              "score": 0.0,
+              "application_count": 1,
+              "year_min": 2020,
+              "year_max": 2020,
+              "relative_to_anchor_pct": 0.016,
+              "inventor_overlap_pct": 100.0,
+              "ipc_jaccard_pct": 1.97,
+              "reasons": [
+                "natural_person_pattern"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "company_entity_resolution",
+      "status": "PASS",
+      "message": "企業實體辨識：CONFIRMED 57、CANDIDATE 4、目標字樣排除實體 3",
+      "metrics": {
+        "anchor": "ASML Netherlands B.V.",
+        "anchor_application_count": 6154,
+        "confirmed_entities": [
+          {
+            "name": "ASML Netherlands B.V.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 6154,
+            "year_min": 1998,
+            "year_max": 2026,
+            "relative_to_anchor_pct": 100.0,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 100.0,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "荷蘭商ASML荷蘭公司",
+            "match_aliases": [
+              "ASML NETHERLANDS B. V.",
+              "ASML NETHERLANDS B.V."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 2549,
+            "year_min": 2005,
+            "year_max": 2026,
+            "relative_to_anchor_pct": 41.42,
+            "inventor_overlap_pct": 0.52,
+            "ipc_jaccard_pct": 44.5,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "ASML荷蘭公司",
+            "match_aliases": [
+              "ASML NETHERLANDS B. V.",
+              "ASML NETHERLANDS B.V."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1614,
+            "year_min": 1996,
+            "year_max": 2017,
+            "relative_to_anchor_pct": 26.227,
+            "inventor_overlap_pct": 2.72,
+            "ipc_jaccard_pct": 31.58,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "ASML Holding N.V.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 747,
+            "year_min": 1999,
+            "year_max": 2026,
+            "relative_to_anchor_pct": 12.138,
+            "inventor_overlap_pct": 71.89,
+            "ipc_jaccard_pct": 43.6,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "ASML控股公司",
+            "match_aliases": [
+              "ASML HOLDING N. V.",
+              "ASML HOLDING N.V."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 126,
+            "year_min": 2003,
+            "year_max": 2017,
+            "relative_to_anchor_pct": 2.047,
+            "inventor_overlap_pct": 4.0,
+            "ipc_jaccard_pct": 8.87,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "荷蘭商ASML控股公司",
+            "match_aliases": [
+              "ASML HOLDING N. V.",
+              "ASML HOLDING N.V."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 110,
+            "year_min": 2015,
+            "year_max": 2022,
+            "relative_to_anchor_pct": 1.787,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 9.85,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "ASML Masktools B.V.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 86,
+            "year_min": 2000,
+            "year_max": 2012,
+            "relative_to_anchor_pct": 1.397,
+            "inventor_overlap_pct": 30.23,
+            "ipc_jaccard_pct": 8.87,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "ASML遮蓋器具公司",
+            "match_aliases": [
+              "ASML MASKTOOLS B.V.",
+              "ASML MASKTOOLS INC.",
+              "ASML MASKTOOLS, INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 52,
+            "year_min": 1998,
+            "year_max": 2007,
+            "relative_to_anchor_pct": 0.845,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 3.92,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "ASML US, Inc.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 46,
+            "year_min": 1998,
+            "year_max": 2005,
+            "relative_to_anchor_pct": 0.747,
+            "inventor_overlap_pct": 17.78,
+            "ipc_jaccard_pct": 16.18,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "艾斯摩控股股份有限公司",
+            "match_aliases": [
+              "ASML HOLDING N.V."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 46,
+            "year_min": 2003,
+            "year_max": 2006,
+            "relative_to_anchor_pct": 0.747,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 5.91,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "ASM Lithography B.V.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 40,
+            "year_min": 1986,
+            "year_max": 2002,
+            "relative_to_anchor_pct": 0.65,
+            "inventor_overlap_pct": 66.67,
+            "ipc_jaccard_pct": 9.8,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "艾斯摩美國股份有限公司",
+            "match_aliases": [
+              "ASML US, INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 39,
+            "year_min": 2002,
+            "year_max": 2003,
+            "relative_to_anchor_pct": 0.634,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 6.9,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "ASML Netherland B.V.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 35,
+            "year_min": 2001,
+            "year_max": 2025,
+            "relative_to_anchor_pct": 0.569,
+            "inventor_overlap_pct": 95.68,
+            "ipc_jaccard_pct": 11.27,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "艾司摩爾荷蘭股份有限公司",
+            "match_aliases": [
+              "ASML NETHERLANDS B. V."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 22,
+            "year_min": 2007,
+            "year_max": 2015,
+            "relative_to_anchor_pct": 0.357,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 3.94,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "ASML Holdings N.V.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 18,
+            "year_min": 2000,
+            "year_max": 2010,
+            "relative_to_anchor_pct": 0.292,
+            "inventor_overlap_pct": 61.11,
+            "ipc_jaccard_pct": 9.85,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "ASML Masktools Netherlands B.V.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 12,
+            "year_min": 1998,
+            "year_max": 2006,
+            "relative_to_anchor_pct": 0.195,
+            "inventor_overlap_pct": 33.33,
+            "ipc_jaccard_pct": 2.46,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "ASML Netherlands",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "unknown",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 10,
+            "year_min": 2003,
+            "year_max": 2008,
+            "relative_to_anchor_pct": 0.162,
+            "inventor_overlap_pct": 71.88,
+            "ipc_jaccard_pct": 4.93,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "ASM Lithography",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "unknown",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 6,
+            "year_min": 1986,
+            "year_max": 1998,
+            "relative_to_anchor_pct": 0.097,
+            "inventor_overlap_pct": 33.33,
+            "ipc_jaccard_pct": 3.94,
+            "reasons": [
+              "manual_alias"
+            ]
+          },
+          {
+            "name": "ASML US, LLC",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 6,
+            "year_min": 2002,
+            "year_max": 2018,
+            "relative_to_anchor_pct": 0.097,
+            "inventor_overlap_pct": 35.71,
+            "ipc_jaccard_pct": 1.97,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "ASML美國公司",
+            "match_aliases": [
+              "ASML US, INC."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 4,
+            "year_min": 2002,
+            "year_max": 2003,
+            "relative_to_anchor_pct": 0.065,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 1.48,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "ASML Mask Tools B.V.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 3,
+            "year_min": 2010,
+            "year_max": 2011,
+            "relative_to_anchor_pct": 0.049,
+            "inventor_overlap_pct": 60.0,
+            "ipc_jaccard_pct": 0.99,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "ASML NETHERLANS B.V.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 3,
+            "year_min": 2009,
+            "year_max": 2021,
+            "relative_to_anchor_pct": 0.049,
+            "inventor_overlap_pct": 88.89,
+            "ipc_jaccard_pct": 1.48,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "ASML Netheriands B. V.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 3,
+            "year_min": 2021,
+            "year_max": 2024,
+            "relative_to_anchor_pct": 0.049,
+            "inventor_overlap_pct": 75.0,
+            "ipc_jaccard_pct": 1.97,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "艾斯摩荷蘭有限公司",
+            "match_aliases": [
+              "ASML NETHERLANDS B.V."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 3,
+            "year_min": 2003,
+            "year_max": 2003,
+            "relative_to_anchor_pct": 0.049,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.99,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "ASML Lithography B.V.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 2,
+            "year_min": 1997,
+            "year_max": 2002,
+            "relative_to_anchor_pct": 0.032,
+            "inventor_overlap_pct": 62.5,
+            "ipc_jaccard_pct": 1.97,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "ASML Masktooks B.V.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 2,
+            "year_min": 2004,
+            "year_max": 2006,
+            "relative_to_anchor_pct": 0.032,
+            "inventor_overlap_pct": 66.67,
+            "ipc_jaccard_pct": 1.97,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "ASML NETHELANDS B.V.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 2,
+            "year_min": 2016,
+            "year_max": 2017,
+            "relative_to_anchor_pct": 0.032,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 2.46,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "ASML Netherlands B.V. and ASML Holding N.V.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 2,
+            "year_min": 2008,
+            "year_max": 2008,
+            "relative_to_anchor_pct": 0.032,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 1.48,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "ASML Netherlands N.V.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 2,
+            "year_min": 2012,
+            "year_max": 2013,
+            "relative_to_anchor_pct": 0.032,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 1.48,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "ASML US, LLC f/k/a ASML US, INC.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 2,
+            "year_min": 2018,
+            "year_max": 2018,
+            "relative_to_anchor_pct": 0.032,
+            "inventor_overlap_pct": 16.67,
+            "ipc_jaccard_pct": 0.49,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "艾司摩爾荷蘭公司",
+            "match_aliases": [
+              "ASML NETHERLANDS B. V.",
+              "ASML NETHERLANDS B.V."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 2,
+            "year_min": 2008,
+            "year_max": 2015,
+            "relative_to_anchor_pct": 0.032,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.99,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "艾斯門石版印刷公司",
+            "match_aliases": [
+              "ASM LITHOGRAPHY B.V."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 2,
+            "year_min": 1999,
+            "year_max": 2000,
+            "relative_to_anchor_pct": 0.032,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.49,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "ASML Hoding N.V.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2005,
+            "year_max": 2005,
+            "relative_to_anchor_pct": 0.016,
+            "inventor_overlap_pct": 33.33,
+            "ipc_jaccard_pct": 1.48,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "ASML Hodling N.V.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2008,
+            "year_max": 2008,
+            "relative_to_anchor_pct": 0.016,
+            "inventor_overlap_pct": 33.33,
+            "ipc_jaccard_pct": 2.46,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "ASML Holding B.V.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2006,
+            "year_max": 2006,
+            "relative_to_anchor_pct": 0.016,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.49,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "ASML Metherlands B.V.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2005,
+            "year_max": 2005,
+            "relative_to_anchor_pct": 0.016,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.49,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "ASML NERHERLANDS B.V.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2019,
+            "year_max": 2019,
+            "relative_to_anchor_pct": 0.016,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.49,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "ASML NETERLANDS B.V.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2011,
+            "year_max": 2011,
+            "relative_to_anchor_pct": 0.016,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.49,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "ASML NETHEDRLANDS B.V.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2004,
+            "year_max": 2004,
+            "relative_to_anchor_pct": 0.016,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 1.48,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "ASML NETHERLANDE B.V.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2018,
+            "year_max": 2018,
+            "relative_to_anchor_pct": 0.016,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 1.48,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "ASML NETRLAND B.V.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2014,
+            "year_max": 2014,
+            "relative_to_anchor_pct": 0.016,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.99,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "ASML NITHERLANDS B.V.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2004,
+            "year_max": 2004,
+            "relative_to_anchor_pct": 0.016,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.49,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "ASML Neitherlands B.V.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2011,
+            "year_max": 2011,
+            "relative_to_anchor_pct": 0.016,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.49,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "ASML Nertherlands B.V.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2004,
+            "year_max": 2004,
+            "relative_to_anchor_pct": 0.016,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.49,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "ASML Nethderlands B.V.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2005,
+            "year_max": 2005,
+            "relative_to_anchor_pct": 0.016,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.49,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "ASML Nethertands B.V.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2017,
+            "year_max": 2017,
+            "relative_to_anchor_pct": 0.016,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.99,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "ASML Nethlands B. V.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2020,
+            "year_max": 2020,
+            "relative_to_anchor_pct": 0.016,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.49,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "ASML Nethlerlands B.V.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 100.0,
+            "application_count": 1,
+            "year_min": 2006,
+            "year_max": 2006,
+            "relative_to_anchor_pct": 0.016,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.49,
+            "reasons": [
+              "asml_qa_verified_exact_name"
+            ]
+          },
+          {
+            "name": "ASML US, INC. LLC",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2018,
+            "year_max": 2018,
+            "relative_to_anchor_pct": 0.016,
+            "inventor_overlap_pct": 33.33,
+            "ipc_jaccard_pct": 1.48,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "ASML US, Inc. to ASML Holding N.V.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CONFIRMED",
+            "score": 76.0,
+            "application_count": 1,
+            "year_min": 2004,
+            "year_max": 2004,
+            "relative_to_anchor_pct": 0.016,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.98,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          }
+        ],
+        "candidate_entities": [
+          {
+            "name": "ASML Lithography Division",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "unknown",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 2,
+            "year_min": 2001,
+            "year_max": 2004,
+            "relative_to_anchor_pct": 0.032,
+            "inventor_overlap_pct": 75.0,
+            "ipc_jaccard_pct": 1.48,
+            "reasons": [
+              "name_match=0.90",
+              "entity_type_unknown",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "ASML NETHERLANDS B.V. P.O.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "unknown",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2022,
+            "year_max": 2022,
+            "relative_to_anchor_pct": 0.016,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.99,
+            "reasons": [
+              "name_match=0.90",
+              "entity_type_unknown",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "ASML Netherlands BVV.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "unknown",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2003,
+            "year_max": 2003,
+            "relative_to_anchor_pct": 0.016,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.49,
+            "reasons": [
+              "name_match=0.90",
+              "entity_type_unknown",
+              "inventor_overlap>=25%",
+              "year_overlap_or_adjacent"
+            ]
+          },
+          {
+            "name": "荷蘭商艾司摩爾控股公司 尼德蘭王國",
+            "match_aliases": [
+              "ASML NETHERLANDS B.V."
+            ],
+            "local_name_available": true,
+            "entity_type": "organization",
+            "status": "CANDIDATE",
+            "score": 61.0,
+            "application_count": 1,
+            "year_min": 2022,
+            "year_max": 2022,
+            "relative_to_anchor_pct": 0.016,
+            "inventor_overlap_pct": 0.0,
+            "ipc_jaccard_pct": 0.99,
+            "reasons": [
+              "name_match=0.90",
+              "organization_marker",
+              "year_overlap_or_adjacent"
+            ]
+          }
+        ],
+        "excluded_target_entities": [
+          {
+            "name": "ASML NETHERLANDS B.B.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "person",
+            "status": "EXCLUDED",
+            "score": 0.0,
+            "application_count": 1,
+            "year_min": 2009,
+            "year_max": 2009,
+            "relative_to_anchor_pct": 0.016,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.49,
+            "reasons": [
+              "natural_person_pattern"
+            ]
+          },
+          {
+            "name": "ASML NETHERLANDS R.V.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "person",
+            "status": "EXCLUDED",
+            "score": 0.0,
+            "application_count": 1,
+            "year_min": 2017,
+            "year_max": 2017,
+            "relative_to_anchor_pct": 0.016,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 0.99,
+            "reasons": [
+              "natural_person_pattern"
+            ]
+          },
+          {
+            "name": "ASML Netherlands B.",
+            "match_aliases": [],
+            "local_name_available": true,
+            "entity_type": "person",
+            "status": "EXCLUDED",
+            "score": 0.0,
+            "application_count": 1,
+            "year_min": 2020,
+            "year_max": 2020,
+            "relative_to_anchor_pct": 0.016,
+            "inventor_overlap_pct": 100.0,
+            "ipc_jaccard_pct": 1.97,
+            "reasons": [
+              "natural_person_pattern"
+            ]
+          }
+        ],
+        "candidate_application_count": 2,
+        "unresolved_target_text_application_count": 3,
+        "group_only_application_count": 0,
+        "candidate_share_pct": 0.018,
+        "manual_aliases": [
+          "ASM LITHOGRAPHY",
+          "艾司摩爾",
+          "阿斯麥"
+        ],
+        "manual_excludes": []
+      }
+    },
+    {
+      "id": "applicant_normalization",
+      "status": "PASS",
+      "message": "正規化後法人實體 68 個（僅 organization）",
+      "metrics": {
+        "entity_count": 68,
+        "alias_group_count": 18,
+        "organization_only": true,
+        "source_entity_count": 79,
+        "organization_entity_count": 68,
+        "excluded_person_entity_count": 1,
+        "excluded_unknown_entity_count": 10,
+        "excluded_samples": [
+          {
+            "name": "德國馬克斯普朗克科學促進學會",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "IMEC v.z.w.",
+            "entity_type": "person"
+          },
+          {
+            "name": "Technische Universiteit Delf",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "Vrije Universiteit Amsterdam",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "Universiteit van Amsterdam",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "Stichting voor Fundamenteel Onderzoek der Materie",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "TNO",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "INTERUNIVERSITAIR MICROELEKTRONICA CENTRUM",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "Technische Universiteit Delft",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "MAX-PLANCK-GESELLSCHAFT ZUR FÖRDERUNG DER WISSENSCHAFTEN E.V.",
+            "entity_type": "unknown"
+          },
+          {
+            "name": "MAX-PLANCK-GESELLSCHAFT ZUR FÖRDERUNG DE WISSENSCHAFTEN E.V.",
+            "entity_type": "unknown"
+          }
+        ],
+        "typo_correction_count": 0,
+        "typo_correction_samples": [],
+        "company_local_alias_correction_count": 4029,
+        "company_local_alias_correction_samples": [
+          {
+            "_資料國別": "TW",
+            "申請號": "TW090105123",
+            "original": "ASML荷蘭公司",
+            "normalized": "荷蘭商ASML荷蘭公司",
+            "correction": "ASML荷蘭公司->荷蘭商ASML荷蘭公司"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW090108451",
+            "original": "ASML荷蘭公司",
+            "normalized": "荷蘭商ASML荷蘭公司",
+            "correction": "ASML荷蘭公司->荷蘭商ASML荷蘭公司"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW090112269",
+            "original": "ASML荷蘭公司",
+            "normalized": "荷蘭商ASML荷蘭公司",
+            "correction": "ASML荷蘭公司->荷蘭商ASML荷蘭公司"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW089106410",
+            "original": "ASML荷蘭公司",
+            "normalized": "荷蘭商ASML荷蘭公司",
+            "correction": "ASML荷蘭公司->荷蘭商ASML荷蘭公司"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW086209359",
+            "original": "ASML荷蘭公司",
+            "normalized": "荷蘭商ASML荷蘭公司",
+            "correction": "ASML荷蘭公司->荷蘭商ASML荷蘭公司"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW090115767",
+            "original": "ASML荷蘭公司",
+            "normalized": "荷蘭商ASML荷蘭公司",
+            "correction": "ASML荷蘭公司->荷蘭商ASML荷蘭公司"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW090106599",
+            "original": "ASML荷蘭公司",
+            "normalized": "荷蘭商ASML荷蘭公司",
+            "correction": "ASML荷蘭公司->荷蘭商ASML荷蘭公司"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW090100449",
+            "original": "ASML荷蘭公司",
+            "normalized": "荷蘭商ASML荷蘭公司",
+            "correction": "ASML荷蘭公司->荷蘭商ASML荷蘭公司"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW088118213",
+            "original": "ASML荷蘭公司",
+            "normalized": "荷蘭商ASML荷蘭公司",
+            "correction": "ASML荷蘭公司->荷蘭商ASML荷蘭公司"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW090120118",
+            "original": "ASML荷蘭公司",
+            "normalized": "荷蘭商ASML荷蘭公司",
+            "correction": "ASML荷蘭公司->荷蘭商ASML荷蘭公司"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW090121866",
+            "original": "ASML荷蘭公司",
+            "normalized": "荷蘭商ASML荷蘭公司",
+            "correction": "ASML荷蘭公司->荷蘭商ASML荷蘭公司"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW090122096",
+            "original": "ASML荷蘭公司",
+            "normalized": "荷蘭商ASML荷蘭公司",
+            "correction": "ASML荷蘭公司->荷蘭商ASML荷蘭公司"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW088109699",
+            "original": "ASML荷蘭公司",
+            "normalized": "荷蘭商ASML荷蘭公司",
+            "correction": "ASML荷蘭公司->荷蘭商ASML荷蘭公司"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW090111965",
+            "original": "ASML荷蘭公司",
+            "normalized": "荷蘭商ASML荷蘭公司",
+            "correction": "ASML荷蘭公司->荷蘭商ASML荷蘭公司"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW088107692",
+            "original": "ASML荷蘭公司",
+            "normalized": "荷蘭商ASML荷蘭公司",
+            "correction": "ASML荷蘭公司->荷蘭商ASML荷蘭公司"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW088104923",
+            "original": "ASML荷蘭公司",
+            "normalized": "荷蘭商ASML荷蘭公司",
+            "correction": "ASML荷蘭公司->荷蘭商ASML荷蘭公司"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW091110510",
+            "original": "ASML荷蘭公司",
+            "normalized": "荷蘭商ASML荷蘭公司",
+            "correction": "ASML荷蘭公司->荷蘭商ASML荷蘭公司"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW090119046",
+            "original": "ASML荷蘭公司",
+            "normalized": "荷蘭商ASML荷蘭公司",
+            "correction": "ASML荷蘭公司->荷蘭商ASML荷蘭公司"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW091107447",
+            "original": "ASML荷蘭公司",
+            "normalized": "荷蘭商ASML荷蘭公司",
+            "correction": "ASML荷蘭公司->荷蘭商ASML荷蘭公司"
+          },
+          {
+            "_資料國別": "TW",
+            "申請號": "TW091105477",
+            "original": "ASML荷蘭公司",
+            "normalized": "荷蘭商ASML荷蘭公司",
+            "correction": "ASML荷蘭公司->荷蘭商ASML荷蘭公司"
+          }
+        ],
+        "stat_refinement": {
+          "english_anchor_merges": [
+            {
+              "country": "US",
+              "original": "Koninklijke Philips Electronics",
+              "normalized": "Koninklijke Philips Electronics N.V.",
+              "source_application_count": 1,
+              "evidence": "unique_complete_suffix_anchor"
+            }
+          ],
+          "bilingual_pair_merges": [
+            {
+              "country": "TW",
+              "original": "德商卡爾蔡司SMT有限公司",
+              "normalized": "卡爾蔡司SMT有限公司",
+              "source_application_count": 12,
+              "evidence": {
+                "english_pair_key": "carl zeiss smt gmbh",
+                "source_pair_applications": 7,
+                "target_pair_applications": 7
+              }
+            },
+            {
+              "country": "TW",
+              "original": "希瑪有限責任公司",
+              "normalized": "美商希瑪有限責任公司",
+              "source_application_count": 3,
+              "evidence": {
+                "english_pair_key": "cymer llc",
+                "source_pair_applications": 2,
+                "target_pair_applications": 6
+              }
+            }
+          ],
+          "retained_candidates": [
+            {
+              "source": "ASM Lithography",
+              "candidates": [
+                "ASM Lithography B.V."
+              ],
+              "reason": "missing_organization_marker"
+            },
+            {
+              "source": "ASML Netherlands",
+              "candidates": [
+                "ASML Netherlands B.V.",
+                "ASML Netherlands N.V."
+              ],
+              "reason": "ambiguous_or_insufficient_suffix_anchor"
+            },
+            {
+              "source": "ASML遮蓋器具公司",
+              "candidates": [],
+              "reason": "conflicting_bilingual_pairs: asml masktools bv | asml masktools inc"
+            },
+            {
+              "source": "優志旺電機股份有限公司",
+              "candidates": [
+                "德商創浦半導體製造雷射系統股份有限公司",
+                "比利時商愛美科公司",
+                "德商創浦半導體雷射系統股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "德商創浦半導體製造雷射系統股份有限公司",
+              "candidates": [
+                "優志旺電機股份有限公司",
+                "比利時商愛美科公司",
+                "德商創浦半導體雷射系統股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "比利時商愛美科公司",
+              "candidates": [
+                "優志旺電機股份有限公司",
+                "德商創浦半導體製造雷射系統股份有限公司",
+                "德商創浦半導體雷射系統股份有限公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "德商創浦半導體雷射系統股份有限公司",
+              "candidates": [
+                "優志旺電機股份有限公司",
+                "德商創浦半導體製造雷射系統股份有限公司",
+                "比利時商愛美科公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "卡爾塞斯(SMT)半導體製造科技公司",
+              "candidates": [
+                "卡爾賽塞斯(SMT)半導體製造科技公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "卡爾賽塞斯(SMT)半導體製造科技公司",
+              "candidates": [
+                "卡爾塞斯(SMT)半導體製造科技公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "創浦半導體製造雷射系統公司",
+              "candidates": [
+                "德商創浦半導體製造雷射系統公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            },
+            {
+              "source": "德商創浦半導體製造雷射系統公司",
+              "candidates": [
+                "創浦半導體製造雷射系統公司"
+              ],
+              "reason": "insufficient_independent_bilingual_pairs"
+            }
+          ],
+          "english_anchor_merge_count": 1,
+          "bilingual_pair_merge_count": 2,
+          "retained_candidate_count": 11,
+          "affected_application_count": 16,
+          "minimum_pair_applications_per_name": 2
+        },
+        "invalid_legal_fragment_application_count": 0,
+        "invalid_legal_fragment_samples": []
+      }
+    },
+    {
+      "id": "grant_summary",
+      "status": "PASS",
+      "message": "已核准／公告申請案 7,990 件（占專利池 71.36%）",
+      "metrics": {
+        "grant_count": 7990,
+        "grant_share_pct": 71.36,
+        "peak_application_year": 2004,
+        "peak_application_year_count": 709,
+        "top_country": "US",
+        "top_country_count": 4906,
+        "counting_basis": "application",
+        "trend_basis": "application_year"
+      }
+    },
+    {
+      "id": "priority_normalization",
+      "status": "PASS",
+      "message": "優先權來源解析率 98.71%",
+      "metrics": {
+        "item_count": 21122,
+        "unknown_item_count": 272,
+        "parse_rate_pct": 98.71,
+        "unknown_samples": [
+          "60/066,396 19000101",
+          "SE 20020000864 20020321",
+          "EPC 02251933. 4 20020318",
+          "EPC 02253928.2 20020606",
+          "EPC 02255961.1 20020828",
+          "EPC 02257610.2 20021101",
+          "EPC 03075954.2 20030401",
+          "EPC 03076422.9 20030512",
+          "EPC 02252853.3 20020423",
+          "EPC 02078515.0 20020823"
+        ]
+      }
+    },
+    {
+      "id": "classification_match",
+      "status": "PASS",
+      "message": "未指定分類檔；IPC Domain 僅顯示專利清單",
+      "metrics": {
+        "enabled": false
+      }
+    },
+    {
+      "id": "payload_optimization",
+      "status": "PASS",
+      "message": "compact records 11,196 筆；raw_records 已移除",
+      "metrics": {
+        "record_count": 11196,
+        "raw_records_present": false
+      }
+    },
+    {
+      "id": "shared_site_bundle",
+      "status": "PASS",
+      "message": "shared-site 公司資料已新增：data/asml/；輸出 companies.json 已同步",
+      "metrics": {
+        "slug": "asml",
+        "output_root": "C:\\AI專利情報系統_v1\\10_專案資料\\P018_專利情報庫_ASML\\09_輸出檔",
+        "registry_source": "C:\\mywebsite\\company_dashboard\\companies.json",
+        "registry_output": "C:\\AI專利情報系統_v1\\10_專案資料\\P018_專利情報庫_ASML\\09_輸出檔\\companies.json",
+        "registry_action": "added",
+        "registry_company_count": 14,
+        "summary_bytes": 576060,
+        "records_bytes": 6713175,
+        "classification_bytes": 184
+      }
+    }
+  ],
+  "shared_site": {
+    "output_root": "C:\\AI專利情報系統_v1\\10_專案資料\\P018_專利情報庫_ASML\\09_輸出檔",
+    "slug": "asml",
+    "company_url": "company.html?c=asml",
+    "data_path": "data/asml",
+    "registry_source": "C:\\mywebsite\\company_dashboard\\companies.json",
+    "registry_output": "C:\\AI專利情報系統_v1\\10_專案資料\\P018_專利情報庫_ASML\\09_輸出檔\\companies.json"
+  }
+}
